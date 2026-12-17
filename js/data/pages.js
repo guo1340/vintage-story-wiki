@@ -3220,133 +3220,131 @@
     {
       "category": "mods",
       "id": "best-mods",
-      "title": "Best Mods",
-      "summary": "The best mods improve the long game without erasing the survival texture.",
+      "title": "Best Mods for Quests and Navigation",
+      "summary": "Choose Questline for a list of goals or Waypoint Compass for a craftable guide to your pins. Both have files for Vintage Story 1.22.7.",
       "keyInfo": [
-        "Quality of life",
-        "World additions",
-        "Crafting depth",
-        "Balance",
-        "Compatibility",
-        "Version checks"
+        "Questline 0.14.0 for goals",
+        "Waypoint Compass 1.1.3 for travel",
+        "Both require the server and every client"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>The best mods improve the long game without erasing the survival texture.</p>"
+          "h": "Decide what you want to change",
+          "body": "<p>If you often finish a tool and wonder what to do next, I’d start with Questline. If you know your next destination and keep stopping to check the map, try Waypoint Compass. For a server you only play on, ask the host first. The <a href=\"/mods/qol-mods/\">client-only options</a> include a different way to see waypoint icons.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Quality of life",
-            "World additions",
-            "Crafting depth",
-            "Balance",
-            "Compatibility",
-            "Version checks"
-          ]
+          "h": "Questline gives you a chapter to follow",
+          "body": "<p>In <strong>Questline 0.14.0</strong> by dizzyd, press <strong>L</strong> to open the quest book. Try picking a project such as cooking. The tree suggests an order, and by default you can jump ahead. The author’s 0.14.0 notes explain that strict locking can be turned back on in the configuration.</p><p>The book can track tasks like clay forming as you play. Look for a manual checkbox on steps such as kiln firing and quenching. If you prefer to earn everything through ordinary play, leave the quest rewards unclaimed.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
+          "h": "Waypoint Compass makes navigation a crafting project",
+          "body": "<p>With the watch requirement enabled in <strong>Waypoint Compass 1.1.3</strong> by KristKing, wear a compass watch on your arm. Copper gives you directions at the top of the screen. Bronze adds your pinned waypoints. Steel also shows other players, subject to the server’s usual map visibility rules.</p><p>For one bronze upgrade, put a copper watch in the center of the crafting grid, four temporal gears along the sides and four bronze semicircles in the corners. For two travelers starting with a copper watch each, set aside <strong>eight gears and eight semicircles</strong>. With seven gears you can finish one watch and will need one more gear for the second.</p>"
         },
         {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Before bringing either mod to a shared world",
+          "body": "<p>The authors list no additional required mods for these files. Both require installation on the server and every client. Coordinate the game and mod versions with your host and <a href=\"/mods/installation-guide/\">back up before changing the mod list</a>. KristKing also asks players to close the game completely after updating Waypoint Compass before reconnecting.</p><p>These are separate recommendations based on the features the authors describe. Test your chosen mod with your own setup before committing a long-running world to it.</p>"
         }
       ],
       "related": [
         {
-          "label": "Quality of life",
-          "href": "/mods"
+          "href": "/mods/installation-guide/",
+          "label": "Install a ZIP and trace a loading error"
         },
         {
-          "label": "World additions",
-          "href": "/mods"
-        },
-        {
-          "label": "Crafting depth",
-          "href": "/mods"
+          "href": "/mods/qol-mods/",
+          "label": "Add a kiln timer or waypoint icons to your HUD"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Vintage Story 1.22.7 stable. Picks by play style from author notes and file tags. The 1.23 preview is outside this comparison.",
+      "references": [
+        {
+          "label": "Questline by dizzyd, including the 0.14.0 changes",
+          "url": "https://mods.vintagestory.at/questline"
+        },
+        {
+          "label": "Waypoint Compass by KristKing, watch recipes and files",
+          "url": "https://mods.vintagestory.at/waypointcompass"
+        },
+        {
+          "label": "Backups and server mod setup",
+          "url": "https://wiki.vintagestory.at/Adding_mods"
+        },
+        {
+          "label": "Vintage Story 1.22.7 stable release notes",
+          "url": "https://www.vintagestory.at/blog.html/news/v1227-auction-house-upgrades-r449/"
+        },
+        {
+          "label": "Vintage Story 1.23 preview announcement",
+          "url": "https://www.vintagestory.at/blog.html/news/v1230-pre1-the-combat-nature-and-fancy-physics-update-r450/"
+        }
       ]
     },
     {
       "category": "mods",
       "id": "qol-mods",
-      "title": "QoL Mods",
-      "summary": "Quality-of-life mods should reduce friction without removing meaningful decisions.",
+      "title": "QoL Mods for Kilns and Waypoints",
+      "summary": "Read a pit kiln countdown or put a waypoint icon on your compass with two client-only mods for Vintage Story 1.22.7.",
       "keyInfo": [
-        "Inventory",
-        "Map markers",
-        "Interface",
-        "Storage",
-        "Crafting helpers",
-        "Server use"
+        "Better Pit Kiln Timer Continued 1.3.1",
+        "ExtendedHUDInfoREBUILT 1.7.1",
+        "No extra mods required"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Quality-of-life mods should reduce friction without removing meaningful decisions.</p>"
+          "h": "Choose the information you want to see",
+          "body": "<p>If you keep checking a firing pit, start with the timer. If you lose your bearings on a supply run, try the waypoint display. Both authors list their files as client-only. On a shared world, check the server rules before <a href=\"/mods/installation-guide/\">installing a client mod</a>. Try one change at a time.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Inventory",
-            "Map markers",
-            "Interface",
-            "Storage",
-            "Crafting helpers",
-            "Server use"
-          ]
+          "h": "Read the remaining time at a kiln",
+          "body": "<p>Look at a running pit kiln, charcoal pit or bloomery with <strong>Better Pit Kiln Timer Continued 1.3.1</strong> by Splicee. The author describes a countdown in the block information display. For a pit kiln the fuel details give a base duration. Use the countdown for time left, since it follows the finish time supplied by the server.</p><p>Read <strong>02:15</strong> as two hours and fifteen minutes on the world calendar. If 45 game minutes pass and the finish time stays fixed, expect <strong>01:30</strong> left. Check the block itself when the timer reaches zero. The mod leaves processing speed alone.</p><p>Keep only one version and disable older countdown overlays if you see duplicate lines. Splicee reports isolated checks for 1.3.1 and says that connected multiplayer and the visible in-game display were still untested.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Show a particular waypoint on the compass",
+          "body": "<p>For <strong>ExtendedHUDInfoREBUILT 1.7.1</strong> by HeroSpoompls, open the options with <strong>Shift + P</strong>. Configlib is optional. Start with a waypoint you can easily recognize, such as the pin for your front door.</p><p>Add or edit the waypoint and turn on <strong>Compass</strong> below <strong>Pinned</strong>. Look for the same icon and color on the compass. Edit existing pins to enable this too. If the options never appear, the author suggests trying again with other HUD mods disabled.</p><p>For a compass you craft and wear, compare the watch tiers in <a href=\"/mods/best-mods/\">Waypoint Compass</a>. That choice needs the host’s involvement.</p>"
         }
       ],
       "related": [
         {
-          "label": "Inventory",
-          "href": "/mods"
+          "href": "/mods/installation-guide/",
+          "label": "Install a ZIP and trace a loading error"
         },
         {
-          "label": "Map markers",
-          "href": "/mods"
-        },
-        {
-          "label": "Interface",
-          "href": "/mods"
+          "href": "/mods/best-mods/",
+          "label": "Choose a quest book or a craftable compass"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Vintage Story 1.22.7 stable. Client features as documented by the authors. No 1.23 preview or multiplayer compatibility claim.",
+      "references": [
+        {
+          "label": "Splicee’s timer instructions and testing limits",
+          "url": "https://mods.vintagestory.at/betterpitkilntimercontinued"
+        },
+        {
+          "label": "HeroSpoompls on HUD controls and the 1.7.1 waypoint switch",
+          "url": "https://mods.vintagestory.at/show/mod/66931"
+        },
+        {
+          "label": "Adding mods in Vintage Story",
+          "url": "https://wiki.vintagestory.at/Adding_mods"
+        },
+        {
+          "label": "Vintage Story 1.22.7 stable release notes",
+          "url": "https://www.vintagestory.at/blog.html/news/v1227-auction-house-upgrades-r449/"
+        },
+        {
+          "label": "Vintage Story 1.23 preview announcement",
+          "url": "https://www.vintagestory.at/blog.html/news/v1230-pre1-the-combat-nature-and-fancy-physics-update-r450/"
+        }
       ]
     },
     {
@@ -3485,66 +3483,75 @@
       "category": "mods",
       "id": "installation-guide",
       "title": "Mod Installation Guide",
-      "summary": "Modding works best when you manage versions and test changes deliberately.",
+      "summary": "Use Mod Manager to install a ZIP on Vintage Story 1.22.7, check the right game version and isolate a loading error on a test world.",
       "keyInfo": [
-        "Finding mods",
-        "Version compatibility",
-        "Install location",
-        "Server setup",
-        "Testing",
-        "Backups"
+        "Back up the world first",
+        "Keep the ZIP intact",
+        "Leave all three bundled mods enabled"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Modding works best when you manage versions and test changes deliberately.</p>"
+          "h": "Check the game version and the file version",
+          "body": "<p>Open the mod page on Vintage Story ModDB and look under <strong>Files</strong>. Find your game version in the tags on the same row as the file. The mod has its own version number. For example, the <a href=\"/mods/best-mods/\">Questline</a> file numbered 0.14.0 lists game version 1.22.7. A file marked only for the 1.23 preview would be the wrong choice here.</p><p>Read the author’s dependency list and installation notes before changing anything. Check which parts go on the client, the server or both. For Questline the author requires the server and every client to have it, with no extra mods required.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Finding mods",
-            "Version compatibility",
-            "Install location",
-            "Server setup",
-            "Testing",
-            "Backups"
-          ]
+          "h": "Back up a singleplayer world and install the ZIP",
+          "body": "<ol><li>In <strong>Singleplayer</strong>, click the edit icon beside your world. Make a backup in <strong>Modify World</strong> and check for it in <code>BackupSaves</code>. Do this before adding, removing or updating mods.</li><li>From the main menu, choose <strong>Mod Manager</strong> and then <strong>Open Mods Folder</strong>. Use the folder that opens. Leave the bundled files in the game installation alone.</li><li>Copy the downloaded ZIP into that folder without extracting it. If updating, move the older file for the same mod out of the folder. Keep a copy with your backup.</li><li>Click <strong>Reload Mods</strong> or close and reopen the game. Follow any restart instructions from the author. Check that the intended mod is listed and enabled alongside Essentials, Creative Mode and Survival Mode.</li></ol><p>Try the feature on a disposable world first. For a <a href=\"/mods/qol-mods/\">client display mod</a>, look for the specific control or readout the author describes.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
+          "h": "Joining someone else’s server",
+          "body": "<p>Ask the host which version to run. When you connect, Vintage Story normally sets up the server’s mods in a separate folder for that server under <code>ModsByServer</code>. Start with that process. Copying the whole set to your personal Mods folder can leave you juggling two sets of files. Check with the host before adding optional client mods.</p>"
         },
         {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Find which mod causes a repeatable error",
+          "body": "<p>Check the file tags, required dependencies and duplicate versions first. Then reproduce the problem on a test world and check that the same action works with only the bundled mods enabled. If that baseline fails too, stop here.</p><p>Suppose four optional mods, A through D, have no dependencies on one another. With all four enabled, the error occurs. Disable C and D and repeat the action. If A and B together still fail, try A alone and then B alone. A pass with A and a failure with B give you a specific test case to report.</p><p>If both pass alone, retest the pair. A conflict may need both mods to trigger it. Keep required dependencies with their mods throughout testing and leave your real save closed.</p>"
         }
       ],
       "related": [
         {
-          "label": "Finding mods",
-          "href": "/mods"
+          "href": "/mods/best-mods/",
+          "label": "Choose a quest book or a craftable compass"
         },
         {
-          "label": "Version compatibility",
-          "href": "/mods"
-        },
-        {
-          "label": "Install location",
-          "href": "/mods"
+          "href": "/mods/qol-mods/",
+          "label": "Add a kiln timer or waypoint icons to your HUD"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Vintage Story 1.22.7 stable on desktop. Manual ZIP installation and joining a modded server.",
+      "references": [
+        {
+          "label": "Vintage Story Wiki guide to adding mods",
+          "url": "https://wiki.vintagestory.at/Adding_mods"
+        },
+        {
+          "label": "World backups in the VintagestoryData folder",
+          "url": "https://wiki.vintagestory.at/VintagestoryData_folder"
+        },
+        {
+          "label": "Troubleshooting mods and version conflicts",
+          "url": "https://wiki.vintagestory.at/Troubleshooting_Mods"
+        },
+        {
+          "label": "Vintage Story API for mod dependencies and sides",
+          "url": "https://apidocs.vintagestory.at/api/Vintagestory.API.Common.ModInfo.html"
+        },
+        {
+          "label": "Questline files and installation requirements",
+          "url": "https://mods.vintagestory.at/questline"
+        },
+        {
+          "label": "Vintage Story 1.22.7 stable release notes",
+          "url": "https://www.vintagestory.at/blog.html/news/v1227-auction-house-upgrades-r449/"
+        },
+        {
+          "label": "Vintage Story 1.23 preview announcement",
+          "url": "https://www.vintagestory.at/blog.html/news/v1230-pre1-the-combat-nature-and-fancy-physics-update-r450/"
+        }
       ]
     },
     {

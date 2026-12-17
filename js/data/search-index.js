@@ -353,16 +353,16 @@
       "tags": "Fast ore discovery is systematic sampling, not wandering with hope. Prospecting grid Density reading Geology Cave checks Map notes Follow-up shafts"
     },
     {
-      "title": "Best Mods",
+      "title": "Best Mods for Quests and Navigation",
       "sub": "Mods",
       "href": "/mods/best-mods",
-      "tags": "The best mods improve the long game without erasing the survival texture. Quality of life World additions Crafting depth Balance Compatibility Version checks"
+      "tags": "Choose Questline for a list of goals or Waypoint Compass for a craftable guide to your pins. Both have files for Vintage Story 1.22.7. Questline 0.14.0 for goals Waypoint Compass 1.1.3 for travel Both require the server and every client Decide what you want to change Questline gives you a chapter to follow Waypoint Compass makes navigation a crafting project Before bringing either mod to a shared world"
     },
     {
-      "title": "QoL Mods",
+      "title": "QoL Mods for Kilns and Waypoints",
       "sub": "Mods",
       "href": "/mods/qol-mods",
-      "tags": "Quality-of-life mods should reduce friction without removing meaningful decisions. Inventory Map markers Interface Storage Crafting helpers Server use"
+      "tags": "Read a pit kiln countdown or put a waypoint icon on your compass with two client-only mods for Vintage Story 1.22.7. Better Pit Kiln Timer Continued 1.3.1 ExtendedHUDInfoREBUILT 1.7.1 No extra mods required Choose the information you want to see Read the remaining time at a kiln Show a particular waypoint on the compass"
     },
     {
       "title": "Graphics Mods",
@@ -380,7 +380,7 @@
       "title": "Mod Installation Guide",
       "sub": "Mods",
       "href": "/mods/installation-guide",
-      "tags": "Modding works best when you manage versions and test changes deliberately. Finding mods Version compatibility Install location Server setup Testing Backups"
+      "tags": "Use Mod Manager to install a ZIP on Vintage Story 1.22.7, check the right game version and isolate a loading error on a test world. Back up the world first Keep the ZIP intact Leave all three bundled mods enabled Check the game version and the file version Back up a singleplayer world and install the ZIP Joining someone else’s server Find which mod causes a repeatable error"
     },
     {
       "title": "Vintage Story Patch Notes for 1.22.7 and 1.23 Preview",
