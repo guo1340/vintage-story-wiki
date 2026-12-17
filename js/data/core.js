@@ -64,7 +64,48 @@
       "id": "smithing",
       "title": "Smithing",
       "icon": "anvil",
-      "summary": "Metal progression, alloys, anvils, bloomery work, iron and steel."
+      "summary": "Plan a bronze anvil, iron blooms, welded anvil halves, armor and a steel furnace load.",
+      "lead": "Making your first iron anvil? Start with a bronze anvil and save one powdered borax. For ten ingots, run the bloomery twice with 120 iron nuggets and six charcoal, then 80 nuggets and four charcoal. Refine each bloom and divide the ingots evenly between the base and top.",
+      "tip": "If you have 240 nuggets, fill both loads instead. Twelve blooms leave two ingots after the anvil, enough for one iron plate. Keep extra bricks for rebuilding and fuel for reheating.",
+      "pageOrder": [
+        "alloy-guide",
+        "iron-production",
+        "anvil-guide",
+        "armor",
+        "steel-production"
+      ],
+      "scope": "Vintage Story 1.22.7 Survival, unmodded. Plans assume one ingot per finished iron bloom and no smithing losses.",
+      "lastUpdated": "2026-12-17",
+      "references": [
+        {
+          "label": "Vintage Story Wiki · tin bronze proportions",
+          "url": "https://wiki.vintagestory.at/Bronze"
+        },
+        {
+          "label": "Vintage Story Wiki · bloomery capacity and refining",
+          "url": "https://wiki.vintagestory.at/Iron_bloom"
+        },
+        {
+          "label": "Vintage Story Wiki · casting, smithing and welding",
+          "url": "https://wiki.vintagestory.at/Anvil"
+        },
+        {
+          "label": "Vintage Story Wiki · iron per plate",
+          "url": "https://wiki.vintagestory.at/Metal_plate"
+        },
+        {
+          "label": "Vintage Story Wiki · chains and leather",
+          "url": "https://wiki.vintagestory.at/Chain_armor"
+        },
+        {
+          "label": "Vintage Story Wiki · upgrading chain armor",
+          "url": "https://wiki.vintagestory.at/Plate_armor"
+        },
+        {
+          "label": "Vintage Story Wiki · loading a cementation furnace",
+          "url": "https://wiki.vintagestory.at/Steel_making"
+        }
+      ]
     },
     {
       "id": "exploration",

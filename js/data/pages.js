@@ -1448,67 +1448,73 @@
     {
       "category": "smithing",
       "id": "iron-production",
-      "title": "Iron Production",
-      "summary": "Iron starts as ore logistics and bloomery discipline before it becomes tools.",
+      "title": "Iron blooms and bloomery fuel costs",
+      "summary": "Load 20 iron nuggets per charcoal for one bloom, up to six blooms per firing. Set aside odd nuggets before you add fuel.",
       "keyInfo": [
-        "Ore sources",
-        "Charcoal demand",
-        "Bloomery build",
-        "Bloom handling",
-        "Smithing sequence",
-        "Scaling output"
+        "12 fired fireclay bricks",
+        "120 nuggets for six blooms",
+        "10 in-game hours per firing",
+        "700°C minimum for a bloom"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Iron starts as ore logistics and bloomery discipline before it becomes tools.</p>"
+          "h": "How much charcoal for 87 nuggets?",
+          "body": "<p>Count out 80 hematite nuggets and put the other seven in storage. Load those 80 nuggets and four charcoal into the bloomery. You get four blooms. Save the seven until you find another 13 hematite nuggets for a fifth bloom.</p><p>If you put in all 87 at once, the bloomery needs five charcoal to light. Fuel rounds up to the next group of 20, but only complete groups produce blooms. You still get four blooms and can recover the seven spare nuggets. The fifth charcoal is gone.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Ore sources",
-            "Charcoal demand",
-            "Bloomery build",
-            "Bloom handling",
-            "Smithing sequence",
-            "Scaling output"
-          ]
+          "h": "Build and load the bloomery",
+          "body": "<ol><li>Craft a base with eight fired fireclay bricks and a chimney with four. Put the base on solid ground and the chimney on top.</li><li>Choose one kind of iron nugget for this firing. Hematite, magnetite and limonite all work. Count nuggets in groups of 20. If you have fewer than 20 of a kind, save them for later.</li><li>Load the nuggets into the base, then add one charcoal per complete group. A full load takes 120 nuggets and six charcoal. Aim at the base to check the contents before you light it with a torch.</li><li>Allow ten in-game hours. Check the base for finished blooms, then break the bloomery to collect them. You may recover fewer bricks than you started with, so check your supply before building the next one.</li></ol>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
+          "h": "Work the bloom while it is hot",
+          "body": "<p>Have tongs in your off hand and a hammer ready at a bronze or better anvil. A freshly finished bloom starts at 900°C. If it has cooled below 700°C, heat it again in a forge. That threshold applies to the bloom.</p><p>Place the bloom on the anvil. It already has an ingot pattern, so there is no recipe to select. Use Split on the dark slag, then use Upset to move iron into the outline. Reheat as needed. Each finished bloom gives one ingot.</p>"
         },
         {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Reserve the iron for your next project",
+          "body": "<p>For an <a href=\"/smithing/anvil-guide/\">iron anvil</a>, reserve ten ingots and one powdered borax. A full firing followed by an 80-nugget firing gives six blooms plus four. If you already have the anvil, use the <a href=\"/smithing/armor/\">iron armor costs</a> to choose which piece to make first.</p>"
         }
       ],
       "related": [
         {
-          "label": "Ore sources",
-          "href": "/smithing"
+          "label": "Cast a bronze anvil",
+          "href": "/smithing/alloy-guide/"
         },
         {
-          "label": "Charcoal demand",
-          "href": "/smithing"
+          "label": "Weld the iron halves",
+          "href": "/smithing/anvil-guide/"
         },
         {
-          "label": "Bloomery build",
-          "href": "/smithing"
+          "label": "Turn iron into steel",
+          "href": "/smithing/steel-production/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Vintage Story 1.22.7 Survival, unmodded. Iron ore nuggets and charcoal. Fuel counts cover the bloomery only.",
+      "references": [
+        {
+          "label": "Vintage Story Wiki · brick recipes, lighting, collection and excess ore",
+          "url": "https://wiki.vintagestory.at/Bloomery"
+        },
+        {
+          "label": "Vintage Story Wiki · ore types, anvil tier, temperatures and hammer modes",
+          "url": "https://wiki.vintagestory.at/Iron_bloom"
+        },
+        {
+          "label": "Vintage Story Wiki · handling hot metal",
+          "url": "https://wiki.vintagestory.at/Tongs"
+        },
+        {
+          "label": "Anego Studios 1.22.7 · fuel rounding, capacity, firing time and leftovers",
+          "url": "https://github.com/anegostudios/vssurvivalmod/blob/849fa8cad9e392368566efc7474e73db6404a145/BlockEntity/BEBloomery.cs"
+        },
+        {
+          "label": "Anego Studios 1.22.7 · bloom workability and ingot pattern",
+          "url": "https://github.com/anegostudios/vssurvivalmod/blob/849fa8cad9e392368566efc7474e73db6404a145/Item/ItemIronBloom.cs"
+        }
       ]
     },
     {
@@ -1590,67 +1596,77 @@
     {
       "category": "smithing",
       "id": "armor",
-      "title": "Chain & Plate Armor",
-      "summary": "Armor is a tradeoff between protection, cost, mobility and repair burden.",
+      "title": "Iron chain and plate armor costs by piece",
+      "summary": "A full iron plate set costs 72 ingots and 24 plain leather from scratch. Upgrading a full iron chain set takes 16 iron plates and two plain leather.",
       "keyInfo": [
-        "Gambeson",
-        "Chain armor",
-        "Plate armor",
-        "Movement penalties",
-        "Repair",
-        "When to craft"
+        "20 chains for a chain set",
+        "22 leather for both jerkins",
+        "16 plates for the upgrade",
+        "Two more leather for the helmet"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Armor is a tradeoff between protection, cost, mobility and repair burden.</p>"
+          "h": "Start with what you already own",
+          "body": "<p>If you already wear iron chain armor, keep the matching piece for each upgrade. The plate recipe uses that piece in the crafting grid. You can upgrade just the legs or helmet and keep wearing the chain body armor.</p><p>When starting with raw materials, budget two iron ingots per chain and two per plate. The chains take 40 ingots altogether. The plates add 32. The leather goes into two jerkins and the plate helmet.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Gambeson",
-            "Chain armor",
-            "Plate armor",
-            "Movement penalties",
-            "Repair",
-            "When to craft"
-          ]
+          "h": "Pick one piece to craft",
+          "body": "<ul><li><strong>Helmet.</strong> Make the chain helmet with three iron chains alone. Upgrade it with three iron plates and two plain leather. From scratch you need 12 ingots and two leather.</li><li><strong>Body.</strong> Make a body jerkin with 14 plain leather. Combine it with 11 iron chains, then add eight iron plates to the chain body armor. That costs 38 ingots and 14 leather in total.</li><li><strong>Legs.</strong> Make a leg jerkin with eight plain leather. Add six iron chains to make chain leg armor, then five iron plates for the upgrade. That costs 22 ingots and eight leather in total.</li></ul>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
+          "h": "When the chain recipe looks full",
+          "body": "<p>Check the quantities in each square. For the body, put the jerkin between two single chains in the top row. Each of the three squares in the middle row needs two chains. Place one chain in each bottom square. That adds up to 2 + 6 + 3 = 11 chains.</p><p>For the legs, use one chain, two chains and one chain across the first row. Put the leg jerkin between two single chains below. That uses six chains in five squares.</p>"
         },
         {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "How far will ten plates go?",
+          "body": "<p>With a full iron chain set, ten iron plates and two plain leather, you can finish the helmet and legs now. They take eight plates between them. Keep the two left over for the body. You need six more plates, or 12 ingots.</p><p>If you mine the rest, plan for <a href=\"/smithing/iron-production/\">two full bloomery firings</a>. Each takes 120 iron nuggets and six charcoal and yields six blooms to refine. Budget extra fuel for forge work.</p>"
         }
       ],
       "related": [
         {
-          "label": "Gambeson",
-          "href": "/smithing"
+          "label": "Plan the next batch of blooms",
+          "href": "/smithing/iron-production/"
         },
         {
-          "label": "Chain armor",
-          "href": "/smithing"
+          "label": "Shape an iron anvil",
+          "href": "/smithing/anvil-guide/"
         },
         {
-          "label": "Plate armor",
-          "href": "/smithing"
+          "label": "Prepare a steel furnace load",
+          "href": "/smithing/steel-production/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Vintage Story 1.22.7 Survival, unmodded. Counts use the jerkin, chain and plate crafting recipes with fresh iron ingots, no scrap reuse or smithing losses.",
+      "references": [
+        {
+          "label": "Vintage Story Wiki · chain pieces, jerkins and full set totals",
+          "url": "https://wiki.vintagestory.at/Chain_armor"
+        },
+        {
+          "label": "Vintage Story Wiki · leather for the body and legs",
+          "url": "https://wiki.vintagestory.at/Leather_jerkin"
+        },
+        {
+          "label": "Vintage Story Wiki · ingots per chain",
+          "url": "https://wiki.vintagestory.at/Chain"
+        },
+        {
+          "label": "Vintage Story Wiki · ingots per plate",
+          "url": "https://wiki.vintagestory.at/Metal_plate"
+        },
+        {
+          "label": "Vintage Story Wiki · upgrading matching chain pieces and helmet leather",
+          "url": "https://wiki.vintagestory.at/Plate_armor"
+        },
+        {
+          "label": "Vintage Story Wiki · nuggets and fuel per firing",
+          "url": "https://wiki.vintagestory.at/Iron_bloom"
+        }
       ]
     },
     {

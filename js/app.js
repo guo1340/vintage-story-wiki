@@ -141,7 +141,16 @@
   function renderCategory(id) {
     const c = category(id);
     if (!c) return render404(id);
-    main.innerHTML = `${adSlot('banner')}<section class="category-ledger"><span class="kicker">Field section</span><h1>${esc(c.title)}</h1><p>${esc(c.summary)}</p></section><section class="manual-grid wide">${pagesIn(id).map((p, i) => `<a class="manual-card" href="/${esc(p.category)}/${esc(p.id)}"><span class="stamp">${esc(c.title.slice(0, 3).toUpperCase())}-${String(i + 1).padStart(2, '0')}</span><h3>${esc(p.title)}</h3><p>${esc(p.summary)}</p><small>${esc(p.keyInfo.slice(0, 2).join(' / '))}</small></a>`).join('')}</section>${adSlot('in-article')}`;
+    const cards = pagesIn(id);
+    if (c.pageOrder) {
+      const rank = (p) => {
+        const pos = c.pageOrder.indexOf(p.id);
+        return pos < 0 ? c.pageOrder.length : pos;
+      };
+      cards.sort((a, b) => rank(a) - rank(b));
+    }
+    const notes = [c.lead, c.tip].filter(Boolean).map(line => `<p>${esc(line)}</p>`).join('');
+    main.innerHTML = `${adSlot('banner')}<section class="category-ledger"><span class="kicker">Field section</span><h1>${esc(c.title)}</h1><p>${esc(c.summary)}</p>${notes}</section><section class="manual-grid wide">${cards.map((p, i) => `<a class="manual-card" href="/${esc(p.category)}/${esc(p.id)}"><span class="stamp">${esc(c.title.slice(0, 3).toUpperCase())}-${String(i + 1).padStart(2, '0')}</span><h3>${esc(p.title)}</h3><p>${esc(p.summary)}</p><small>${esc(p.keyInfo.slice(0, 2).join(' / '))}</small></a>`).join('')}</section>${c.references?.length ? `<div class="category-ledger">${sourceNotes(c)}</div>` : ''}${adSlot('in-article')}`;
   }
   function renderDetail(cat, id) {
     const c = category(cat);

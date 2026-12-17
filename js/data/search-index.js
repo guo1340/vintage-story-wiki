@@ -32,7 +32,7 @@
       "title": "Smithing",
       "sub": "Category",
       "href": "/smithing",
-      "tags": "Metal progression, alloys, anvils, bloomery work, iron and steel."
+      "tags": "Plan a bronze anvil, iron blooms, welded anvil halves, armor and a steel furnace load."
     },
     {
       "title": "Exploration",
@@ -197,10 +197,10 @@
       "tags": "For a tin bronze anvil, use 162 copper nuggets and 18 tin nuggets. Check the crucible for 900 units of tin bronze before lighting the fire. 180 five-unit nuggets 900 units for the mold Four crucible slots Check the alloy name before heating Split the copper across two slots Choose a bronze from the metals you have What if you only have 14 tin? Read the output before you pour"
     },
     {
-      "title": "Iron Production",
+      "title": "Iron blooms and bloomery fuel costs",
       "sub": "Smithing",
       "href": "/smithing/iron-production",
-      "tags": "Iron starts as ore logistics and bloomery discipline before it becomes tools. Ore sources Charcoal demand Bloomery build Bloom handling Smithing sequence Scaling output"
+      "tags": "Load 20 iron nuggets per charcoal for one bloom, up to six blooms per firing. Set aside odd nuggets before you add fuel. 12 fired fireclay bricks 120 nuggets for six blooms 10 in-game hours per firing 700°C minimum for a bloom How much charcoal for 87 nuggets? Build and load the bloomery Work the bloom while it is hot Reserve the iron for your next project"
     },
     {
       "title": "Steel production in a cementation furnace",
@@ -209,10 +209,10 @@
       "tags": "Load 16 iron ingots and 40 charcoal in the coffin. Keep a separate fuel supply for both fires underneath, then refine the blister steel on an iron anvil. Four layers of four iron ingots Five layers of eight charcoal Two lids and two fires 16 blister steel ingots Keep the two fuel supplies separate Count the last charcoal layer Why a single burning pile can waste fuel Finish the metal at the anvil"
     },
     {
-      "title": "Chain & Plate Armor",
+      "title": "Iron chain and plate armor costs by piece",
       "sub": "Smithing",
       "href": "/smithing/armor",
-      "tags": "Armor is a tradeoff between protection, cost, mobility and repair burden. Gambeson Chain armor Plate armor Movement penalties Repair When to craft"
+      "tags": "A full iron plate set costs 72 ingots and 24 plain leather from scratch. Upgrading a full iron chain set takes 16 iron plates and two plain leather. 20 chains for a chain set 22 leather for both jerkins 16 plates for the upgrade Two more leather for the helmet Start with what you already own Pick one piece to craft When the chain recipe looks full How far will ten plates go?"
     },
     {
       "title": "Biomes",
