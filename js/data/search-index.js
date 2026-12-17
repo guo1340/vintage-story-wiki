@@ -110,19 +110,19 @@
       "title": "Body Temperature",
       "sub": "Survival",
       "href": "/survival/body-temperature",
-      "tags": "Cold weather punishes unprepared players before it becomes visibly dramatic. Seasons Freezing risk Clothing warmth Overheating Regional climate Travel planning"
+      "tags": "Shivering after a swim? Check wetness, current clothing warmth and shelter before you trust the air temperature for the walk back. Check current clothing warmth Rain and swimming add wetness Wind can increase cooling A lit firepit supplies heat What to do if you start shivering Why the same walk feels colder after a swim Decide whether to cross again"
     },
     {
       "title": "Temporal Stability",
       "sub": "Survival",
       "href": "/survival/temporal-stability",
-      "tags": "Temporal mechanics turn exploration into a risk-management problem. Stability loss Temporal storms Rifts Gear decay Recovery habits Safe-room planning"
+      "tags": "Read the blue gear before going deeper. Learn where to recover and how much time a temporal storm warning leaves for the trip home. Counterclockwise means loss Clockwise means recovery Damage below 13% Storm warnings appear in chat Mark a place to recover before you descend When to leave a mine Can you make it back after the warning? What changes during a storm?"
     },
     {
       "title": "Weather",
       "sub": "Survival",
       "href": "/survival/weather",
-      "tags": "Rain, snow, wind and storms reshape travel, farming and survival routines. Rainfall Snow cover Storm visibility Wind Crop effects Route safety"
+      "tags": "Read the rainfall label, protect a pit kiln before lighting it and decide which outdoor work can wait when rain starts. C shows local temperature Rainfall describes the climate Rain can water farmland Exposed kilns can go out Does “Common” mean it will rain today? Roof the kiln before you light it Which job should you do in the rain?"
     },
     {
       "title": "Knapping",

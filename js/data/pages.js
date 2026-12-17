@@ -376,198 +376,204 @@
       "category": "survival",
       "id": "body-temperature",
       "title": "Body Temperature",
-      "summary": "Cold weather punishes unprepared players before it becomes visibly dramatic.",
+      "summary": "Shivering after a swim? Check wetness, current clothing warmth and shelter before you trust the air temperature for the walk back.",
       "keyInfo": [
-        "Seasons",
-        "Freezing risk",
-        "Clothing warmth",
-        "Overheating",
-        "Regional climate",
-        "Travel planning"
+        "Check current clothing warmth",
+        "Rain and swimming add wetness",
+        "Wind can increase cooling",
+        "A lit firepit supplies heat"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Cold weather punishes unprepared players before it becomes visibly dramatic.</p>"
+          "h": "What to do if you start shivering",
+          "body": "<p>Get out of the water or rain. Move inside a room the game recognizes and stand near a lit firepit while you dry. If you only have an outdoor fire, get close to it. Its warmth reaches much farther inside an enclosed room.</p><p>Shivering and arms drawn tight against your body are signs of dangerous cold. Warm up before you resume the trip. A roof can keep rain off you even when the space underneath does not count as an enclosed room.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Seasons",
-            "Freezing risk",
-            "Clothing warmth",
-            "Overheating",
-            "Regional climate",
-            "Travel planning"
-          ]
+          "h": "Why the same walk feels colder after a swim",
+          "body": "<p>Press <strong>C</strong> with the default controls to see the local air temperature. Then check your clothing tooltips. Use the current warmth of each piece because worn clothes can give less protection than their maximum value.</p><p>For an example, take 3°C air and 4°C of current clothing warmth. The game starts the outdoor calculation at 7°C when dry. Wetness uses a scale from 0 to 1. For the penalty, subtract 0.10, keep at least zero and multiply by 15°C.</p><ul><li><strong>60% wet.</strong> (0.60 − 0.10) × 15°C costs 7.5°C, taking the calculation from 7°C to −0.5°C.</li><li><strong>Fully wet.</strong> The penalty reaches 13.5°C, taking the same calculation to −6.5°C.</li></ul>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Decide whether to cross again",
+          "body": "<p>Those numbers are inputs to the cooling calculation. Your body temperature changes over time. The game also accounts for wind, shelter and nearby heat, so the arithmetic alone cannot tell you how many minutes you can stay outside.</p><p>For a dry detour around a lake, compare the extra walking time with the chance to warm up on the far bank. If the only fire is on this side and the <a href=\"/survival/weather/\">weather is turning wet</a>, dry off here and take the route that avoids another swim.</p>"
         }
       ],
       "related": [
         {
-          "label": "Seasons",
-          "href": "/survival"
+          "label": "Protect a fire from precipitation",
+          "href": "/survival/weather/"
         },
         {
-          "label": "Freezing risk",
-          "href": "/survival"
+          "label": "Plan winter food supplies",
+          "href": "/guides/survive-winter/"
         },
         {
-          "label": "Clothing warmth",
-          "href": "/survival"
+          "label": "Read the blue gear underground",
+          "href": "/survival/temporal-stability/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Vintage Story 1.22.7 Survival, unmodded. True Winters enabled. The example compares outdoor conditions while standing still, with no sprint bonus or nearby heat.",
+      "references": [
+        {
+          "label": "Vintage Story Wiki · True Winters, shivering, rooms and heat sources",
+          "url": "https://wiki.vintagestory.at/Temperature"
+        },
+        {
+          "label": "Vintage Story Wiki · current and maximum clothing warmth",
+          "url": "https://wiki.vintagestory.at/Clothes"
+        },
+        {
+          "label": "Vintage Story Wiki · local air temperature and precipitation",
+          "url": "https://wiki.vintagestory.at/Weather"
+        },
+        {
+          "label": "Anego Studios 1.22.7 · wetness, clothing, wind and the temperature calculation",
+          "url": "https://github.com/anegostudios/vssurvivalmod/blob/849fa8cad9e392368566efc7474e73db6404a145/Entity/Behavior/BehaviorBodyTemperature.cs"
+        }
       ]
     },
     {
       "category": "survival",
       "id": "temporal-stability",
       "title": "Temporal Stability",
-      "summary": "Temporal mechanics turn exploration into a risk-management problem.",
+      "summary": "Read the blue gear before going deeper. Learn where to recover and how much time a temporal storm warning leaves for the trip home.",
       "keyInfo": [
-        "Stability loss",
-        "Temporal storms",
-        "Rifts",
-        "Gear decay",
-        "Recovery habits",
-        "Safe-room planning"
+        "Counterclockwise means loss",
+        "Clockwise means recovery",
+        "Damage below 13%",
+        "Storm warnings appear in chat"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Temporal mechanics turn exploration into a risk-management problem.</p>"
+          "h": "Mark a place to recover before you descend",
+          "body": "<p>Watch the blue gear above your hotbar. The blue fill shows how much stability you have left. A fast counterclockwise turn warns of a particularly unstable spot. Move until the gear turns clockwise and the blue starts to return. Remember that spot for your way back.</p><p>Most of the surface is stable, but a mine entrance can still be a poor place to rest. If a visible rift is nearby, put some distance between you and the rift first. Check the gear again before you wait there.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Stability loss",
-            "Temporal storms",
-            "Rifts",
-            "Gear decay",
-            "Recovery habits",
-            "Safe-room planning"
-          ]
+          "h": "When to leave a mine",
+          "body": "<p>Suppose your gear drains on the way down and turns clockwise on a ledge partway back up. Take a break on that ledge. If it still drains there, keep retracing your route. Depth is a useful clue, but some underground areas are stable.</p><p><strong>Leave a margin for the climb.</strong> In this version the server checks for damage below 13% personal stability. The gear can still have some blue left when you start getting hurt. Treat that threshold as a danger sign, never a target for turning back.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
+          "h": "Can you make it back after the warning?",
+          "body": "<p>Read the wording in chat. On a 24-hour game day, the game can send <strong>approaching</strong> with more than 3% and less than 35% of a day remaining before the storm. That puts the warning between 43 minutes 12 seconds and 8 hours 24 minutes before it starts. The <strong>imminent</strong> message leaves at most 2% of a day, or 28 minutes 48 seconds. You may see either message later.</p><p>If your return trip takes 40 in-game minutes, waiting for imminent leaves you at least 11 minutes 12 seconds short. Start back on the earlier warning. If you are already too far out, pick a closer place you can defend.</p>"
         },
         {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "What changes during a storm?",
+          "body": "<p>A temporal storm lowers area stability across the world. Even a familiar recovery spot can become unstable, and drifters can spawn indoors if they have room. Watch your surroundings as well as the gear. Once the storm passes, check the direction again.</p><p>If you also have to cross open ground in rain, check your <a href=\"/survival/body-temperature/\">cold exposure</a> before you leave. A place that restores stability may still leave you wet and cold.</p>"
         }
       ],
       "related": [
         {
-          "label": "Stability loss",
-          "href": "/survival"
+          "label": "Read local weather",
+          "href": "/survival/weather/"
         },
         {
-          "label": "Temporal storms",
-          "href": "/survival"
+          "label": "Warm up after a wet crossing",
+          "href": "/survival/body-temperature/"
         },
         {
-          "label": "Rifts",
-          "href": "/survival"
+          "label": "Plan food for a winter stay",
+          "href": "/guides/survive-winter/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Vintage Story 1.22.7 Survival, unmodded. Temporal stability and storms enabled, visible rifts and a 24-hour game day.",
+      "references": [
+        {
+          "label": "Vintage Story Wiki · blue gear, local stability and recovery",
+          "url": "https://wiki.vintagestory.at/Temporal_stability"
+        },
+        {
+          "label": "Vintage Story Wiki · stability loss near visible rifts",
+          "url": "https://wiki.vintagestory.at/Temporal_rift"
+        },
+        {
+          "label": "Anego Studios 1.22.7 · server damage check for personal stability",
+          "url": "https://github.com/anegostudios/vssurvivalmod/blob/849fa8cad9e392368566efc7474e73db6404a145/Systems/TemporalStability/BehaviorTemporalStabilityAffected.cs"
+        },
+        {
+          "label": "Anego Studios 1.22.7 · approaching and imminent warning conditions",
+          "url": "https://github.com/anegostudios/vssurvivalmod/blob/849fa8cad9e392368566efc7474e73db6404a145/Systems/TemporalStability/TemporalStability.cs"
+        },
+        {
+          "label": "Vintage Story Wiki · storm effects and drifter spawns",
+          "url": "https://wiki.vintagestory.at/Temporal_storm"
+        }
       ]
     },
     {
       "category": "survival",
       "id": "weather",
       "title": "Weather",
-      "summary": "Rain, snow, wind and storms reshape travel, farming and survival routines.",
+      "summary": "Read the rainfall label, protect a pit kiln before lighting it and decide which outdoor work can wait when rain starts.",
       "keyInfo": [
-        "Rainfall",
-        "Snow cover",
-        "Storm visibility",
-        "Wind",
-        "Crop effects",
-        "Route safety"
+        "C shows local temperature",
+        "Rainfall describes the climate",
+        "Rain can water farmland",
+        "Exposed kilns can go out"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Rain, snow, wind and storms reshape travel, farming and survival routines.</p>"
+          "h": "Does “Common” mean it will rain today?",
+          "body": "<p>Press <strong>C</strong> with the default controls. The temperature is a current reading, while the rainfall label describes the local climate. “Common” gives you no start time or percentage chance of rain today. Weather varies by region, so check conditions again when you reach your work site.</p><p>Watch for thickening clouds and fog in the rain. A clear sky at home gives you little assurance that a distant workshop will stay dry.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Rainfall",
-            "Snow cover",
-            "Storm visibility",
-            "Wind",
-            "Crop effects",
-            "Route safety"
-          ]
+          "h": "Roof the kiln before you light it",
+          "body": "<p>Build a nonflammable roof above the pit kiln to keep rain and snow off the fire. Leave space for the flame above the pit. If precipitation puts it out, relighting starts the full firing time again.</p><p>Suppose a firewood kiln starts at 06:00. A full firing takes 20 in-game hours, so it should finish at 02:00 the next day. If rain puts it out at 18:00, those first 12 hours are lost. Relight at 19:00 under cover and the new finish time is 15:00 the next day.</p><p>That is a 13-hour delay, counting the hour spent getting the fire going again. Check the fuel before planning your next batch. A charcoal firing takes 10 in-game hours.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Which job should you do in the rain?",
+          "body": "<ul><li><strong>Cooking.</strong> Check the firepit first. Precipitation can put out an exposed fire, so keep the cooking spot under cover.</li><li><strong>Smithing.</strong> Shelter both the forge and the anvil. Even if the forge stays lit, rain can cool the work on an exposed anvil.</li><li><strong>Farming.</strong> Rain can irrigate exposed farmland. Check the soil before spending time watering it by hand.</li></ul><p>If the rain catches you far from home, check for <a href=\"/survival/body-temperature/\">signs of cold</a> before stopping to work. Wetness can change how quickly you cool down even if the air temperature stays the same.</p>"
         }
       ],
       "related": [
         {
-          "label": "Rainfall",
-          "href": "/survival"
+          "label": "Dry off and warm up",
+          "href": "/survival/body-temperature/"
         },
         {
-          "label": "Snow cover",
-          "href": "/survival"
+          "label": "Work a hot iron bloom",
+          "href": "/smithing/iron-production/"
         },
         {
-          "label": "Storm visibility",
-          "href": "/survival"
+          "label": "Budget winter provisions",
+          "href": "/guides/survive-winter/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Vintage Story 1.22.7 Survival, unmodded. Local weather and standard pit kilns. Firing times use the in-game clock.",
+      "references": [
+        {
+          "label": "Vintage Story Wiki · local patterns, rainfall labels and exposed equipment",
+          "url": "https://wiki.vintagestory.at/Weather"
+        },
+        {
+          "label": "Vintage Story Wiki · roofing and the fuel duration table",
+          "url": "https://wiki.vintagestory.at/Pit_kiln"
+        },
+        {
+          "label": "Anego Studios 1.22.7 · firing deadline on each ignition",
+          "url": "https://github.com/anegostudios/vssurvivalmod/blob/849fa8cad9e392368566efc7474e73db6404a145/BlockEntity/BEPitKiln.cs"
+        },
+        {
+          "label": "Vintage Story Wiki · soil moisture and watering",
+          "url": "https://wiki.vintagestory.at/Farming"
+        },
+        {
+          "label": "Anego Studios 1.22.7 · exposure to precipitation and cooling",
+          "url": "https://github.com/anegostudios/vssurvivalmod/blob/849fa8cad9e392368566efc7474e73db6404a145/Entity/Behavior/BehaviorBodyTemperature.cs"
+        }
       ]
     },
     {
