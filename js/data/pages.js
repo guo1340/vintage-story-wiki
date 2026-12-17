@@ -316,66 +316,60 @@
       "category": "survival",
       "id": "hunger-nutrition",
       "title": "Hunger & Nutrition",
-      "summary": "Nutrition is a long-term survival system, not just a hunger bar.",
+      "summary": "If your satiety bar is full, save the next meal. Wait until you are hungry and choose an ingredient from a food group that is running low.",
       "keyInfo": [
-        "Satiety",
-        "Nutrition categories",
-        "Balanced meals",
-        "Healing effects",
-        "Food penalties",
-        "Pantry planning"
+        "Green bar shows satiety",
+        "Five nutrient groups",
+        "Full satiety stops nutrition gain",
+        "Check the character screen"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Nutrition is a long-term survival system, not just a hunger bar.</p>"
+          "h": "Find the missing food group",
+          "body": "<p>Look at the green satiety bar above the hotbar, then open the character screen. The five nutrition bars track grain, fruit, vegetables, protein and dairy. They can look very different after several meals that all use the same ingredients. Raising nutrition increases maximum health.</p><p>Suppose the grain bar looks good but fruit is low. The next time you <a href=\"/farming/cooking/\">cook porridge</a>, add fruit to the grain. If protein is low instead, plan a separate meal with a protein source such as meat. Adding more grain alone will not cover that gap.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Satiety",
-            "Nutrition categories",
-            "Balanced meals",
-            "Healing effects",
-            "Food penalties",
-            "Pantry planning"
-          ]
+          "h": "Count the space left in the bar",
+          "body": "<p>Use a single food group for this example. The documented rule gives 40 nutrition per 100 satiety actually restored, provided that nutrient has room to rise. Assume a maximum of 1,500 satiety and a food offering 100.</p><ul><li>At 1,400, all 100 fit. That contributes 40 nutrition.</li><li>At 1,450, only 50 fit. Half the gain is 20 nutrition.</li><li>At 1,500, no satiety fits. Nutrition gain is zero.</li></ul><p>Those are example gains from eating. They do not predict how long a meal lasts. Watch the bar after a bite if your settings differ.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "When hunger returns quickly",
+          "body": "<p>Sprinting and carrying an item in your off hand can increase demand. Try walking the same safe route with that hand empty and compare the bar. Keep your light when you need it. A cooked meal can also delay the next drop, so start each comparison under similar conditions.</p><p>Use your own consumption when you <a href=\"/guides/survive-winter/\">budget for winter</a>. A full bar on departure tells you very little about the cost of a long trip.</p>"
         }
       ],
       "related": [
         {
-          "label": "Satiety",
-          "href": "/survival"
+          "label": "Cook a batch of porridge",
+          "href": "/farming/cooking/"
         },
         {
-          "label": "Nutrition categories",
-          "href": "/survival"
+          "label": "Check a cellar",
+          "href": "/building/cellars/"
         },
         {
-          "label": "Balanced meals",
-          "href": "/survival"
+          "label": "Plan food for winter",
+          "href": "/guides/survive-winter/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Base Survival example using the wiki’s Satiety revision 418668. No class, equipment or server adjustments are included. The example assumes space in the relevant nutrient bar.",
+      "references": [
+        {
+          "label": "Hunger, nutrition gain and activity costs",
+          "url": "https://wiki.vintagestory.at/Satiety"
+        },
+        {
+          "label": "Meal recipes, slot ratios and serving with a bowl",
+          "url": "https://wiki.vintagestory.at/Meal"
+        },
+        {
+          "label": "Porridge ingredients and optional fruit",
+          "url": "https://wiki.vintagestory.at/Porridge"
+        }
       ]
     },
     {
@@ -1231,66 +1225,60 @@
       "category": "farming",
       "id": "cooking",
       "title": "Cooking",
-      "summary": "Meals are a nutrition tool, a healing tool and a storage strategy.",
+      "summary": "For four servings of plain porridge, put four grain in each of the first two pot slots. Check for the meal name before adding fuel.",
       "keyInfo": [
-        "Stews",
-        "Pies",
-        "Bread",
-        "Nutrition optimization",
-        "Ingredient pairing",
-        "Travel meals"
+        "Plain porridge uses two grain per serving",
+        "Six servings fit in one batch",
+        "A bowl takes one serving",
+        "A crock holds four servings"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Meals are a nutrition tool, a healing tool and a storage strategy.</p>"
+          "h": "Read the pot before you light the fire",
+          "body": "<p>Put a cooking pot on a fueled firepit and open the firepit. Look for four ingredient slots. For this first recipe, split one kind of grain between the first two slots. Leave the last two empty.</p><p>Check for the porridge name at the top of the cooking window. If you have eight grain in one slot, split it into two stacks of four. The recipe checks the contents of the slots. A single pile with the right total misses the second ingredient.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Stews",
-            "Pies",
-            "Bread",
-            "Nutrition optimization",
-            "Ingredient pairing",
-            "Travel meals"
-          ]
+          "h": "Make the batch fit your containers",
+          "body": "<p>Suppose you have twelve grain, an empty crock and two empty bowls. You could put six grain in each of the two slots and cook six servings. Fill the crock with four. Take one serving in each bowl for the two people eating now.</p><p>If nobody is eating yet, cook just four servings and put all four in the crock. Two stacks of four use eight grain, leaving four uncooked. You can turn those four into two more servings later.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Add fruit without breaking the recipe",
+          "body": "<p>To make four servings with fruit, keep the four grain in each of the first two slots. Put four pieces of suitable fruit in the third slot. If you have only three, either make three servings with three in each occupied slot or leave the fruit out. Look for the meal name again after changing the stacks.</p><p>Use an empty bowl on a pot or filled crock to serve food. Before putting the crock away, <a href=\"/building/cellars/\">check how quickly food spoils on the shelf</a>.</p>"
         }
       ],
       "related": [
         {
-          "label": "Stews",
-          "href": "/farming"
+          "label": "Read your nutrition bars",
+          "href": "/survival/hunger-nutrition/"
         },
         {
-          "label": "Pies",
-          "href": "/farming"
+          "label": "Check a cellar",
+          "href": "/building/cellars/"
         },
         {
-          "label": "Bread",
-          "href": "/farming"
+          "label": "Plan food for winter",
+          "href": "/guides/survive-winter/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Base-game Survival. The wiki recipe pages carry no build stamp. Check the meal name in your cooking window, especially on a modded server.",
+      "references": [
+        {
+          "label": "Meal recipes, slot ratios and serving with a bowl",
+          "url": "https://wiki.vintagestory.at/Meal"
+        },
+        {
+          "label": "Porridge ingredients and optional fruit",
+          "url": "https://wiki.vintagestory.at/Porridge"
+        },
+        {
+          "label": "Crock capacity and serving food",
+          "url": "https://wiki.vintagestory.at/Crock"
+        }
       ]
     },
     {
@@ -2421,66 +2409,60 @@
       "category": "building",
       "id": "cellars",
       "title": "Cellars",
-      "summary": "A cellar is a food-preservation machine disguised as a room.",
+      "summary": "Start with a three by three room two blocks high inside. Check the perish speed on a shelf before digging deeper.",
       "keyInfo": [
-        "Temperature",
-        "Depth",
-        "Shelves",
-        "Crock layout",
-        "Access",
-        "Expansion"
+        "Count the inside dimensions",
+        "Keep sunlight out",
+        "Close gaps with full blocks",
+        "Compare matching shelves"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>A cellar is a food-preservation machine disguised as a room.</p>"
+          "h": "Build a small test room",
+          "body": "<p>Leave a clear interior of three by three by two blocks. Make the floor, ceiling and walls from full stone or soil blocks. With a one-block shell on every side, the outside dimensions are five by five by four. Count the access opening as part of that outline.</p><p>For a first test, close the entrance with a solid block. Check for a missing roof block before changing the floor. You can build above ground. Going underground helps block sunlight, but depth alone gives no bonus.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Temperature",
-            "Depth",
-            "Shelves",
-            "Crock layout",
-            "Access",
-            "Expansion"
-          ]
+          "h": "Compare two shelves",
+          "body": "<p>Put a crock of porridge on a shelf. Read the stored food perish speed in the block information display. Compare it with the same kind of shelf outside under similar conditions. A smaller number means slower spoilage.</p><p>For example, suppose the outside shelf reads 0.50 and the inside one reads 0.25. The same food would last twice as long inside if those rates stayed fixed. Four times as long would be the comparison with a rate of 1.00. These readings are examples. Check the values in your world.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "If the new room performs poorly",
+          "body": "<p>Try closing the door and shading the approach. Even a closed door can let sunlight through. If you used chiseled blocks or slabs, replace them temporarily with full stone blocks. Recheck the same shelf after each change.</p><p>For a straightforward expansion, stay within seven blocks on each interior axis. The Room reference describes an exception for some longer rooms. The older food guide gives a stricter limit. The small layout above fits both.</p>"
         }
       ],
       "related": [
         {
-          "label": "Temperature",
-          "href": "/building"
+          "label": "Cook a batch of porridge",
+          "href": "/farming/cooking/"
         },
         {
-          "label": "Depth",
-          "href": "/building"
+          "label": "Read your nutrition bars",
+          "href": "/survival/hunger-nutrition/"
         },
         {
-          "label": "Shelves",
-          "href": "/building"
+          "label": "Plan food for winter",
+          "href": "/guides/survive-winter/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Unmodded example. The Room reference was checked for 1.21.2 and Food preservation for 1.20.10. Confirm performance in your own build with the shelf display.",
+      "references": [
+        {
+          "label": "Room size, enclosure and sunlight",
+          "url": "https://wiki.vintagestory.at/Room"
+        },
+        {
+          "label": "Shelf readings and storage conditions",
+          "url": "https://wiki.vintagestory.at/Food_preservation"
+        },
+        {
+          "label": "Crock capacity and serving food",
+          "url": "https://wiki.vintagestory.at/Crock"
+        }
       ]
     },
     {

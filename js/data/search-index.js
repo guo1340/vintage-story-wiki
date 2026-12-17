@@ -104,7 +104,7 @@
       "title": "Hunger & Nutrition",
       "sub": "Survival",
       "href": "/survival/hunger-nutrition",
-      "tags": "Nutrition is a long-term survival system, not just a hunger bar. Satiety Nutrition categories Balanced meals Healing effects Food penalties Pantry planning"
+      "tags": "If your satiety bar is full, save the next meal. Wait until you are hungry and choose an ingredient from a food group that is running low. Green bar shows satiety Five nutrient groups Full satiety stops nutrition gain Check the character screen Find the missing food group Count the space left in the bar When hunger returns quickly"
     },
     {
       "title": "Body Temperature",
@@ -182,7 +182,7 @@
       "title": "Cooking",
       "sub": "Farming",
       "href": "/farming/cooking",
-      "tags": "Meals are a nutrition tool, a healing tool and a storage strategy. Stews Pies Bread Nutrition optimization Ingredient pairing Travel meals"
+      "tags": "For four servings of plain porridge, put four grain in each of the first two pot slots. Check for the meal name before adding fuel. Plain porridge uses two grain per serving Six servings fit in one batch A bowl takes one serving A crock holds four servings Read the pot before you light the fire Make the batch fit your containers Add fruit without breaking the recipe"
     },
     {
       "title": "Anvil Guide",
@@ -290,7 +290,7 @@
       "title": "Cellars",
       "sub": "Building",
       "href": "/building/cellars",
-      "tags": "A cellar is a food-preservation machine disguised as a room. Temperature Depth Shelves Crock layout Access Expansion"
+      "tags": "Start with a three by three room two blocks high inside. Check the perish speed on a shelf before digging deeper. Count the inside dimensions Keep sunlight out Close gaps with full blocks Compare matching shelves Build a small test room Compare two shelves If the new room performs poorly"
     },
     {
       "title": "World Presets",
