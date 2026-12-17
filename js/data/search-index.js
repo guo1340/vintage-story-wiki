@@ -128,13 +128,13 @@
       "title": "Knapping",
       "sub": "Crafting",
       "href": "/crafting/knapping",
-      "tags": "Stone toolmaking is the first craft that decides how fast your run stabilizes. Stone tools Spear heads Knife blades Axe heads Pattern discipline Resource efficiency"
+      "tags": "Gather two flints and a stick. Choose a knife for dry grass or an axe for felling trees, then chip the orange outline and fit the handle. Starter kit · 2 flint and 1 stick Orange outline · chip here 1 knife pattern yields 1 blade Pick the stone you want to shape Open the recipe menu Cut through the narrow joins Turn the blade into a working knife"
     },
     {
       "title": "Clay Forming",
       "sub": "Crafting",
       "href": "/crafting/clay-forming",
-      "tags": "Clay unlocks cooking, storage, molds and the workshop economy. Vessels Bowls Cooking pots Molds Storage pots Pit kilns"
+      "tags": "Form four bowls from four pieces of clay, place one in each corner of a pit kiln and check the grass layers if firing stalls. 1 clay per bowl Green · add clay Orange · remove clay One pit · 10 dry grass, 8 sticks and fuel Choose a batch before you start Read the colors on the current layer Fit the bowls before adding grass Solve a stalled kiln"
     },
     {
       "title": "Mechanical Power",
@@ -224,7 +224,7 @@
       "title": "Prospecting",
       "sub": "Exploration",
       "href": "/exploration/prospecting",
-      "tags": "Prospecting is one of the most important skills in Vintage Story. Prospecting pick modes Ore density Reading samples Chunk strategy Cave checks Marking results"
+      "tags": "Mark surface copper bits before picking them up. For deeper ore, compare density readings and space node checks to avoid gaps underground. F · change prospecting mode Density · 3 rock samples Node · 1 rock sample when enabled Read results in the chat Info log Start with the evidence underfoot Take a repeatable density reading Compare the same ore in two places Space node checks along a shaft"
     },
     {
       "title": "Traders",

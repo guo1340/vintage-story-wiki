@@ -580,132 +580,143 @@
       "category": "crafting",
       "id": "knapping",
       "title": "Knapping",
-      "summary": "Stone toolmaking is the first craft that decides how fast your run stabilizes.",
+      "summary": "Gather two flints and a stick. Choose a knife for dry grass or an axe for felling trees, then chip the orange outline and fit the handle.",
       "keyInfo": [
-        "Stone tools",
-        "Spear heads",
-        "Knife blades",
-        "Axe heads",
-        "Pattern discipline",
-        "Resource efficiency"
+        "Starter kit · 2 flint and 1 stick",
+        "Orange outline · chip here",
+        "1 knife pattern yields 1 blade"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Stone toolmaking is the first craft that decides how fast your run stabilizes.</p>"
+          "h": "Pick the stone you want to shape",
+          "body": "<p>Look for loose stones on the ground. Two pieces of flint make the simplest kit. If you find a mix of rocks, decide which one will become the tool before you start.</p><p>For example, with granite and sandstone, <strong>shape the granite and strike with the sandstone</strong>. Sandstone is too soft to become the tool, but it works in your hand. Flint, obsidian, granite, andesite, basalt, chert and peridotite can all be shaped into a knife blade.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Stone tools",
-            "Spear heads",
-            "Knife blades",
-            "Axe heads",
-            "Pattern discipline",
-            "Resource efficiency"
-          ]
+          "h": "Open the recipe menu",
+          "body": "<ol><li>Hold flint in your active slot. Aim at solid ground, hold Sneak and right-click. Pick the knife blade when the menu opens.</li><li>Using granite instead? Sneak and right-click to place it on the ground. Hold your second stone and right-click the placed one to see the recipes.</li><li>Check for a flat 10 × 10 grid. Keep the second stone in your hand to work on it.</li></ol>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
+          "h": "Cut through the narrow joins",
+          "body": "<p>Left-click squares outlined in orange. If a large patch of waste touches the blade through a narrow strip, chip through that strip first. The detached patch falls away with it. Save individual clicks for the last few corners.</p><p>The game protects squares the blade needs. If nothing happens, check that you still have a stone selected and aim at the next <em>outlined</em> square. Press <strong>G</strong> to sit closer if a small corner is hard to see.</p>"
         },
         {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Turn the blade into a working knife",
+          "body": "<p>When the last outline disappears, open your inventory with <strong>E</strong>. Combine the blade and one stick in the crafting grid, then take the knife. Try cutting grass with it to gather the dry grass for <a href=\"/crafting/clay-forming/\">your first pit kiln</a>.</p><p><strong>Two players sharing a workpiece?</strong> The person who clears the last square receives the blade. Check their inventory before you start over. For a knife each, finish two blade patterns and bring two sticks. Older guides showing a pair of blades from one pattern predate the change in 1.18.</p>"
         }
       ],
       "related": [
         {
-          "label": "Stone tools",
-          "href": "/crafting"
+          "href": "/getting-started/first-day-guide/",
+          "label": "First day guide"
         },
         {
-          "label": "Spear heads",
-          "href": "/crafting"
-        },
-        {
-          "label": "Knife blades",
-          "href": "/crafting"
+          "href": "/crafting/clay-forming/",
+          "label": "Clay forming"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Vintage Story 1.22 Survival with default controls. The wiki’s Knapping entry has no version stamp. The Knife history records the blade yield change.",
+      "references": [
+        {
+          "label": "Stone choice, grid and shared work",
+          "url": "https://wiki.vintagestory.at/Knapping"
+        },
+        {
+          "label": "Mouse controls and tool assembly",
+          "url": "https://wiki.vintagestory.at/Crafting"
+        },
+        {
+          "label": "Grass harvesting and blade yield",
+          "url": "https://wiki.vintagestory.at/Knife"
+        },
+        {
+          "label": "Felling trees with an axe",
+          "url": "https://wiki.vintagestory.at/Axe"
+        },
+        {
+          "label": "Dry grass for firing pottery",
+          "url": "https://wiki.vintagestory.at/Pit_kiln"
+        },
+        {
+          "label": "Anego Studios · 1.22.7 release",
+          "url": "https://www.vintagestory.at/blog.html/news/v1227-auction-house-upgrades-r449/"
+        }
       ]
     },
     {
       "category": "crafting",
       "id": "clay-forming",
       "title": "Clay Forming",
-      "summary": "Clay unlocks cooking, storage, molds and the workshop economy.",
+      "summary": "Form four bowls from four pieces of clay, place one in each corner of a pit kiln and check the grass layers if firing stalls.",
       "keyInfo": [
-        "Vessels",
-        "Bowls",
-        "Cooking pots",
-        "Molds",
-        "Storage pots",
-        "Pit kilns"
+        "1 clay per bowl",
+        "Green · add clay",
+        "Orange · remove clay",
+        "One pit · 10 dry grass, 8 sticks and fuel"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Clay unlocks cooking, storage, molds and the workshop economy.</p>"
+          "h": "Choose a batch before you start",
+          "body": "<p>Red clay, blue clay and fire clay all work for bowls. One bowl takes one piece of clay. Four pieces make four bowls with the batch recipe. Small items can share a pit, and the kiln uses the same fuel for one bowl as for four, so form the whole set before lighting it.</p><p>Keep some firewood for fuel. Set aside ten dry grass and eight sticks for the kiln itself. If you still need grass, <a href=\"/crafting/knapping/\">knap a knife</a> before you gather it.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Vessels",
-            "Bowls",
-            "Cooking pots",
-            "Molds",
-            "Storage pots",
-            "Pit kilns"
-          ]
+          "h": "Read the colors on the current layer",
+          "body": "<p>Hold clay, aim at solid ground and use <strong>Shift + right-click</strong>. Choose the bowl recipe you want. Right-click to add clay where the guide is green. Left-click to remove any orange excess. Finish the current layer to reveal the next one.</p><p>Press <strong>F</strong> to change brush size. Try the 1 × 1 brush around the rim. When the new outline matches the layer below it, select Copy to repeat that layer. If the bowl widens, switch back to a brush and fill the green edge. Check your inventory for the raw bowls once you finish.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
+          "h": "Fit the bowls before adding grass",
+          "body": "<p>Pick an open spot well away from buildings and flammable blocks. Clear vegetation and dig a one-block-deep pit surrounded by full, nonflammable blocks. A path block at the edge can keep the pit from accepting grass.</p><p>Hold Sneak and right-click a corner of the pit floor with a raw bowl. Use the other corners for the rest. If the first bowl sits in the center and blocks the next one, right-click to pick it back up and aim closer to a corner.</p>"
         },
         {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Solve a stalled kiln",
+          "body": "<ol><li>Use Sneak and right-click to add five pairs of dry grass. If you brought nine, four layers use eight and the remaining single piece will seem to do nothing. Fetch one more to complete the fifth pair.</li><li>Add two groups of four sticks, then add firewood until the interaction hint offers ignition. Use Sneak and right-click with a lit torch or a firestarter.</li><li>Protect the pit from rain and snow with a nonflammable roof. Precipitation can extinguish the fire and reset progress.</li></ol><p>If the flames stop early, check the item names before taking the bowls out. Finished pottery loses the <strong>raw</strong> label, and the fuel disappears. If the bowls are still raw after a shower, shelter the pit and relight it.</p>"
         }
       ],
       "related": [
         {
-          "label": "Vessels",
-          "href": "/crafting"
+          "href": "/crafting/knapping/",
+          "label": "Knapping a knife"
         },
         {
-          "label": "Bowls",
-          "href": "/crafting"
-        },
-        {
-          "label": "Cooking pots",
-          "href": "/crafting"
+          "href": "/farming/cooking/",
+          "label": "Cooking"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Vintage Story Survival with default controls. The wiki marks Clay forming as checked for 1.20.7 and Pit kiln for 1.19.8. Confirm the fuel and firing time in your build’s Handbook.",
+      "references": [
+        {
+          "label": "One-bowl and four-bowl recipes",
+          "url": "https://wiki.vintagestory.at/Bowl"
+        },
+        {
+          "label": "Clays, layers and brush controls",
+          "url": "https://wiki.vintagestory.at/Clay_forming"
+        },
+        {
+          "label": "Starting pottery on solid ground",
+          "url": "https://wiki.vintagestory.at/Crafting"
+        },
+        {
+          "label": "Placement, firing materials and completion",
+          "url": "https://wiki.vintagestory.at/Pit_kiln"
+        },
+        {
+          "label": "Obtaining dry grass",
+          "url": "https://wiki.vintagestory.at/Knife"
+        },
+        {
+          "label": "Anego Studios · 1.22.7 release",
+          "url": "https://www.vintagestory.at/blog.html/news/v1227-auction-house-upgrades-r449/"
+        }
       ]
     },
     {
@@ -1682,66 +1693,68 @@
       "category": "exploration",
       "id": "prospecting",
       "title": "Prospecting",
-      "summary": "Prospecting is one of the most important skills in Vintage Story.",
+      "summary": "Mark surface copper bits before picking them up. For deeper ore, compare density readings and space node checks to avoid gaps underground.",
       "keyInfo": [
-        "Prospecting pick modes",
-        "Ore density",
-        "Reading samples",
-        "Chunk strategy",
-        "Cave checks",
-        "Marking results"
+        "F · change prospecting mode",
+        "Density · 3 rock samples",
+        "Node · 1 rock sample when enabled",
+        "Read results in the chat Info log"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Prospecting is one of the most important skills in Vintage Story.</p>"
+          "h": "Start with the evidence underfoot",
+          "body": "<p>If you find surface copper bits, place a waypoint there while you can still see them. They mark a shallow deposit below. Density Search excludes surface copper, so a poor deep reading is no reason to abandon that marker.</p><p>Take an ordinary <strong>pickaxe</strong> to collect the ore. Keep the prospecting pick for rock samples. Blocks broken with it yield no materials, including ore blocks.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Prospecting pick modes",
-            "Ore density",
-            "Reading samples",
-            "Chunk strategy",
-            "Cave checks",
-            "Marking results"
-          ]
+          "h": "Take a repeatable density reading",
+          "body": "<ol><li>Hold the prospecting pick, press <strong>F</strong> and select Density Search. Choose a line of exposed rock and break the first block where you want the reading centered.</li><li>Stay at the same height. Sample five blocks east, then another five east. The three positions are 0, 5 and 10 along that line. There are four untouched blocks between each adjacent pair.</li><li>Open the chat window’s Info log. Record the first position and the value for the ore you want. Repeat the layout in another area.</li></ol><p>This short line keeps all three samples close together. If the game reports a sample too far away, treat the newest block as the start of a fresh set and take two more nearby.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
+          "h": "Compare the same ore in two places",
+          "body": "<p>The result estimates how common an ore could be in the vertical column at your <em>first</em> sample. Read <strong>‰</strong> as parts per thousand. Suppose copper reads 2‰ near camp and 4‰ across the valley. For a dedicated copper trip, try the second site first if access is similar.</p><p>That larger figure gives you a place to investigate. It cannot tell you how many blocks you will collect or guarantee a vein at your chosen depth.</p>"
         },
         {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Space node checks along a shaft",
+          "body": "<p>Switch to Node Search with <strong>F</strong> and break one rock block. With the default radius of six, the scan covers a cube extending six blocks in each direction from the sample. On one vertical line that gives you <strong>6 + 1 + 6 = 13 levels</strong>, counting the center.</p><p>Keep X and Z fixed. A check at Y = 80 covers levels 74 through 86. The next one at Y = 67 covers 61 through 73. Move that second check down to 66 and you miss level 73. Use the closer pair if you want continuous coverage.</p><p>A blank result only rules out detectable ore in that scan. After a positive reading, sample nearby rock in shorter steps and compare the reports before widening your tunnel. Check your world settings first if the mode is missing. Radius zero disables it, and a radius of four covers nine levels per check.</p>"
         }
       ],
       "related": [
         {
-          "label": "Prospecting pick modes",
-          "href": "/exploration"
+          "href": "/guides/copper-guide/",
+          "label": "Copper guide"
         },
         {
-          "label": "Ore density",
-          "href": "/exploration"
+          "href": "/exploration/cave-exploration/",
+          "label": "Cave exploration"
         },
         {
-          "label": "Reading samples",
-          "href": "/exploration"
+          "href": "/world-generation/ore-abundance/",
+          "label": "Ore abundance"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Vintage Story 1.22.7 Survival. The Mining and Prospecting Pick pages give different maximum sample distances. This example stays within both. Node spacing assumes the stated world radius.",
+      "references": [
+        {
+          "label": "Mining in 1.22.7, density readings and node radius",
+          "url": "https://wiki.vintagestory.at/Mining"
+        },
+        {
+          "label": "Mode selection and sample limits",
+          "url": "https://wiki.vintagestory.at/Prospecting_Pick"
+        },
+        {
+          "label": "Examples of comparing nearby node readings",
+          "url": "https://wiki.vintagestory.at/Guide:Prospecting"
+        },
+        {
+          "label": "Anego Studios · 1.22.7 release",
+          "url": "https://www.vintagestory.at/blog.html/news/v1227-auction-house-upgrades-r449/"
+        }
       ]
     },
     {

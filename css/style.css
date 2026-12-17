@@ -36,11 +36,14 @@ body {
   color: var(--ash);
   font: 15px/1.65 var(--body-font);
 }
-body.is-loading { overflow: hidden; }
-body.is-loading main {
-  opacity: 0;
-  transform: translateY(10px);
-  pointer-events: none;
+/* Static pages stay readable when the loader cannot run. */
+@media (scripting: enabled) {
+  body.is-loading { overflow: hidden; }
+  body.is-loading main {
+    opacity: 0;
+    transform: translateY(10px);
+    pointer-events: none;
+  }
 }
 body.app-ready main {
   opacity: 1;
