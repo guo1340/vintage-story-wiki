@@ -3509,133 +3509,92 @@
     {
       "category": "updates",
       "id": "patch-notes",
-      "title": "Patch Notes",
-      "summary": "Track major changes that affect survival, crafting, world generation and mods.",
+      "title": "Vintage Story Patch Notes for 1.22.7 and 1.23 Preview",
+      "summary": "Find the auction search box in stable 1.22.7 and check which melee and swimming changes belong to the 1.23.0-pre.1 preview.",
       "keyInfo": [
-        "Version changes",
-        "Balance shifts",
-        "New systems",
-        "Mod impact",
-        "Save safety",
-        "Where to verify"
+        "1.22.7 stable",
+        "Auction search",
+        "75 listings",
+        "1.23.0-pre.1 preview",
+        "Melee combat"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Track major changes that affect survival, crafting, world generation and mods.</p>"
+          "h": "August 16, 2026 · Where is auction search?",
+          "body": "<p>In the stable 1.22.7 release the search box appears once the auction list has at least 75 entries by default. A small server can run the correct build and still show no search controls. Count the listings before reinstalling a UI mod.</p><p>For a shorter list, try <code>.cf auctionSearchbarThreshold 20</code>. This sets the threshold to 20 listings. A market with 30 entries should now qualify, while a list of 12 is still below the cutoff. Use <code>.cf auctionSearchbarThreshold 75</code> to return to the published default.</p><p>The patch also changed how purchases count toward the buyer’s limit. If you hit a limit after buying several lots, account for those purchases before assuming a missing search box or a bad filter caused the problem.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Version changes",
-            "Balance shifts",
-            "New systems",
-            "Mod impact",
-            "Save safety",
-            "Where to verify"
-          ]
+          "h": "November 19, 2026 · What to try in 1.23.0-pre.1",
+          "body": "<p>The combat update is a preview. Use a separate test world if you want to compare it with your stable game. Tyron describes experimental hit detection that follows the weapon during a swing, more varied attacks and changes to knockback.</p><p>Try a familiar weapon on level ground first. Compare the same attack in tall grass and then near water with room to retreat. Attacks can pass through tall grass in this preview, while fighting from the water is less effective. Keep an escape route on land.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Reporting a combat difference",
+          "body": "<p>Include the full build, whether experimental hit detection was enabled, the weapon, the target and where both were standing. A missed blow in shallow water and a missed blow on dry ground give very different starting points for a bug report.</p>"
         }
       ],
       "related": [
         {
-          "label": "Version changes",
-          "href": "/updates"
+          "label": "Trading",
+          "href": "/exploration/traders/"
         },
         {
-          "label": "Balance shifts",
-          "href": "/updates"
-        },
-        {
-          "label": "New systems",
-          "href": "/updates"
+          "label": "Weapons",
+          "href": "/creatures/weapons/"
         }
       ],
-      "sources": [
-        "officialWiki",
-        "officialSite"
+      "lastUpdated": "2026-12-17",
+      "releaseSources": [
+        {
+          "label": "Tyron · 1.22.7 auction house changes",
+          "url": "https://www.vintagestory.at/blog.html/news/v1227-auction-house-upgrades-r449/"
+        },
+        {
+          "label": "Tyron · 1.23.0-pre.1 combat preview",
+          "url": "https://www.vintagestory.at/blog.html/news/v1230-pre1-the-combat-nature-and-fancy-physics-update-r450/"
+        }
       ]
     },
     {
       "category": "updates",
       "id": "upcoming-features",
-      "title": "Upcoming Features",
-      "summary": "Use upcoming-feature notes as planning context, not guaranteed strategy.",
+      "title": "Upcoming Features in the 1.23 Mechanical Power Preview",
+      "summary": "Check how a 1.22 windmill design translates to the November 19 preview, including rotor clearance, angled gears and clutches.",
       "keyInfo": [
-        "Roadmap caution",
-        "Developer posts",
-        "Testing branches",
-        "Mod readiness",
-        "Content planning",
-        "Source checks"
+        "1.23.0-pre.1",
+        "November 19, 2026",
+        "Windmills",
+        "Clutches"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Use upcoming-feature notes as planning context, not guaranteed strategy.</p>"
+          "h": "What to check before rebuilding a mill",
+          "body": "<p>The November 19, 2026 preview changes the obstruction test from a square to a radius around the rotor. A roof corner that looked like an obstacle in an earlier version may fall outside the new check. Try the rotor in a test world with the same roof dimensions before tearing down a tower.</p><p>Check which end of the axle you selected. The preview attaches the rotor to the available end you choose.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Roadmap caution",
-            "Developer posts",
-            "Testing branches",
-            "Mod readiness",
-            "Content planning",
-            "Source checks"
-          ]
+          "h": "What replaces a transmission block?",
+          "body": "<p>In this preview, the clutch engages two angled gears facing each other. Old transmission blocks drop two angled gears when broken. Photograph the old arrangement before dismantling anything and test one clutch with a single load.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Does a grinding wheel interrupt power?",
+          "body": "<p>The preview lets power continue along the wheel axle. Place a load beyond the wheel and check whether that load turns. Then reload the test world and inspect the line again. The notes also describe a fix for networks that stayed stopped after a chunk reload. Confirm your server build before using this layout in a shared workshop.</p>"
         }
       ],
       "related": [
         {
-          "label": "Roadmap caution",
-          "href": "/updates"
+          "label": "Mechanical power",
+          "href": "/crafting/mechanical-power/"
         },
         {
-          "label": "Developer posts",
-          "href": "/updates"
-        },
-        {
-          "label": "Testing branches",
-          "href": "/updates"
+          "label": "Windmills",
+          "href": "/guides/build-a-windmill/"
         }
       ],
-      "sources": [
-        "officialWiki",
-        "officialSite"
+      "lastUpdated": "2026-12-17",
+      "releaseSources": [
+        {
+          "label": "Tyron · 1.23.0-pre.1 combat preview",
+          "url": "https://www.vintagestory.at/blog.html/news/v1230-pre1-the-combat-nature-and-fancy-physics-update-r450/"
+        }
       ]
     }
   ]

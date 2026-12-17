@@ -19,8 +19,9 @@
   const ageLabels = ['Stone', 'Copper', 'Bronze', 'Iron', 'Steel'];
 
   function adSlot(kind) {
+    if (D.infoPages[route().split('/')[1]]) return '';
     const banner = kind === 'banner';
-    return `<div class="ad-slot ad-${esc(kind)}" role="complementary" aria-label="Advertisement"><span class="ad-label">Notice Board</span><ins class="adsbygoogle" style="display:block;${banner ? 'width:100%;height:90px;' : ''}" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453" ${banner ? '' : 'data-ad-format="auto"'} data-full-width-responsive="true"></ins></div>`;
+    return `<div class="ad-slot ad-${esc(kind)}" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;${banner ? 'width:100%;height:90px;' : ''}" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453" ${banner ? '' : 'data-ad-format="auto"'} data-full-width-responsive="true"></ins></div>`;
   }
   function loadAds() {
     if (!window.adsbygoogle) return;
@@ -68,6 +69,10 @@
     ld.textContent = JSON.stringify(window.WikiMeta.jsonLdFor(r));
   }
   function sourceNotes(entity) {
+    if (entity?.releaseSources) {
+      const links = entity.releaseSources.map((s) => `<li><a href="${esc(s.url)}">${esc(s.label)}</a></li>`).join('');
+      return `<aside class="source-notes"><b>Developer sources</b><div class="src-meta">Guide updated <time datetime="${esc(entity.lastUpdated)}">${esc(entity.lastUpdated)}</time></div><ul>${links}</ul><a href="https://gamewikihub.com/news/#vintage-story">More Vintage Story news on GameWikiHub</a></aside>`;
+    }
     const list = (entity && entity.sources || ['officialWiki', 'officialSite']).map((k) => D.sourceRegistry[k]).filter(Boolean);
     return `<aside class="source-notes"><b>Field sources</b><div class="src-meta"><span>Updated ${esc(D.site.lastUpdated)}</span><span>${esc(D.site.buildStatus)}</span></div><ul>${list.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a> - ${esc(s.note)}</li>`).join('')}</ul></aside>`;
   }
@@ -126,7 +131,7 @@
   }
   function renderHome() {
     const featured = ['first-day-guide', 'prospecting', 'steel-production', 'crop-farming', 'temporal-storms', 'best-mods'].map((id) => D.pages.find((p) => p.id === id)).filter(Boolean);
-    main.innerHTML = `<section class="workbench-hero"><img src="/assets/images/hero/homepage-hero.svg" alt="Vintage Story voxel wilderness workbench scene" /><div class="hero-shade"><div class="climate-readout"><span>Temp: falling</span><span>Stability: unstable</span><span>Season: early autumn</span></div><div class="hero-copy"><span class="kicker">Uncompromising wilderness field manual</span><h1>Vintage Story Wiki</h1><p>A practical archive for stone-to-steel progression, tactile crafting, seasons, temporal storms, farming, metallurgy and survival in a ruined world reclaimed by nature.</p><div class="hero-actions"><a href="/getting-started/first-day-guide">First Day</a><a href="/crafting/knapping">Knapping</a><a href="/farming/crop-farming">Farming</a><a href="/smithing/steel-production">Steel</a><a href="/survival/temporal-stability">Temporal Stability</a></div></div></div></section>${progressStrip()}${adSlot('banner')}<section class="manual-layout"><div class="manual-grid">${D.categories.map((c, i) => `<a class="manual-card" href="/${esc(c.id)}"><span class="stamp">${ageLabels[i % ageLabels.length]}</span><h3>${esc(c.title)}</h3><p>${esc(c.summary)}</p><small>${['handbook', 'workbench', 'survey', 'archive'][i % 4]}</small></a>`).join('')}</div><aside class="workbench-panel"><div class="journal-title">Pinned Field Notes</div>${featured.map((p) => `<a class="field-link" href="/${esc(p.category)}/${esc(p.id)}"><b>${esc(p.title)}</b><span>${esc(p.summary)}</span></a>`).join('')}</aside></section>${adSlot('in-article')}`;
+    main.innerHTML = `<section class="workbench-hero"><img src="/assets/images/hero/homepage-hero.svg" alt="Vintage Story voxel wilderness workbench scene" /><div class="hero-shade"><div class="climate-readout"><span>Temp: falling</span><span>Stability: unstable</span><span>Season: early autumn</span></div><div class="hero-copy"><span class="kicker">Uncompromising wilderness field manual</span><h1>Vintage Story Wiki</h1><p>A practical archive for stone-to-steel progression, tactile crafting, seasons, temporal storms, farming, metallurgy and survival in a ruined world reclaimed by nature.</p><div class="hero-actions"><a href="/getting-started/first-day-guide">First Day</a><a href="/crafting/knapping">Knapping</a><a href="/farming/crop-farming">Farming</a><a href="/smithing/steel-production">Steel</a><a href="/survival/temporal-stability">Temporal Stability</a></div></div></div></section>${progressStrip()}<nav class="game-news" aria-label="Game updates"><strong>News</strong><a data-gwh-news="vintage-story" href="https://gamewikihub.com/news/#vintage-story">Vintage Story news on GameWikiHub</a><a href="/updates/patch-notes/">Patch guide</a></nav>${adSlot('banner')}<section class="manual-layout"><div class="manual-grid">${D.categories.map((c, i) => `<a class="manual-card" href="/${esc(c.id)}"><span class="stamp">${ageLabels[i % ageLabels.length]}</span><h3>${esc(c.title)}</h3><p>${esc(c.summary)}</p><small>${['handbook', 'workbench', 'survey', 'archive'][i % 4]}</small></a>`).join('')}</div><aside class="workbench-panel"><div class="journal-title">Pinned Field Notes</div>${featured.map((p) => `<a class="field-link" href="/${esc(p.category)}/${esc(p.id)}"><b>${esc(p.title)}</b><span>${esc(p.summary)}</span></a>`).join('')}</aside></section>${adSlot('in-article')}`;
   }
   function renderCategory(id) {
     const c = category(id);

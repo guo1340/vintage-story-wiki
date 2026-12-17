@@ -383,16 +383,16 @@
       "tags": "Modding works best when you manage versions and test changes deliberately. Finding mods Version compatibility Install location Server setup Testing Backups"
     },
     {
-      "title": "Patch Notes",
+      "title": "Vintage Story Patch Notes for 1.22.7 and 1.23 Preview",
       "sub": "Updates",
       "href": "/updates/patch-notes",
-      "tags": "Track major changes that affect survival, crafting, world generation and mods. Version changes Balance shifts New systems Mod impact Save safety Where to verify"
+      "tags": "Find the auction search box in stable 1.22.7 and check which melee and swimming changes belong to the 1.23.0-pre.1 preview. 1.22.7 stable Auction search 75 listings 1.23.0-pre.1 preview Melee combat"
     },
     {
-      "title": "Upcoming Features",
+      "title": "Upcoming Features in the 1.23 Mechanical Power Preview",
       "sub": "Updates",
       "href": "/updates/upcoming-features",
-      "tags": "Use upcoming-feature notes as planning context, not guaranteed strategy. Roadmap caution Developer posts Testing branches Mod readiness Content planning Source checks"
+      "tags": "Check how a 1.22 windmill design translates to the November 19 preview, including rotor clearance, angled gears and clutches. 1.23.0-pre.1 November 19, 2026 Windmills Clutches"
     },
     {
       "title": "About Vintage Story Wiki",

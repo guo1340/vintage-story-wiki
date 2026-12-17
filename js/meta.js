@@ -98,7 +98,7 @@
         image: seo.ogImage,
         url: seo.canonical,
         datePublished: '2026-05-24',
-        dateModified: S.lastUpdated,
+        dateModified: info.page.lastUpdated || S.lastUpdated,
         author: { '@type': 'Organization', name: S.name },
         publisher,
         mainEntityOfPage: { '@type': 'WebPage', '@id': seo.canonical }
