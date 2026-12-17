@@ -185,16 +185,16 @@
       "tags": "For four servings of plain porridge, put four units of grain in each of the first two slots. Look for porridge in the cooking window. Plain porridge uses two grain per serving Six servings fit in one batch A bowl takes one serving A crock holds four servings Check each ingredient slot Make the batch fit your containers Add fruit without breaking the recipe"
     },
     {
-      "title": "Anvil Guide",
+      "title": "How to forge and weld an iron anvil",
       "sub": "Smithing",
       "href": "/smithing/anvil-guide",
-      "tags": "The anvil is where metal becomes progress, if your heat and hammering are disciplined. Anvil tiers Work item heat Hammer modes Voxel movement Common mistakes Workshop layout"
+      "tags": "Use a bronze anvil to shape five iron ingots into a base and five into a top. Save one powdered borax for welding. The top needs every voxel. Five iron ingots per half 196 voxels in the base 210 voxels in the top Both halves at least 800°C for welding Start on bronze Keep room for the next ingot Why five ingots can leave the top short Weld the halves"
     },
     {
-      "title": "Alloy Guide",
+      "title": "Bronze alloy ratios for a 900-unit anvil",
       "sub": "Smithing",
       "href": "/smithing/alloy-guide",
-      "tags": "Bronze and advanced metals reward planning your ore finds before you melt them. Tin bronze Bismuth bronze Black bronze Ratios Crucibles Batch records"
+      "tags": "For a tin bronze anvil, use 162 copper nuggets and 18 tin nuggets. Check the crucible for 900 units of tin bronze before lighting the fire. 180 five-unit nuggets 900 units for the mold Four crucible slots Check the alloy name before heating Split the copper across two slots Choose a bronze from the metals you have What if you only have 14 tin? Read the output before you pour"
     },
     {
       "title": "Iron Production",
@@ -203,10 +203,10 @@
       "tags": "Iron starts as ore logistics and bloomery discipline before it becomes tools. Ore sources Charcoal demand Bloomery build Bloom handling Smithing sequence Scaling output"
     },
     {
-      "title": "Steel Production",
+      "title": "Steel production in a cementation furnace",
       "sub": "Smithing",
       "href": "/smithing/steel-production",
-      "tags": "Steel is a late-game industry that needs fuel, planning and patience. Prerequisites Cementation Fuel chain Temperature control Tool priorities Failure costs"
+      "tags": "Load 16 iron ingots and 40 charcoal in the coffin. Keep a separate fuel supply for both fires underneath, then refine the blister steel on an iron anvil. Four layers of four iron ingots Five layers of eight charcoal Two lids and two fires 16 blister steel ingots Keep the two fuel supplies separate Count the last charcoal layer Why a single burning pile can waste fuel Finish the metal at the anvil"
     },
     {
       "title": "Chain & Plate Armor",

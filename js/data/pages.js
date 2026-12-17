@@ -1284,133 +1284,165 @@
     {
       "category": "smithing",
       "id": "anvil-guide",
-      "title": "Anvil Guide",
-      "summary": "The anvil is where metal becomes progress, if your heat and hammering are disciplined.",
+      "title": "How to forge and weld an iron anvil",
+      "summary": "Use a bronze anvil to shape five iron ingots into a base and five into a top. Save one powdered borax for welding. The top needs every voxel.",
       "keyInfo": [
-        "Anvil tiers",
-        "Work item heat",
-        "Hammer modes",
-        "Voxel movement",
-        "Common mistakes",
-        "Workshop layout"
+        "Five iron ingots per half",
+        "196 voxels in the base",
+        "210 voxels in the top",
+        "Both halves at least 800°C for welding"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>The anvil is where metal becomes progress, if your heat and hammering are disciplined.</p>"
+          "h": "Start on bronze",
+          "body": "<p>If you have a copper anvil, cast a bronze one first. A <a href=\"/smithing/alloy-guide/\">900-unit bronze pour</a> fills the anvil mold. Any of the three bronze anvils can work ordinary iron. The finished iron anvil lets you refine <a href=\"/smithing/steel-production/\">blister steel</a>.</p><p>Heat the iron in a forge. Shape the base and top as separate work items, starting with one hot ingot for each. Use tongs in your off hand to handle hot metal. If a piece stops responding as it cools, reheat it and continue the same pattern.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Anvil tiers",
-            "Work item heat",
-            "Hammer modes",
-            "Voxel movement",
-            "Common mistakes",
-            "Workshop layout"
-          ]
+          "h": "Keep room for the next ingot",
+          "body": "<p>A voxel is one small cube of metal on the anvil. An ordinary iron ingot supplies a block seven cubes long, three across and two high. That is 42 voxels. Work the lower layers first and spread the metal before adding each new ingot.</p><p>The work area is six voxels high. Each of the 21 columns under the new ingot needs two free spaces to receive its full share. If a column already holds five voxels, only one more fits there. That single missing cube matters on the top.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
+          "h": "Why five ingots can leave the top short",
+          "body": "<p>Five intact ingots supply 210 voxels. Count the filled cells in each layer of the 1.22.7 smithing patterns. The base needs 80 + 38 + 38 + 20 + 20 = 196. The top needs 78 + 48 + 40 + 24 + 20 = 210. The base has 14 spare cubes. The top has none.</p><p>For example, using Split on one metal voxel leaves 209. That still covers the base with 13 to spare, but leaves the top one short. On the top, move excess metal into gaps with Upset. Once a cube is lost, rearranging what remains cannot supply it. Make space and add another iron ingot if you need more metal.</p>"
         },
         {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Weld the halves",
+          "body": "<ol><li>Reheat both finished iron parts. Keep each at 800°C or hotter for the weld.</li><li>Place the base on a solid surface. Apply one powdered borax as flux and place the matching iron top.</li><li>Give the assembled parts 12 successful hammer blows. If the weld stalls, check the temperature of both halves and confirm the flux and top are in place.</li></ol><p>The ten-ingot budget assumes you preserve enough metal in both parts. A sixth ingot on the top raises the total to eleven.</p>"
         }
       ],
       "related": [
         {
-          "label": "Anvil tiers",
-          "href": "/smithing"
+          "label": "Measure a bronze pour",
+          "href": "/smithing/alloy-guide/"
         },
         {
-          "label": "Work item heat",
-          "href": "/smithing"
+          "label": "Load a steel furnace",
+          "href": "/smithing/steel-production/"
         },
         {
-          "label": "Hammer modes",
-          "href": "/smithing"
+          "label": "Shape clay for casting",
+          "href": "/crafting/clay-forming/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Vintage Story 1.22.7 Survival, ordinary iron ingots. Counts use the anvilbase.json and anviltop.json patterns in assets/survival/recipes/smithing in the stable server package.",
+      "references": [
+        {
+          "label": "Vintage Story Wiki · casting an anvil, working metals and welding",
+          "url": "https://wiki.vintagestory.at/Anvil"
+        },
+        {
+          "label": "Vintage Story Wiki · hammer modes, voxels and reheating",
+          "url": "https://wiki.vintagestory.at/Smithing"
+        },
+        {
+          "label": "Vintage Story Wiki · heating and reheating work items",
+          "url": "https://wiki.vintagestory.at/Forge"
+        },
+        {
+          "label": "Vintage Story Wiki · carrying hot metal",
+          "url": "https://wiki.vintagestory.at/Tongs"
+        },
+        {
+          "label": "Anego Studios 1.22.7 · ingot dimensions and column limits",
+          "url": "https://github.com/anegostudios/vssurvivalmod/blob/849fa8cad9e392368566efc7474e73db6404a145/Item/ItemIngot.cs#L101-L155"
+        },
+        {
+          "label": "Anego Studios 1.22.7 · flux, matching halves, temperature and hammer hits",
+          "url": "https://github.com/anegostudios/vssurvivalmod/blob/849fa8cad9e392368566efc7474e73db6404a145/BlockEntity/BEAnvilPart.cs#L80-L193"
+        },
+        {
+          "label": "Anego Studios · stable server files for checking the 1.22.7 recipes",
+          "url": "https://api.vintagestory.at/stable-unstable.json"
+        }
       ]
     },
     {
       "category": "smithing",
       "id": "alloy-guide",
-      "title": "Alloy Guide",
-      "summary": "Bronze and advanced metals reward planning your ore finds before you melt them.",
+      "title": "Bronze alloy ratios for a 900-unit anvil",
+      "summary": "For a tin bronze anvil, use 162 copper nuggets and 18 tin nuggets. Check the crucible for 900 units of tin bronze before lighting the fire.",
       "keyInfo": [
-        "Tin bronze",
-        "Bismuth bronze",
-        "Black bronze",
-        "Ratios",
-        "Crucibles",
-        "Batch records"
+        "180 five-unit nuggets",
+        "900 units for the mold",
+        "Four crucible slots",
+        "Check the alloy name before heating"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Bronze and advanced metals reward planning your ore finds before you melt them.</p>"
+          "h": "Split the copper across two slots",
+          "body": "<p>Set a fired crucible in the firepit and have a fired anvil mold ready. A stack holds 128 nuggets, so put 128 copper in the first slot, 34 more copper in the second and 18 tin in the third. Leave the fourth empty.</p><p>That gives you 180 nuggets at five units each, enough for one 900-unit anvil with nothing left over. Tin supplies 18 of the 180 nuggets, or 10%. If you mined chunks, count the nuggets you get after breaking them up.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Tin bronze",
-            "Bismuth bronze",
-            "Black bronze",
-            "Ratios",
-            "Crucibles",
-            "Batch records"
-          ]
+          "h": "Choose a bronze from the metals you have",
+          "body": "<p>Each mix below makes the same 900 units. All counts are for nuggets of equal yield.</p><ul><li><strong>Tin bronze.</strong> Use 162 copper and 18 tin. The recipe allows 88–92% copper and 8–12% tin.</li><li><strong>Bismuth bronze.</strong> Use 108 copper, 45 zinc and 27 bismuth. The shares are 60%, 25% and 15%. The allowed ranges are 50–70% copper, 20–30% zinc and 10–20% bismuth.</li><li><strong>Black bronze.</strong> Use 144 copper, 18 silver and 18 gold. Split copper into stacks of 128 and 16. Silver and gold each take one of the two remaining slots. The shares are 80%, 10% and 10%. The recipe allows 68–84% copper, 8–16% silver and 8–16% gold.</li></ul>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
+          "h": "What if you only have 14 tin?",
+          "body": "<p>Fourteen tin and 166 copper reach the right total but give about 7.78% tin. For a batch of 180, the allowed 8–12% works out to 14.4–21.6 nuggets. Round inward to whole nuggets. You can use 15 through 21 tin, with copper making up the rest.</p><p>If you find one more tin, replace one copper with it. Now 15 tin and 165 copper give about 8.33% tin and still fill the mold exactly. Adding the extra tin without removing a copper would leave five extra units.</p>"
         },
         {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Read the output before you pour",
+          "body": "<p>The firepit should show both the intended bronze and 900 units. If either is wrong, check the metal types, the total and each share before spending fuel. Use a high-temperature fuel such as charcoal to smelt the mix. Equip tongs in your off hand to handle the hot crucible and fill the anvil mold. Once you have a bronze anvil, you can <a href=\"/smithing/anvil-guide/\">shape the two iron anvil parts</a>.</p>"
         }
       ],
       "related": [
         {
-          "label": "Tin bronze",
-          "href": "/smithing"
+          "label": "Shape clay for casting",
+          "href": "/crafting/clay-forming/"
         },
         {
-          "label": "Bismuth bronze",
-          "href": "/smithing"
+          "label": "Weld an iron anvil",
+          "href": "/smithing/anvil-guide/"
         },
         {
-          "label": "Black bronze",
-          "href": "/smithing"
+          "label": "Read ore survey results",
+          "href": "/exploration/prospecting/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Vintage Story 1.22.7 Survival, unmodded. Each example uses five-unit nuggets and one empty anvil mold.",
+      "references": [
+        {
+          "label": "Vintage Story Wiki · bronze ingredients and proportions",
+          "url": "https://wiki.vintagestory.at/Bronze"
+        },
+        {
+          "label": "Vintage Story Wiki · casting an anvil, working metals and welding",
+          "url": "https://wiki.vintagestory.at/Anvil"
+        },
+        {
+          "label": "Vintage Story Wiki · nuggets, crucible slots, output display and pouring",
+          "url": "https://wiki.vintagestory.at/Casting"
+        },
+        {
+          "label": "Vintage Story Wiki · 20 nuggets and 100 metal units per ingot",
+          "url": "https://wiki.vintagestory.at/Ingot"
+        },
+        {
+          "label": "Vintage Story Wiki · carrying hot metal",
+          "url": "https://wiki.vintagestory.at/Tongs"
+        },
+        {
+          "label": "Anego Studios 1.22.7 · combining stacks and checking each metal share",
+          "url": "https://github.com/anegostudios/vssurvivalmod/blob/849fa8cad9e392368566efc7474e73db6404a145/Systems/Recipe/AlloyRecipe.cs#L77-L98"
+        },
+        {
+          "label": "Anego Studios 1.22.7 · converting alloy yield to displayed units",
+          "url": "https://github.com/anegostudios/vssurvivalmod/blob/849fa8cad9e392368566efc7474e73db6404a145/Block/BlockSmeltingContainer.cs#L98-L111"
+        },
+        {
+          "label": "Anego Studios · stable server files for checking the 1.22.7 recipes",
+          "url": "https://api.vintagestory.at/stable-unstable.json"
+        }
       ]
     },
     {
@@ -1482,67 +1514,77 @@
     {
       "category": "smithing",
       "id": "steel-production",
-      "title": "Steel Production",
-      "summary": "Steel is a late-game industry that needs fuel, planning and patience.",
+      "title": "Steel production in a cementation furnace",
+      "summary": "Load 16 iron ingots and 40 charcoal in the coffin. Keep a separate fuel supply for both fires underneath, then refine the blister steel on an iron anvil.",
       "keyInfo": [
-        "Prerequisites",
-        "Cementation",
-        "Fuel chain",
-        "Temperature control",
-        "Tool priorities",
-        "Failure costs"
+        "Four layers of four iron ingots",
+        "Five layers of eight charcoal",
+        "Two lids and two fires",
+        "16 blister steel ingots"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Steel is a late-game industry that needs fuel, planning and patience.</p>"
+          "h": "Keep the two fuel supplies separate",
+          "body": "<p>Start with a complete cementation furnace. Set aside 40 charcoal for the stone coffin. In a separate stockpile, allow about 160 black coal for the two fires below it, plus a reserve for uneven burning. The charcoal in the coffin supplies carbon to the iron. Putting more coal underneath cannot finish an incomplete load.</p><p>Before lighting anything, check the furnace building overlay for missing or damaged refractory blocks. Check the gratings and the iron door, too. Leave access to both fuel piles below the coffin so you can top them up.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Prerequisites",
-            "Cementation",
-            "Fuel chain",
-            "Temperature control",
-            "Tool priorities",
-            "Failure costs"
-          ]
+          "h": "Count the last charcoal layer",
+          "body": "<ol><li>Place eight charcoal in the coffin. Add four iron ingots.</li><li>Repeat that pair three more times. You now have 16 iron and 32 charcoal inside.</li><li>Finish with eight more charcoal. You should now see a prompt for the lid. Put both lid pieces in place, step outside and close the door.</li><li>Put equal amounts of black coal in the two positions directly underneath the coffin. Light both piles and check the progress indicator after it updates.</li></ol><p>Coke also works inside the coffin. Use one material throughout. If you started with charcoal and ran out after the fourth layer, get eight more charcoal before firing.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
+          "h": "Why a single burning pile can waste fuel",
+          "body": "<p>The furnace credits heat from the weaker of the two fires. If one side burns for ten in-game hours and the other goes out after six, only six hours together count toward the firing. Refill both sides as needed. A pause preserves the progress already earned.</p><p>For planning, allow roughly 160 in-game hours of shared heat. At two hours per piece of fuel, each side needs about 80 pieces over the whole firing. That makes 160 pieces across both sides. Add them in stages and use the furnace progress display to judge completion.</p>"
         },
         {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Finish the metal at the anvil",
+          "body": "<p>Wait for completion and for the fires to go out before entering. Break the coffin to collect 16 blister steel ingots. These still contain slag.</p><p>Heat a blister ingot in a forge with bellows and take it to an <a href=\"/smithing/anvil-guide/\">iron anvil</a> when workable. Use the hammer’s Split mode on dark slag, then move the metal into the ingot pattern with Upset before trimming excess. Check for damaged refractory blocks again before the next firing.</p>"
         }
       ],
       "related": [
         {
-          "label": "Prerequisites",
-          "href": "/smithing"
+          "label": "Weld an iron anvil",
+          "href": "/smithing/anvil-guide/"
         },
         {
-          "label": "Cementation",
-          "href": "/smithing"
+          "label": "Measure a bronze pour",
+          "href": "/smithing/alloy-guide/"
         },
         {
-          "label": "Fuel chain",
-          "href": "/smithing"
+          "label": "Read ore survey results",
+          "href": "/exploration/prospecting/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Vintage Story 1.22.7 Survival, unmodded. One assembled furnace with charcoal inside and black coal below. Fuel figures are planning estimates.",
+      "references": [
+        {
+          "label": "Vintage Story Wiki · furnace layout, firing, repairs and refining",
+          "url": "https://wiki.vintagestory.at/Steel_making"
+        },
+        {
+          "label": "Vintage Story Wiki · forge, anvil and slag removal",
+          "url": "https://wiki.vintagestory.at/Blister_steel"
+        },
+        {
+          "label": "Vintage Story Wiki · fuels for the fires under the coffin",
+          "url": "https://wiki.vintagestory.at/Coal"
+        },
+        {
+          "label": "Anego Studios 1.22.7 · layer checks, heat from both piles and output",
+          "url": "https://github.com/anegostudios/vssurvivalmod/blob/849fa8cad9e392368566efc7474e73db6404a145/BlockEntity/BEStoneCoffin.cs#L235-L308"
+        },
+        {
+          "label": "Anego Studios 1.22.7 · fuel consumption over game hours",
+          "url": "https://github.com/anegostudios/vssurvivalmod/blob/849fa8cad9e392368566efc7474e73db6404a145/BlockEntity/BECoalPile.cs#L205-L209"
+        },
+        {
+          "label": "Version history · stable 1.22.7 and the separate 1.23 previews",
+          "url": "https://wiki.vintagestory.at/Version_history"
+        }
       ]
     },
     {
