@@ -1225,7 +1225,7 @@
       "category": "farming",
       "id": "cooking",
       "title": "Cooking",
-      "summary": "For four servings of plain porridge, put four grain in each of the first two pot slots. Check for the meal name before adding fuel.",
+      "summary": "For four servings of plain porridge, put four units of grain in each of the first two slots. Look for porridge in the cooking window.",
       "keyInfo": [
         "Plain porridge uses two grain per serving",
         "Six servings fit in one batch",
@@ -1234,7 +1234,7 @@
       ],
       "sections": [
         {
-          "h": "Read the pot before you light the fire",
+          "h": "Check each ingredient slot",
           "body": "<p>Put a cooking pot on a fueled firepit and open the firepit. Look for four ingredient slots. For this first recipe, split one kind of grain between the first two slots. Leave the last two empty.</p><p>Check for the porridge name at the top of the cooking window. If you have eight grain in one slot, split it into two stacks of four. The recipe checks the contents of the slots. A single pile with the right total misses the second ingredient.</p>"
         },
         {

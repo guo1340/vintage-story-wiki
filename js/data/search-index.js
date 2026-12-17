@@ -182,7 +182,7 @@
       "title": "Cooking",
       "sub": "Farming",
       "href": "/farming/cooking",
-      "tags": "For four servings of plain porridge, put four grain in each of the first two pot slots. Check for the meal name before adding fuel. Plain porridge uses two grain per serving Six servings fit in one batch A bowl takes one serving A crock holds four servings Read the pot before you light the fire Make the batch fit your containers Add fruit without breaking the recipe"
+      "tags": "For four servings of plain porridge, put four units of grain in each of the first two slots. Look for porridge in the cooking window. Plain porridge uses two grain per serving Six servings fit in one batch A bowl takes one serving A crock holds four servings Check each ingredient slot Make the batch fit your containers Add fruit without breaking the recipe"
     },
     {
       "title": "Anvil Guide",
