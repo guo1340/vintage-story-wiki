@@ -13,13 +13,13 @@
       </div>
       <nav class="top" aria-label="Primary">
         ${[
-          ['Getting Started', '/getting-started'],
-          ['Survival', '/survival'],
-          ['Crafting', '/crafting'],
-          ['Farming', '/farming'],
-          ['Smithing', '/smithing'],
-          ['Exploration', '/exploration'],
-          ['Mods', '/mods']
+          ['Getting Started', '/getting-started/'],
+          ['Survival', '/survival/'],
+          ['Crafting', '/crafting/'],
+          ['Farming', '/farming/'],
+          ['Smithing', '/smithing/'],
+          ['Exploration', '/exploration/'],
+          ['Mods', '/mods/']
         ].map(([label, href]) => `<a href="${esc(href)}">${esc(label)}</a>`).join('')}
         <a class="network-link" href="https://gamewikihub.com/">GameWikiHub</a>
       </nav>

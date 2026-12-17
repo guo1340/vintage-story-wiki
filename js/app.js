@@ -173,12 +173,17 @@
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
   const searchIndex = Array.isArray(D.searchIndex) ? D.searchIndex : [...D.categories.map((c) => ({ title: c.title, sub: 'Field Section', href: '/' + c.id, tags: c.summary })), ...D.pages.map((p) => ({ title: p.title, sub: category(p.category).title, href: '/' + p.category + '/' + p.id, tags: p.keyInfo.join(' ') })), ...Object.entries(D.infoPages).map(([k, p]) => ({ title: p.title, sub: 'Camp Record', href: '/' + k, tags: p.body }))];
+  // Use directory URLs in live search and filter results as well as in static pages.
+  function pageHref(href) {
+    return href.replace(/^(\/[\w-]+(?:\/[\w-]+)*)(?=[?#]|$)/, '$1/');
+  }
+
   function runSearch(q) {
     if (!searchResults) return;
     if (!q) { searchResults.classList.remove('open'); return; }
     const low = q.toLowerCase();
     const matches = searchIndex.filter((x) => (x.title + ' ' + x.sub + ' ' + x.tags).toLowerCase().includes(low)).slice(0, 12);
-    searchResults.innerHTML = matches.length ? matches.map((m) => `<a href="${esc(m.href)}">${esc(m.title)}<span>${esc(m.sub)}</span></a>`).join('') : '<div class="empty">No field notes match.</div>';
+    searchResults.innerHTML = matches.length ? matches.map((m) => `<a href="${esc(pageHref(m.href))}">${esc(m.title)}<span>${esc(m.sub)}</span></a>`).join('') : '<div class="empty">No field notes match.</div>';
     searchResults.classList.add('open');
   }
   renderChrome(route());
