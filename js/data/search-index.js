@@ -317,10 +317,10 @@
       "tags": "Seeds are useful when you want a planned challenge or reproducible world. Seed selection Spawn region Climate testing Resource checks Sharing worlds Challenge runs"
     },
     {
-      "title": "First Winter Survival Guide",
+      "title": "First Winter Survival Guide and Food Planner",
       "sub": "Guides",
       "href": "/guides/survive-winter",
-      "tags": "Winter is not a sudden disaster if you treat spring and summer as preparation seasons instead of sightseeing time. Start farming early Seal meals in crocks Build a working cellar Store fuel before snow Keep emergency roots and grain Do not rely only on hunting"
+      "tags": "Will the pantry last until your next reliable meal? Budget satiety for the group, see which batch to eat first and find the first day you may run short. Count full days of freshness Budget satiety for the whole group Use the shortest-lived food first How many days should you cover? Count food you can eat in time Five days of food on paper Protect the reserve and check again"
     },
     {
       "title": "Copper Guide",

@@ -1,0 +1,49 @@
+<section id="winter-planner" aria-labelledby="winter-title">
+  <h2 id="winter-title">Winter food calculator</h2>
+  <p>Vintage Story 1.22 Survival · Replace the example with your own estimates. Use whole numbers and count today as day 1.</p>
+  <noscript><p>For a paper calculation, follow the five-day example below.</p></noscript>
+  <form id="winter-form" hidden novalidate autocomplete="off">
+    <div class="winter-demand">
+      <label>Players<input name="players" type="text" inputmode="numeric" value="2" required></label>
+      <label>Days left<input name="days" type="text" inputmode="numeric" value="5" required></label>
+      <label>Satiety per player per day<input name="daily" type="text" inputmode="numeric" value="1000" required></label>
+    </div>
+    <p id="winter-instructions">Enter total satiety per batch. Give each batch only the full days you expect it to stay fresh. Use 1 for today only, 0 to exclude it. Set unused rows to zero.</p>
+    <div class="winter-batches">
+      <span aria-hidden="true">Batch</span><span aria-hidden="true">Total satiety</span><span aria-hidden="true">Usable days</span>
+      <b aria-hidden="true">A</b>
+      <label><span>Batch A total satiety</span><input name="stockA" type="text" inputmode="numeric" value="6000" required></label>
+      <label><span>Batch A usable days</span><input name="daysA" type="text" inputmode="numeric" value="10" aria-describedby="winter-instructions" required></label>
+      <b aria-hidden="true">B</b>
+      <label><span>Batch B total satiety</span><input name="stockB" type="text" inputmode="numeric" value="3000" required></label>
+      <label><span>Batch B usable days</span><input name="daysB" type="text" inputmode="numeric" value="1" aria-describedby="winter-instructions" required></label>
+      <b aria-hidden="true">C</b>
+      <label><span>Batch C total satiety</span><input name="stockC" type="text" inputmode="numeric" value="1000" required></label>
+      <label><span>Batch C usable days</span><input name="daysC" type="text" inputmode="numeric" value="3" aria-describedby="winter-instructions" required></label>
+    </div>
+    <div class="winter-actions">
+      <button type="submit">Check plan</button>
+      <button type="reset">Reset example</button>
+      <span>Updates as you type</span>
+    </div>
+    <p id="winter-error" role="alert" hidden></p>
+    <div id="winter-result" role="status" aria-atomic="true" hidden>
+      <h3 id="winter-verdict"></h3>
+      <p>Eat in this order <strong id="winter-order"></strong></p>
+      <dl>
+        <div><dt>Group per day</dt><dd data-result="dailyNeed"></dd></div>
+        <div><dt>Total needed</dt><dd data-result="target"></dd></div>
+        <div><dt>In storage</dt><dd data-result="stock"></dd></div>
+        <div><dt>Can eat in time</dt><dd data-result="usable"></dd></div>
+        <div><dt>Shortfall</dt><dd data-result="shortfall"></dd></div>
+        <div><dt>First short day</dt><dd data-result="firstGap"></dd></div>
+        <div><dt>Eat from A</dt><dd data-result="usedA"></dd></div>
+        <div><dt>Eat from B</dt><dd data-result="usedB"></dd></div>
+        <div><dt>Eat from C</dt><dd data-result="usedC"></dd></div>
+        <div><dt>At risk</dt><dd data-result="atRisk"></dd></div>
+        <div><dt>Lasts beyond plan</dt><dd data-result="surplus"></dd></div>
+      </dl>
+      <p>Amounts are in satiety. At risk means unused food that reaches its cutoff by the last day, including excluded stock. Check the plan again if storage or activity changes.</p>
+    </div>
+  </form>
+</section>

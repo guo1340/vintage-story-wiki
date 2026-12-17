@@ -104,7 +104,14 @@ function buildPage(template, route) {
   if (route === '/') {
     html = html.replace('</head>', '  <script defer src="/js/hub-news.js"></script>\n  </head>');
   }
-  if (M.routeInfo(route).kind === 'info') {
+  const winter = route === '/guides/survive-winter';
+  window.WikiComponents.winterPlanner = winter
+    ? fs.readFileSync(path.join(ROOT, 'js/components/winter-food.html'), 'utf8')
+    : '';
+  if (winter) {
+    html = html.replace('</head>', '  <link rel="stylesheet" href="/css/winter-food.css" />\n    <script defer src="/js/winter-food.js"></script>\n  </head>');
+  }
+  if (M.routeInfo(route).kind === 'info' || winter) {
     html = html.replace(/\s*<script\b[^>]*\bsrc="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js[^"]*"[^>]*><\/script>/g, '');
   }
   html = html.replace(/<!-- vsw:head -->[\s\S]*?<!-- \/vsw:head -->/, '<!-- vsw:head -->\n' + headBlock(route) + '\n    <!-- /vsw:head -->');

@@ -19,7 +19,7 @@
   const ageLabels = ['Stone', 'Copper', 'Bronze', 'Iron', 'Steel'];
 
   function adSlot(kind) {
-    if (D.infoPages[route().split('/')[1]]) return '';
+    if (D.infoPages[route().split('/')[1]] || C.winterPlanner) return '';
     const banner = kind === 'banner';
     return `<div class="ad-slot ad-${esc(kind)}" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;${banner ? 'width:100%;height:90px;' : ''}" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453" ${banner ? '' : 'data-ad-format="auto"'} data-full-width-responsive="true"></ins></div>`;
   }
@@ -69,6 +69,10 @@
     ld.textContent = JSON.stringify(window.WikiMeta.jsonLdFor(r));
   }
   function sourceNotes(entity) {
+    if (entity?.references?.length) {
+      const links = entity.references.map(s => `<li><a href="${esc(s.url)}">${esc(s.label)}</a></li>`).join('');
+      return `<aside class="source-notes"><b>Sources and scope</b><div class="src-meta"><span>${esc(entity.scope)}</span> <span>Updated <time datetime="${esc(entity.lastUpdated)}">${esc(entity.lastUpdated)}</time></span></div><ul>${links}</ul><a href="/contact/">Report a correction</a></aside>`;
+    }
     if (entity?.releaseSources) {
       const links = entity.releaseSources.map((s) => `<li><a href="${esc(s.url)}">${esc(s.label)}</a></li>`).join('');
       return `<aside class="source-notes"><b>Developer sources</b><div class="src-meta">Guide updated <time datetime="${esc(entity.lastUpdated)}">${esc(entity.lastUpdated)}</time></div><ul>${links}</ul><a href="https://gamewikihub.com/news/#vintage-story">More Vintage Story news on GameWikiHub</a></aside>`;
@@ -77,7 +81,7 @@
     return `<aside class="source-notes"><b>Field sources</b><div class="src-meta"><span>Updated ${esc(D.site.lastUpdated)}</span><span>${esc(D.site.buildStatus)}</span></div><ul>${list.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a> - ${esc(s.note)}</li>`).join('')}</ul></aside>`;
   }
   function sectionsHTML(sections) {
-    return sections.map((s, i) => `<section class="ledger-section"><h3><span>${ageLabels[i % ageLabels.length]}</span>${esc(s.h)}</h3>${s.body || ''}${s.list ? `<div class="craft-grid">${s.list.map((x, n) => `<div><i>${String(n + 1).padStart(2, '0')}</i>${esc(x)}</div>`).join('')}</div>` : ''}</section>`).join('');
+    return sections.map((s, i) => `<section class="ledger-section"><h3>${C.winterPlanner ? '' : '<span>' + ageLabels[i % ageLabels.length] + '</span>'}${esc(s.h)}</h3>${s.body || ''}${s.list ? `<div class="craft-grid">${s.list.map((x, n) => `<div><i>${String(n + 1).padStart(2, '0')}</i>${esc(x)}</div>`).join('')}</div>` : ''}</section>`).join('');
   }
   function relatedBlock(p) {
     return `<div class="related-tokens">${relatedPages(p).map((r) => `<a href="${esc(r.href)}">${esc(r.label)}</a>`).join('')}</div>`;
@@ -90,6 +94,7 @@
     const explicit = (p.related || [])
       .filter((r) => r && r.href && r.href !== `/${p.category}`)
       .map((r) => ({ label: r.label, href: r.href }));
+    if (C.winterPlanner) return explicit.slice(0, count);
     const seen = new Set();
     return [...explicit, ...sameCategory].filter((item) => {
       if (seen.has(item.href)) return false;
@@ -142,7 +147,7 @@
     const c = category(cat);
     const p = page(cat, id);
     if (!c || !p) return render404(cat + '/' + id);
-    main.innerHTML = `${adSlot('banner')}<article class="ledger-page"><header class="ledger-head"><div><div class="breadcrumb"><a href="/${esc(c.id)}">${esc(c.title)}</a> / ${esc(p.title)}</div><h1>${esc(p.title)}</h1><p>${esc(p.summary)}</p></div></header><div class="ledger-layout"><div>${sectionsHTML(p.sections)}${relatedBlock(p)}${sourceNotes(p)}</div><aside class="article-rail"><div class="toolrack"><b>Key Information</b>${p.keyInfo.map((x) => `<span>${esc(x)}</span>`).join('')}</div><div class="inspection-card"><b>Workbench Tags</b><a href="/${esc(c.id)}">${esc(c.title)}</a>${relatedPages(p, 5).map((x) => `<a href="${esc(x.href)}">${esc(x.label)}</a>`).join('')}</div></aside></div></article>${adSlot('in-article')}`;
+    main.innerHTML = `${adSlot('banner')}<article class="ledger-page"><header class="ledger-head"><div><div class="breadcrumb"><a href="/${esc(c.id)}">${esc(c.title)}</a> / ${esc(p.title)}</div><h1>${esc(p.title)}</h1><p>${esc(p.summary)}</p></div></header><div class="ledger-layout"><div>${C.winterPlanner || ''}${sectionsHTML(p.sections)}${C.winterPlanner ? '' : relatedBlock(p)}${sourceNotes(p)}</div><aside class="article-rail"><div class="toolrack"><b>Key Information</b>${p.keyInfo.map((x) => `<span>${esc(x)}</span>`).join('')}</div><div class="inspection-card"><b>Workbench Tags</b><a href="/${esc(c.id)}">${esc(c.title)}</a>${relatedPages(p, 5).map((x) => `<a href="${esc(x.href)}">${esc(x.label)}</a>`).join('')}</div></aside></div></article>${adSlot('in-article')}`;
   }
   function renderInfo(slug) {
     const p = D.infoPages[slug];

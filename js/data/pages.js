@@ -2737,90 +2737,72 @@
     {
       "category": "guides",
       "id": "survive-winter",
-      "title": "First Winter Survival Guide",
-      "summary": "Winter is not a sudden disaster if you treat spring and summer as preparation seasons instead of sightseeing time.",
+      "title": "First Winter Survival Guide and Food Planner",
+      "summary": "Will the pantry last until your next reliable meal? Budget satiety for the group, see which batch to eat first and find the first day you may run short.",
       "keyInfo": [
-        "Start farming early",
-        "Seal meals in crocks",
-        "Build a working cellar",
-        "Store fuel before snow",
-        "Keep emergency roots and grain",
-        "Do not rely only on hunting"
+        "Count full days of freshness",
+        "Budget satiety for the whole group",
+        "Use the shortest-lived food first"
       ],
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>Your first winter is the moment Vintage Story checks whether your food, shelter, and storage systems actually work. A player who only gathers berries, roasts meat, and wanders until autumn usually feels ambushed. A player who plants early, stores grain, seals meals, and keeps fuel close usually finds winter slower rather than impossible.</p><p>Think of winter preparation as a chain: food production, food preservation, clothing, fuel, safe travel, and indoor projects. If one link is weak, the others must compensate. A poor farm can be rescued by hunting and emergency roots. A bad cellar can be rescued by sealed crocks. No plan at all usually becomes hunger, cold, and risky trips during the worst weather.</p>"
+          "h": "How many days should you cover?",
+          "body": "<p>Count forward from today to the next time you can reliably replace your stored food. Include a margin if you expect to rely on crops. Cold can damage a winter crop even inside a greenhouse, and winters vary with location. Try a second plan with the harvest delayed a few days. Keep food you have yet to harvest out of both totals.</p><p>For daily consumption, record what each player eats during a typical in-game day, starting and ending with roughly the same fullness. Add the satiety consumed across the group, divide by the player count and round up. Try another day with outdoor work. Cold, sprinting and equipment can raise hunger, while a cooked meal can pause satiety loss for a while. Use the higher estimate when supplies are tight.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Winter removes many easy food options and makes mistakes more expensive. Crops stop being a quick fix, fruit and berries are unreliable, animals may be harder to safely hunt, and cold travel burns time. The season also exposes poor base placement: a home far from fuel, water, or stored food becomes annoying exactly when travel is least pleasant.</p><p>Good winter planning improves the rest of the run. The cellar you build for winter also supports cooking, farming, and animal husbandry. The grain you store becomes bread, meals, and seed security. The workshop projects you save for winter turn downtime into progression instead of waiting.</p>"
+          "h": "Count food you can eat in time",
+          "body": "<ol><li><strong>Count once.</strong> Multiply servings by satiety per serving. For example, six portions worth 1,000 satiety each give 6,000. Count the finished meal once and leave out ingredients already used to cook it.</li><li><strong>Set a conservative cutoff.</strong> Check freshness where the food is stored. Round down to full days you expect it to remain fresh. If you only trust it for part of today, leave it out of the plan and use it now if appropriate. A zero in the days column excludes the entire batch.</li><li><strong>Group similar foods.</strong> If you have more than three batches, combine those with similar deadlines and use the earliest cutoff in each group. This may undercount what you can use. Food starts to spoil after freshness ends and loses value before turning to rot. The planner sets it aside at the cutoff.</li></ol>"
         },
         {
-          "h": "Practical Uses",
-          "body": "<p>By late spring, start collecting seeds and looking for workable soil. By summer, have a small but real farm protected from animals. By early autumn, shift from expansion to storage: cook meals, seal crocks when you can, move grains and vegetables into vessels, and place everything in a cellar that actually qualifies as dark and enclosed.</p><p>Fuel is the quiet second food bar. Store firewood, peat, charcoal, or other reliable fuel before snow makes every trip feel longer. Keep a small emergency chest near your bed with cattail roots, grain, sealed meals, bandages, torches, and a backup tool. That chest is not efficient storage; it is insurance.</p>"
+          "h": "Five days of food on paper",
+          "body": "<p>Suppose two players each use 1,000 satiety a day. These are example numbers. At 2,000 per day, five days require 10,000 satiety. A has 6,000 good for ten days, B has 3,000 for one day and C has 1,000 for three days.</p><ul><li><strong>Day 1.</strong> Eat 2,000 from B. Its remaining 1,000 reaches the cutoff before day 2.</li><li><strong>Day 2.</strong> Eat all 1,000 from C and 1,000 from A.</li><li><strong>Days 3 and 4.</strong> Take 2,000 each day from A, leaving 1,000.</li><li><strong>Day 5.</strong> The final 1,000 covers only half the group’s needs.</li></ul><p>The pantry started with exactly 10,000, but only 9,000 fit the schedule. Find another 1,000 that will last through day 5. If you can actually keep B fresh for two days, try that change instead. The group can then finish B on day 2 and use all 10,000 in time.</p>"
         },
         {
-          "h": "Strengths",
-          "body": "<p>The strongest winter plan is boring in the best way. Grain lasts well, sealed meals stretch valuable ingredients, and cellars multiply the value of almost every food item. Hunting remains useful, but it becomes a supplement rather than the backbone of survival.</p><p>Winter also gives you time. Once food and fuel are safe, use the season for clay work, tool repair, prospecting notes, charcoal planning, smithing, cellar expansion, storage organization, and reading your map.</p>"
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The weakness of a winter plan is that it must start before winter. A farm planted too late may never mature in time. A cellar built after your food is already spoiling is still useful, but it cannot recover lost freshness.</p><p>Another weakness is overconfidence. Players who barely survived one winter sometimes assume the next will be identical, then expand animals, travel farther, or play on longer month settings without increasing storage.</p>"
-        },
-        {
-          "h": "Community Opinions",
-          "body": "<p>Community advice is surprisingly consistent: start farming earlier than you think, do not ignore cellars, and treat sealed crocks as long-term survival tools rather than decoration. Discussions about first winter problems often reveal the same pattern: the player had food, but not enough preserved food.</p><p>There is some debate over how hard winter really is. Veteran players often say it is manageable because they know where to find emergency food and how to store grain. New players experience it as brutal because they are still learning what spoils, what grows, and how long preparation really takes. Both views are true.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Planting the first farm too late in the year.",
-            "Keeping meals unsealed because the cellar feels good enough.",
-            "Using all grain for food and forgetting seed security.",
-            "Building a bright or poorly enclosed cellar and assuming it works.",
-            "Spending warm months mining while the base has no food plan.",
-            "Relying on winter hunting as the main plan instead of a backup."
-          ]
-        },
-        {
-          "h": "Recommendations",
-          "body": "<p>For a first serious run, aim for a small mixed farm, at least one reliable grain, one vegetable line, a dark cellar, sealed crocks for cooked meals, and a reserve of roots or grain you do not touch unless things go wrong. If you are behind by autumn, stop expanding and focus on preservation immediately.</p><p>My practical rule: if you cannot explain what you will eat for the next two in-game weeks, you are not ready for winter. Once you can answer that, winter becomes a workshop season instead of a panic season.</p>"
-        },
-        {
-          "h": "Related Articles",
-          "body": "<p>Build the full plan with <a href=\"/farming/food-preservation\">Food Preservation</a>, <a href=\"/farming/crop-farming\">Crop Farming</a>, <a href=\"/survival/body-temperature\">Body Temperature</a>, <a href=\"/building/cellars\">Cellars</a>, and <a href=\"/getting-started/survival-priorities\">Survival Priorities</a>.</p>"
+          "h": "Protect the reserve and check again",
+          "body": "<p>Seal fresh cooked meals in crocks with fat or beeswax. A cellar can slow spoilage, but changes in temperature, containers or storage location can change how long your supplies last. Check again when you open a crock, move food or head out on a long trip. A warm meal can help you warm up too.</p><p>To calculate by hand, sort the batches by their cutoffs. For each one, multiply daily group demand by the smaller of its usable days and the days left. Subtract what you have already allocated. Take up to that much from the batch. If the sum falls short, divide it by daily group demand and round down to count full days covered. The next day is your first gap.</p><p>This estimate splits satiety freely between players and days. It assumes constant demand and all food available now. Allow extra for portions you cannot split, food lost in transit and changes in activity. It does not predict weather, spoilage rates, dietary balance or warmth.</p>"
         }
       ],
       "related": [
         {
-          "label": "Food Preservation",
-          "href": "/farming/food-preservation"
+          "label": "Food preservation",
+          "href": "/farming/food-preservation/"
         },
         {
-          "label": "Crop Farming",
-          "href": "/farming/crop-farming"
-        },
-        {
-          "label": "Body Temperature",
-          "href": "/survival/body-temperature"
-        },
-        {
-          "label": "Cellars",
-          "href": "/building/cellars"
-        },
-        {
-          "label": "Beginner Mistakes",
-          "href": "/getting-started/beginner-mistakes"
-        },
-        {
-          "label": "Survival Priorities",
-          "href": "/getting-started/survival-priorities"
+          "label": "Building a cellar",
+          "href": "/building/cellars/"
         }
       ],
       "sources": [
         "officialWiki",
         "forums"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Vintage Story 1.22 Survival · Player-entered estimates for fresh food",
+      "references": [
+        {
+          "label": "Anego Studios · 1.22.7 release",
+          "url": "https://www.vintagestory.at/blog.html/news/v1227-auction-house-upgrades-r449/"
+        },
+        {
+          "label": "Vintage Story Wiki · Seasons",
+          "url": "https://wiki.vintagestory.at/Seasons"
+        },
+        {
+          "label": "Vintage Story Wiki · Satiety",
+          "url": "https://wiki.vintagestory.at/Satiety"
+        },
+        {
+          "label": "Vintage Story Wiki · Cooking",
+          "url": "https://wiki.vintagestory.at/Cooking"
+        },
+        {
+          "label": "Vintage Story Wiki · Food preservation",
+          "url": "https://wiki.vintagestory.at/Food_preservation"
+        },
+        {
+          "label": "Vintage Story Wiki · Crock",
+          "url": "https://wiki.vintagestory.at/Crock"
+        }
       ]
     },
     {
