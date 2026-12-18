@@ -1,7 +1,7 @@
 name: GameWikiHub verified publishing
 on:
   schedule:
-    - cron: '52 3,15 * * *'
+    - cron: '22,52 * * * *'
   workflow_dispatch:
   push:
     branches: [master]

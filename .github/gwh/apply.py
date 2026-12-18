@@ -126,7 +126,67 @@ def news(job):
          "changed homepage outside news")
     return files,target,n["title"]
 
+def rewrite_guide(job):
+    import io, tempfile, zipfile
+    origin, repo, _ = site_for(job)
+    game = repo.removesuffix("-wiki")
+    need(game in REWRITE_GAMES, "unsupported rewrite game")
+    route = job["url"][len(origin):]
+    need(re.fullmatch(r"/[a-z0-9-]+/[a-z0-9-]+/",route), "unsafe rewrite route")
+    category, slug = route.strip("/").split("/")
+    target = route.lstrip("/") + "index.html"
+    need(job["url"] in {node.text for node in ET.fromstring(read("sitemap.xml")).findall(".//{*}loc")}, "unlisted guide")
+    need(digest(read(target)) == job["sha256"], "page changed")
+    sections = job["sections"]
+    need(isinstance(sections,list) and 2<=len(sections)<=6, "section count")
+    rendered, sources = [], {}
+    for section in sections:
+        heading, body, url, quote = (section[key] for key in ("heading","body","source","quote"))
+        need(3<=len(heading)<=100 and 45<=len(body)<=1800 and 24<=len(quote)<=400, "section length")
+        need(not re.search(r"[<>\x00-\x1f]|https?://",heading+body,re.I), "unsafe prose")
+        source_url(game,url,False)
+        need(not urlsplit(url).fragment and not urlsplit(url).query, "source must be a document")
+        if url not in sources:
+            doc = re.sub(r'<(script|style|nav|footer|aside|noscript|template|form)\b[^>]*>.*?</\1>', ' ', fetch(url), flags=re.I|re.S)
+            sources[url] = " ".join(html.unescape(re.sub('<[^>]*>',' ',doc)).split())
+        need(" ".join(quote.split()) in sources[url], "source passage unavailable")
+        rendered.append({"h":heading,"body":"<p>"+html.escape(body)+"</p>"+'<p><a href="'+html.escape(url,quote=True)+'">Source</a></p>'})
+    files = rewrite_files(game,target)
+    with tempfile.TemporaryDirectory() as temp:
+        tree = Path(temp)
+        archive = subprocess.check_output(["git","archive","--format=zip","HEAD"])
+        zipfile.ZipFile(io.BytesIO(archive)).extractall(tree)
+        def build():
+            result=subprocess.run(["node","-e","Math.random=()=>0.5;require('./build.js')"],cwd=tree,capture_output=True,timeout=150)
+            need(result.returncode==0,"rewrite build failed")
+        build()
+        need((tree/target).read_text("utf8")==read(target),"source build diverges from published page")
+        baseline={f.relative_to(tree).as_posix():hashlib.sha256(f.read_bytes()).digest() for f in tree.rglob("*") if f.is_file()}
+        zipfile.ZipFile(io.BytesIO(archive)).extractall(tree)
+        for path in sorted(files-{target}):
+            file=tree/path
+            data=file.read_text("utf8")
+            start=data.index("{",data.index("window.WikiData =") if path=="js/data.js" else data.index("Object.assign"))
+            obj,length=json.JSONDecoder().raw_decode(data[start:])
+            matches=[page for page in obj["pages"] if page["category"]==category and page["id"]==slug]
+            need(len(matches)==1,"guide record mismatch")
+            matches[0]["sections"]=rendered
+            file.write_bytes((data[:start]+json.dumps(obj,indent=2,ensure_ascii=False)+data[start+length:]).encode())
+        build()
+        final={f.relative_to(tree).as_posix():hashlib.sha256(f.read_bytes()).digest() for f in tree.rglob("*") if f.is_file()}
+        changed={k for k in set(final)|set(baseline) if final.get(k)!=baseline.get(k)}
+        need(changed==files,"rewrite output mismatch "+str(sorted(changed^files))[:250])
+        for path in files:
+            (ROOT/path).write_bytes((tree/path).read_bytes())
+    return files,target,sections[0]["body"]
+
+REWRITE_GAMES={"starsector","rimworld","vintage-story","caves-of-qud","dwarf-fortress"}
+
+def rewrite_files(game,target):
+    return {target,"js/data/pages.js"} | ({"js/data.js"} if game=="starsector" else set())
+
 def guide(job):
+    if job.get("rewrite") is True:return rewrite_guide(job)
     url=job["url"]
     game=urlsplit(url).hostname.split('.')[0]
     source_url(game,job["source"],False)

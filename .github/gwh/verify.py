@@ -2,7 +2,7 @@
 import sys,time,re
 from concurrent.futures import ThreadPoolExecutor
 sys.dont_write_bytecode=True
-from apply import guard,git,read,fetch,canonical,need,cli,NEWS_FILES,digest
+from apply import guard,git,read,fetch,canonical,need,rewrite_files,cli,NEWS_FILES,digest
 
 # Known public Cloudflare challenge and beacon fingerprints from the accuracy
 # workflow. Only normalize ephemeral IDs in the exact injected script pair.
@@ -40,7 +40,9 @@ def verify(job):
         files.update({"main.xml","sitemap.xml","news/index.html","news/headlines.json","news/feed.xml","index.html","js/news.js","css/news.css"})
     else:
         target=job["url"][len(origin)+1:]+"index.html"
-        need(target in files and len(files)==2 and any(re.fullmatch("js/data/[a-zA-Z0-9-]+.js",f) for f in files),"missing guide release")
+        if job.get("rewrite") is True:
+            need(files==rewrite_files(origin.split("//")[1].split(".")[0],target),"unexpected rewrite release")
+        else:need(target in files and len(files)==2 and any(re.fullmatch("js/data/[a-zA-Z0-9-]+.js",f) for f in files),"missing guide release")
         files.update({"sitemap.xml","js/app.js","js/data.js"})
     def check(name):
         url=origin+"/"+name.removesuffix("index.html")
