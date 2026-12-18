@@ -723,66 +723,63 @@
       "category": "crafting",
       "id": "mechanical-power",
       "title": "Mechanical Power",
-      "summary": "Windmills and axle systems turn manual labor into infrastructure.",
+      "summary": "Run the axle into the bottom of your quern to leave the top open for grain. Use a clutch and transmission to pause milling while another machine runs.",
       "keyInfo": [
-        "Windmills",
-        "Helve hammers",
-        "Querns",
-        "Pulverizers",
-        "Axles",
-        "Transmission layout"
+        "Wooden axles carry power in a straight line.",
+        "An angled gear turns a horizontal shaft upward or downward.",
+        "A brake stops the whole connected train."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Windmills and axle systems turn manual labor into infrastructure.</p>"
+          "h": "Choose which machine should keep running",
+          "body": "<p>Suppose a windmill powers a quern and a helve hammer. The hammer slows when both are working. If you want to finish a batch of metal plates first, put a transmission on the quern branch after the power splits. Fit the clutch beside that transmission. Disengage the quern and watch the hammer while the wind stays similar.</p><p>If the hammer speeds up, leave the mill disconnected until the plates are finished. If both machines stop, check whether you interrupted the shared axle before the split. Use a brake when you actually want both stopped.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Windmills",
-            "Helve hammers",
-            "Querns",
-            "Pulverizers",
-            "Axles",
-            "Transmission layout"
-          ]
+          "h": "Route power below and grain above",
+          "body": "<ol><li>Use a large wooden gear to distribute power to separate branches. Follow the quern branch with straight axles. Where a horizontal axle needs to turn vertically, fit an angled gear. Try a temporary support block underneath if placement fails.</li><li>Bring the vertical axle into the bottom of the quern. The top also accepts power, but a side connection cannot drive it.</li><li>Start with a little grain in the left input slot. Check the right output slot before you build the automatic feed. Once milling works, stack a straight chute above the quern and put a chest on top of the chute.</li></ol>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
+          "h": "Which input can you build with six copper ingots?",
+          "body": "<p>Assume the quern and power train are complete and you already have a spare chest. Compare just the copper for one input.</p><ul><li><strong>Hopper above the quern.</strong> Three copper plates at two ingots each use all six ingots.</li><li><strong>Chest above a straight chute.</strong> Two chute sections at one ingot each use two ingots. Four remain.</li></ul><p>Choose the chute if you want copper left over. Those four ingots still leave you two short of another hopper for output collection.</p>"
         },
         {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "The shaft turns but the flour goes missing",
+          "body": "<p>A full output slot can cause the quern to eject product sideways. Keep the four sides clear at quern height. A blocked side can force another grinding cycle. Position a collection hopper one level down beside the block supporting the quern.</p><p>Stay close during the first batch and check where the flour lands. A hopper can miss output when you are too far away, and loose items can disappear.</p>"
         }
       ],
       "related": [
         {
-          "label": "Windmills",
-          "href": "/crafting"
+          "label": "Windmill Power",
+          "href": "/crafting/windmill-power"
         },
         {
-          "label": "Helve hammers",
-          "href": "/crafting"
-        },
-        {
-          "label": "Querns",
-          "href": "/crafting"
+          "label": "Build a windmill",
+          "href": "/guides/build-a-windmill"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Unmodded workshop using the Vintage Story 1.20 quern layout. The copper comparison excludes tools, the chest and the power train. Check the handbook for later recipe changes.",
+      "references": [
+        {
+          "label": "Power distribution, branch controls and copper parts",
+          "url": "https://wiki.vintagestory.at/Mechanical_power"
+        },
+        {
+          "label": "Wind source, axles and right-angle turns",
+          "url": "https://wiki.vintagestory.at/Windmill"
+        },
+        {
+          "label": "Power connections, input alternatives and blocked output",
+          "url": "https://wiki.vintagestory.at/Quern"
+        },
+        {
+          "label": "Ingots per plate and helve hammer use",
+          "url": "https://wiki.vintagestory.at/Metal_plate"
+        }
       ]
     },
     {

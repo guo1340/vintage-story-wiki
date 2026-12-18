@@ -140,7 +140,7 @@
       "title": "Mechanical Power",
       "sub": "Crafting",
       "href": "/crafting/mechanical-power",
-      "tags": "Windmills and axle systems turn manual labor into infrastructure. Windmills Helve hammers Querns Pulverizers Axles Transmission layout"
+      "tags": "Run the axle into the bottom of your quern to leave the top open for grain. Use a clutch and transmission to pause milling while another machine runs. Wooden axles carry power in a straight line. An angled gear turns a horizontal shaft upward or downward. A brake stops the whole connected train. Choose which machine should keep running Route power below and grain above Which input can you build with six copper ingots? The shaft turns but the flour goes missing"
     },
     {
       "title": "Windmill Power",
