@@ -272,7 +272,7 @@
       "title": "House Building",
       "sub": "Building",
       "href": "/building/house-building",
-      "tags": "A good base is warm, readable, expandable and close to the right resources. Insulation Room planning Support systems Roofing Workshop placement Defensive habits"
+      "tags": "Plan a house with a 5 by 7 interior, count the blocks before you haul them and find the leak if the game still treats your shelter as outdoors. A room can span up to 14 blocks inside on each axis. A crude door leaves a gap in the room seal. Stand away from the doorway when checking the room. Mark out the inside first Count a flat roof and full walls Test the doorway before rebuilding the roof When to keep a dividing wall"
     },
     {
       "title": "Storage Systems",

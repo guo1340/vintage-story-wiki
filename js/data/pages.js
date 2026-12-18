@@ -2273,66 +2273,55 @@
       "category": "building",
       "id": "house-building",
       "title": "House Building",
-      "summary": "A good base is warm, readable, expandable and close to the right resources.",
+      "summary": "Plan a house with a 5 by 7 interior, count the blocks before you haul them and find the leak if the game still treats your shelter as outdoors.",
       "keyInfo": [
-        "Insulation",
-        "Room planning",
-        "Support systems",
-        "Roofing",
-        "Workshop placement",
-        "Defensive habits"
+        "A room can span up to 14 blocks inside on each axis.",
+        "A crude door leaves a gap in the room seal.",
+        "Stand away from the doorway when checking the room."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>A good base is warm, readable, expandable and close to the right resources.</p>"
+          "h": "Mark out the inside first",
+          "body": "<p>Mark a rectangle five blocks wide and seven long for the space you want to walk in. Put the walls outside those marks. Center the entrance on a short wall and leave a clear path down the middle. That gives you two blocks on either side for work areas without having to move furniture to reach the back.</p><p>Leave three clear blocks between floor and ceiling. A fully enclosed room of this size protects you from wind cooling and the extra hunger cost of harsh winters. Check the seal before you spend time shaping the roof.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Insulation",
-            "Room planning",
-            "Support systems",
-            "Roofing",
-            "Workshop placement",
-            "Defensive habits"
-          ]
+          "h": "Count a flat roof and full walls",
+          "body": "<p>For a freestanding shell one block thick, with no windows or overhangs, take 210 full solid blocks if you plan to plug the entrance temporarily. Here is where they go.</p><ul><li>Floor and roof each cover 7 by 9 blocks. Two layers take 126 blocks.</li><li>Each wall course takes two rows of nine and two rows of five between them. That counts the corners once, for 28 blocks per course.</li><li>Three courses take 84 blocks. Add the floor and roof to get 210.</li></ul><p>If you leave a one-block-wide, two-block-high opening, the shell takes 208 blocks plus whatever you use to close it. Keep the two spare blocks handy for the seal test.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
+          "h": "Test the doorway before rebuilding the roof",
+          "body": "<p>From inside, remove the door and fill its opening with full solid blocks. Stand in the middle of the house. If commands are available, run <code>/debug rooms hi</code>. Green means the game recognizes a room. Red means the check failed. Clear the overlay with <code>/debug rooms unhi</code>.</p><p>If the plug works, try a solid wooden door and test again. A crude door cannot seal the opening, even when shut. If you only have a crude door, keep the plug for cold nights and remove it to leave. If the room stays red with the plug in place, check the floor and ceiling for gaps and temporarily replace any slabs with full blocks. A slab can present its solid face to the wrong side.</p>"
         },
         {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "When to keep a dividing wall",
+          "body": "<p>Suppose you add another seven blocks of living space beyond the back wall. Removing that wall gives you a continuous run of 7 + 1 + 7 = 15 blocks inside. Even a narrow hall that long exceeds the 14-block limit. Keep the partition and fit a sealing door in it instead. Check each seven-block room separately, standing clear of the door because the game can count a doorway as its own tiny room.</p>"
         }
       ],
       "related": [
         {
-          "label": "Insulation",
-          "href": "/building"
+          "label": "Lighting",
+          "href": "/building/lighting"
         },
         {
-          "label": "Room planning",
-          "href": "/building"
-        },
-        {
-          "label": "Support systems",
-          "href": "/building"
+          "label": "Cellars",
+          "href": "/building/cellars"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Vintage Story 1.21.2 room rules and 1.21.4 door behavior. Block counts assume a flat roof and a freestanding rectangular shell.",
+      "references": [
+        {
+          "label": "Room limits, wind protection, slab faces and debug commands",
+          "url": "https://wiki.vintagestory.at/Room"
+        },
+        {
+          "label": "Crude and solid door sealing behavior",
+          "url": "https://wiki.vintagestory.at/Door"
+        }
       ]
     },
     {
