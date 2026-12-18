@@ -1943,66 +1943,52 @@
       "category": "exploration",
       "id": "cave-exploration",
       "title": "Cave Exploration",
-      "summary": "Caves are rich, dark and very good at making players overcommit.",
+      "summary": "Before following exposed ore down a drop, build the way back up. Keep ladders, light and a route marker for the return trip.",
       "keyInfo": [
-        "Lighting",
-        "Route markers",
-        "Ore checks",
-        "Creature risk",
-        "Escape habits",
-        "Inventory discipline"
+        "Exit first",
+        "Ladders and torches",
+        "Healing items",
+        "Node search"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Caves are rich, dark and very good at making players overcommit.</p>"
+          "h": "Choose the entrance",
+          "body": "<p>Compare nearby prospecting readings for your target ore before committing to a cave. A strong density reading makes the area worth exploring, but does not locate a vein. Keep an alternate entrance marked in case the first passage leads away from the promising ground.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Lighting",
-            "Route markers",
-            "Ore checks",
-            "Creature risk",
-            "Escape habits",
-            "Inventory discipline"
-          ]
+          "h": "A fork followed by a drop",
+          "body": "<p>At the fork, put a distinctive block on the branch that leads home. At the drop, place a ladder and climb back to the marker before mining. If you cannot make that climb, leave the ore for a second trip. Dirt blocks can help bridge awkward ground or close off a passage when enemies approach.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "What to do at a blank wall",
+          "body": "<p>If node search is enabled, press F with the prospecting pick and select it. Break one rock block to check the local scan volume. A negative result applies to that neighborhood. Try a different depth or another accessible branch before you dismiss the entire area. Leave while you still have light and healing supplies.</p>"
         }
       ],
       "related": [
         {
-          "label": "Lighting",
-          "href": "/exploration"
+          "label": "Prospecting",
+          "href": "/exploration/prospecting/"
         },
         {
-          "label": "Route markers",
-          "href": "/exploration"
-        },
-        {
-          "label": "Ore checks",
-          "href": "/exploration"
+          "label": "Copper Guide",
+          "href": "/guides/copper-guide/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Survival cave route planning based on the 1.22.7 Mining reference. Node search availability and radius depend on world settings.",
+      "references": [
+        {
+          "label": "Mining in 1.22.7, tools, ore bits and cave equipment",
+          "url": "https://wiki.vintagestory.at/Mining"
+        },
+        {
+          "label": "Density and node search, positions and modes",
+          "url": "https://wiki.vintagestory.at/Prospecting_Pick"
+        }
       ]
     },
     {
@@ -2645,66 +2631,56 @@
       "category": "world-generation",
       "id": "ore-abundance",
       "title": "Ore Abundance",
-      "summary": "Ore abundance controls how hard metallurgy asks you to work.",
+      "summary": "Choose the setting that matches the shortage. The global deposit rate changes buried ores and minerals. Surface copper and tin have separate controls.",
       "keyInfo": [
-        "Scarcity",
-        "Progression speed",
-        "Prospecting value",
-        "Mining routes",
-        "Server balance",
-        "Replay goals"
+        "Global deposit rate",
+        "Surface copper",
+        "Surface tin",
+        "Density sampling"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Ore abundance controls how hard metallurgy asks you to work.</p>"
+          "h": "Which part of progression is slow?",
+          "body": "<p>If players struggle to collect loose copper before they can cast tools, review surfaceCopperDeposits. Check surfaceTinDeposits separately for loose tin. For groups already using picks but struggling to find buried deposits, compare globalDepositSpawnRate instead. These are the names used in the world configuration reference.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Scarcity",
-            "Progression speed",
-            "Prospecting value",
-            "Mining routes",
-            "Server balance",
-            "Replay goals"
-          ]
+          "h": "Compare two proposed worlds",
+          "body": "<p>Suppose one setup uses a global rate of 1 and another uses 1.5. That changes the configured rate from 100% to 150%, a 50% increase. Both can retain identical surface copper settings. You cannot infer that a particular cave will contain half again as much ore or that the first pick will take less time.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Run a fair comparison",
+          "body": "<p>Use fresh test worlds with the same seed and other settings. Choose a route before scouting. Record surface finds separately from underground discoveries and use the same sample positions for density readings. Density varies with position. If the complaint is about the first tool, compare the time to collect the required nuggets rather than the highest underground reading.</p>"
         }
       ],
       "related": [
         {
-          "label": "Scarcity",
-          "href": "/world-generation"
+          "label": "Copper Guide",
+          "href": "/guides/copper-guide/"
         },
         {
-          "label": "Progression speed",
-          "href": "/world-generation"
-        },
-        {
-          "label": "Prospecting value",
-          "href": "/world-generation"
+          "label": "Prospecting",
+          "href": "/exploration/prospecting/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "World creation comparison for unmodded Survival. No claim that changing a setting regenerates existing terrain.",
+      "references": [
+        {
+          "label": "Global mineral deposit rate and separate surface settings",
+          "url": "https://wiki.vintagestory.at/World_Configuration"
+        },
+        {
+          "label": "Mining in 1.22.7, tools, ore bits and cave equipment",
+          "url": "https://wiki.vintagestory.at/Mining"
+        },
+        {
+          "label": "Density and node search, positions and modes",
+          "url": "https://wiki.vintagestory.at/Prospecting_Pick"
+        }
       ]
     },
     {
@@ -2852,66 +2828,48 @@
       "category": "guides",
       "id": "copper-guide",
       "title": "Copper Guide",
-      "summary": "Copper is the first big leap from survival improvisation to planned industry.",
+      "summary": "Save 40 copper nuggets for your first pickaxe and hammer. Mark surface finds before collecting them so you can return to mine the deposit below.",
       "keyInfo": [
-        "Surface nuggets",
-        "Prospecting",
-        "Crucibles",
-        "Casting",
-        "Tool priority",
-        "Mining follow-up"
+        "40 nuggets for both",
+        "20 per tool",
+        "Mark ore bits",
+        "Crush chunks"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Copper is the first big leap from survival improvisation to planned industry.</p>"
+          "h": "Start with a marker",
+          "body": "<p>Look for small stones flecked with ore. With an empty hotbar slot, collect a surface bit for one to three nuggets. Mark its position on the map before clearing the area. The bit points to a buried deposit beneath that spot.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Surface nuggets",
-            "Prospecting",
-            "Crucibles",
-            "Casting",
-            "Tool priority",
-            "Mining follow-up"
-          ]
+          "h": "You have 31 nuggets and one marked deposit",
+          "body": "<p>You are nine nuggets short of both tools. That could take three bits at three nuggets each or nine at one each. If the nearby ground is picked clean, try panning sand or gravel. A purchased pickaxe changes the budget. With that pick already in hand, casting a hammer costs 20 of your 31 nuggets and leaves 11.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Why the first mining run can stall",
+          "body": "<p>The pickaxe breaks the ore block into chunks. Use a hammer with those chunks in the crafting grid to recover usable copper nuggets. A pickaxe alone can leave you holding a stack of chunks you cannot yet process. On a long run, keep chunks intact until you reach storage if crushing them would fill extra slots.</p>"
         }
       ],
       "related": [
         {
-          "label": "Surface nuggets",
-          "href": "/guides"
-        },
-        {
           "label": "Prospecting",
-          "href": "/guides"
+          "href": "/exploration/prospecting/"
         },
         {
-          "label": "Crucibles",
-          "href": "/guides"
+          "label": "Cave Exploration",
+          "href": "/exploration/cave-exploration/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Vintage Story Survival, Mining reference verified for 1.22.7. Example assumes ordinary copper casting and no tools unless stated.",
+      "references": [
+        {
+          "label": "Mining in 1.22.7, tools, ore bits and cave equipment",
+          "url": "https://wiki.vintagestory.at/Mining"
+        }
       ]
     },
     {

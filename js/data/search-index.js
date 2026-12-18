@@ -242,7 +242,7 @@
       "title": "Cave Exploration",
       "sub": "Exploration",
       "href": "/exploration/cave-exploration",
-      "tags": "Caves are rich, dark and very good at making players overcommit. Lighting Route markers Ore checks Creature risk Escape habits Inventory discipline"
+      "tags": "Before following exposed ore down a drop, build the way back up. Keep ladders, light and a route marker for the return trip. Exit first Ladders and torches Healing items Node search"
     },
     {
       "title": "Drifters",
@@ -308,7 +308,7 @@
       "title": "Ore Abundance",
       "sub": "World Generation",
       "href": "/world-generation/ore-abundance",
-      "tags": "Ore abundance controls how hard metallurgy asks you to work. Scarcity Progression speed Prospecting value Mining routes Server balance Replay goals"
+      "tags": "Choose the setting that matches the shortage. The global deposit rate changes buried ores and minerals. Surface copper and tin have separate controls. Global deposit rate Surface copper Surface tin Density sampling"
     },
     {
       "title": "Custom Seeds",
@@ -326,7 +326,7 @@
       "title": "Copper Guide",
       "sub": "Guides",
       "href": "/guides/copper-guide",
-      "tags": "Copper is the first big leap from survival improvisation to planned industry. Surface nuggets Prospecting Crucibles Casting Tool priority Mining follow-up"
+      "tags": "Save 40 copper nuggets for your first pickaxe and hammer. Mark surface finds before collecting them so you can return to mine the deposit below. 40 nuggets for both 20 per tool Mark ore bits Crush chunks"
     },
     {
       "title": "Iron Guide",
