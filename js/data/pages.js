@@ -2817,6 +2817,10 @@
           "body": "<p>Suppose two players each use 1,000 satiety a day. These are example numbers. At 2,000 per day, five days require 10,000 satiety. A has 6,000 good for ten days, B has 3,000 for one day and C has 1,000 for three days.</p><ul><li><strong>Day 1.</strong> Eat 2,000 from B. Its remaining 1,000 reaches the cutoff before day 2.</li><li><strong>Day 2.</strong> Eat all 1,000 from C and 1,000 from A.</li><li><strong>Days 3 and 4.</strong> Take 2,000 each day from A, leaving 1,000.</li><li><strong>Day 5.</strong> The final 1,000 covers only half the group’s needs.</li></ul><p>The pantry started with exactly 10,000, but only 9,000 fit the schedule. Find another 1,000 that will last through day 5. If you can actually keep B fresh for two days, try that change instead. The group can then finish B on day 2 and use all 10,000 in time.</p>"
         },
         {
+          "h": "What if the harvest slips by two days?",
+          "body": "<p>Keep the same pantry and change only the deadline. Seven days need 14,000 satiety. You can still eat just 9,000 in time, so the gap rises from 1,000 to 5,000. The first shortage is still on day 5. Bring food home before that meal, even if the delay happens later.</p><p>Try stocking another 4,000 by changing A to 10,000 with ten usable days. In the five-day plan, 3,000 from A stays in reserve. That covers only part of the extra 4,000 you need for days 6 and 7. You still need 1,000 on day 7. The leftover 1,000 from B cannot help because its cutoff passed on day 1.</p><p>Before making another food run, check whether a change in storage actually extends B through day 2. If so, enter two usable days for B. With the larger A, the group can now use all 14,000. Keep the earlier cutoff if the freshness reading does not support that change.</p>"
+        },
+        {
           "h": "Protect the reserve and check again",
           "body": "<p>Seal fresh cooked meals in crocks with fat or beeswax. A cellar can slow spoilage, but changes in temperature, containers or storage location can change how long your supplies last. Check again when you open a crock, move food or head out on a long trip. A warm meal can help you warm up too.</p><p>To calculate by hand, sort the batches by their cutoffs. For each one, multiply daily group demand by the smaller of its usable days and the days left. Subtract what you have already allocated. Take up to that much from the batch. If the sum falls short, divide it by daily group demand and round down to count full days covered. The next day is your first gap.</p><p>This estimate splits satiety freely between players and days. It assumes constant demand and all food available now. Allow extra for portions you cannot split, food lost in transit and changes in activity. It does not predict weather, spoilage rates, dietary balance or warmth.</p>"
         }
@@ -2835,7 +2839,7 @@
         "officialWiki",
         "forums"
       ],
-      "lastUpdated": "2026-12-17",
+      "lastUpdated": "2026-12-18",
       "scope": "Vintage Story 1.22 Survival · Player-entered estimates for fresh food",
       "references": [
         {

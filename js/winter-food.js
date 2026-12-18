@@ -73,6 +73,21 @@
       return;
     }
     const output = plan(input);
+    const delay = document.getElementById('winter-delay');
+    if (delay) {
+      if (input.days > limits.days[1] - 2) {
+        delay.textContent = 'The extra two days would exceed the 999-day planner limit.';
+      } else {
+        const late = plan({ ...input, days: input.days + 2 });
+        const gap = late.shortfall - output.shortfall;
+        const covered = late.usable - output.usable;
+        delay.textContent = 'Over ' + (input.days + 2) + ' days, your existing batches cover ' +
+          covered + ' of the extra ' + (late.target - output.target) + ' satiety. ' +
+          (late.shortfall ? 'Find ' + late.shortfall + ' satiety in total (' + gap +
+            ' more than the original plan). First short day: ' + late.firstGap + '.' :
+            'You can cover both extra days from storage.');
+      }
+    }
     for (const cell of result.querySelectorAll('[data-result]')) {
       const key = cell.dataset.result;
       cell.textContent = key === 'firstGap' && !output.firstGap ? 'None' : String(output[key]);
