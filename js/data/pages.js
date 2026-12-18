@@ -944,66 +944,67 @@
       "category": "farming",
       "id": "animal-husbandry",
       "title": "Animal Husbandry",
-      "summary": "Animals reward steady feeding, breeding control and protected pens.",
+      "summary": "Feed chickens from a small trough and sheep from a large one. If grain is scarce, reserve rye for your hens and use dry grass for the sheep.",
       "keyInfo": [
-        "Chickens",
-        "Goats",
-        "Sheep",
-        "Pigs",
-        "Cows",
-        "Generational progress"
+        "A small trough holds eight rye grains.",
+        "A large trough holds sixteen rye grains or 64 dry grass.",
+        "Chicks need three fertilized eggs together in a henbox for brooding to start."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Animals reward steady feeding, breeding control and protected pens.</p>"
+          "h": "Split the feed between two pens",
+          "body": "<p>Start with an empty small trough in the chicken pen and an empty large trough in the sheep pen. Put rye in your active hand and right-click the small trough to fill it. Use one feed type at a time in each trough.</p><p>Suppose you have 16 rye grains and 64 dry grass. You want eight portions available in each pen.</p><ul><li><strong>Rye only.</strong> Eight rye grains fill the chicken trough. Sheep need two grains per portion, so the eight grains left give them just four portions. Filling both troughs with rye would take 8 + 16 = 24 grains.</li><li><strong>Save some rye.</strong> Put eight rye grains in the chicken trough and fill the large trough with dry grass. At eight grass per portion, 64 grass supplies all eight sheep portions. You keep eight grains for the next chicken refill.</li></ul><p>That is a count of portions in the troughs. Watch how much each animal eats before planning the next refill.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Chickens",
-            "Goats",
-            "Sheep",
-            "Pigs",
-            "Cows",
-            "Generational progress"
-          ]
+          "h": "Collect eggs or raise chicks?",
+          "body": "<p>For eggs to eat, feed the hens and right-click the henbox to collect. You can get eggs without a rooster. Check the ground too if the boxes are occupied.</p><p>For chicks, keep a rooster close to the hens when they lay. Leave three fertilized eggs together in an accessible henbox. If one box holds two and another holds one, neither has enough to start brooding. Leave the fuller box alone and keep feed available.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Why five days can pass without chicks",
+          "body": "<p>Count time with a broody hen sitting on the box. The five days of incubation can take longer on the calendar when you scare her away. Put the box away from your daily walking route and check the feed before approaching the nest.</p><p>Track the hen that laid the eggs. A chick from a generation 0 hen is generation 1. Each new generation becomes less wary of players, so keep the next breeding hens if your aim is a calmer flock.</p>"
         }
       ],
       "related": [
         {
-          "label": "Chickens",
-          "href": "/farming"
+          "label": "Crop Farming Guide",
+          "href": "/farming/crop-farming"
         },
         {
-          "label": "Goats",
-          "href": "/farming"
-        },
-        {
-          "label": "Sheep",
-          "href": "/farming"
+          "label": "Food Preservation Guide",
+          "href": "/farming/food-preservation"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Unmodded chickens and sheep. Trough capacity uses the 1.19-rc8 wiki reference. Check your handbook if a recipe or capacity differs. No fixed feed total per egg assumed.",
+      "references": [
+        {
+          "label": "Feed portions, generations and incubation",
+          "url": "https://wiki.vintagestory.at/Animal_husbandry"
+        },
+        {
+          "label": "Trough capacity and filling",
+          "url": "https://wiki.vintagestory.at/Trough"
+        },
+        {
+          "label": "Sheep feed options",
+          "url": "https://wiki.vintagestory.at/Sheep"
+        },
+        {
+          "label": "Small trough grains and brooding behavior",
+          "url": "https://wiki.vintagestory.at/Chicken"
+        },
+        {
+          "label": "Nest access, collection and overflow",
+          "url": "https://wiki.vintagestory.at/Henbox"
+        },
+        {
+          "label": "Fertilized eggs and offspring generation",
+          "url": "https://wiki.vintagestory.at/Chicken_egg"
+        }
       ]
     },
     {

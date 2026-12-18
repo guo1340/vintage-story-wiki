@@ -158,7 +158,7 @@
       "title": "Animal Husbandry",
       "sub": "Farming",
       "href": "/farming/animal-husbandry",
-      "tags": "Animals reward steady feeding, breeding control and protected pens. Chickens Goats Sheep Pigs Cows Generational progress"
+      "tags": "Feed chickens from a small trough and sheep from a large one. If grain is scarce, reserve rye for your hens and use dry grass for the sheep. A small trough holds eight rye grains. A large trough holds sixteen rye grains or 64 dry grass. Chicks need three fertilized eggs together in a henbox for brooding to start. Split the feed between two pens Collect eggs or raise chicks? Why five days can pass without chicks"
     },
     {
       "title": "Fruit Trees",
