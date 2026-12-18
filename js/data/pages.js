@@ -2406,67 +2406,60 @@
     {
       "category": "building",
       "id": "lighting",
-      "title": "Lighting",
-      "summary": "Lighting protects work speed, morale and night navigation.",
+      "title": "Lighting a workshop and a mine",
+      "summary": "Use a ceramic oil lamp for a permanent doorway marker. For a mining trip in the rain, take a lantern and leave the entrance lit.",
       "keyInfo": [
-        "Torches",
-        "Lanterns",
-        "Oil lamps",
-        "Chandeliers",
-        "Fuel efficiency",
-        "Path marking"
+        "A placed torch gives light level 14 for up to 48 in-game hours without a holder.",
+        "An oil lamp gives level 11 indefinitely, even in rain.",
+        "A small lantern starts at 18. A large one starts at 20."
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Lighting protects work speed, morale and night navigation.</p>"
+          "h": "Keep a light by the door",
+          "body": "<p>For a workshop you leave unattended, put an oil lamp beside the door. Start with an empty fired ceramic oil lamp. Combine it in the crafting grid with one lump of rendered fat or 0.5 L of olive oil. Once made, it needs no refill.</p><p>If a wall torch went dark, check the item before replacing it. Rain can leave an extinguished torch that you can relight at a lit firepit. A burned-out torch is spent. A torch holder prevents burnout, so an existing holder is a useful alternative for a sheltered doorway.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Torches",
-            "Lanterns",
-            "Oil lamps",
-            "Chandeliers",
-            "Fuel efficiency",
-            "Path marking"
-          ]
+          "h": "One large lantern or two small ones?",
+          "body": "<p>Suppose you have four pieces of clear quartz, two candles, two metal body plates and no nails and strips. You want a light at the mine entrance and another to carry down the shaft.</p><ul><li><strong>Make two small lanterns.</strong> Each takes two clear quartz, one candle and one plate. Together they use all four quartz, both candles and both plates. Put one on the entrance wall and carry the other. Both keep shining in rain or under water.</li><li><strong>Wait for a large lantern</strong> if you already have a marker and want a brighter carried light. One large lantern takes all four quartz, one candle, one body plate and eight nails and strips of the same metal as the body. With the example inventory you are eight short.</li></ul>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Spend a lining plate only where it helps",
+          "body": "<p>A small lantern with a reflective lining reaches level 20, matching a plain large lantern. A lined large lantern reaches 22. Compare those levels for a single light. Two level 18 lanterns in different places solve a different problem.</p><p>Try the unlined lantern on your usual route first. You can add a gold, silver or electrum plate later by placing the lantern and right-clicking it with the plate. The lining stays on that lantern permanently.</p>"
         }
       ],
       "related": [
         {
-          "label": "Torches",
-          "href": "/building"
+          "label": "House Building",
+          "href": "/building/house-building"
         },
         {
-          "label": "Lanterns",
-          "href": "/building"
-        },
-        {
-          "label": "Oil lamps",
-          "href": "/building"
+          "label": "Storage Systems",
+          "href": "/building/storage-systems"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Unmodded survival, 1.22 series. Oil lamp reference for 1.22.2 and lantern reference for 1.22.7. Default torch duration assumed.",
+      "references": [
+        {
+          "label": "Light sources and duration",
+          "url": "https://wiki.vintagestory.at/Light_sources"
+        },
+        {
+          "label": "Oil lamp ingredients and rain",
+          "url": "https://wiki.vintagestory.at/Oil_lamp"
+        },
+        {
+          "label": "Torch burnout and relighting",
+          "url": "https://wiki.vintagestory.at/Torch"
+        },
+        {
+          "label": "Lantern recipes, light levels and lining",
+          "url": "https://wiki.vintagestory.at/Lantern"
+        }
       ]
     },
     {

@@ -281,10 +281,10 @@
       "tags": "Storage is how you convert clutter into survival speed. Chests Vessels Crates Labels Workshop zones Overflow control"
     },
     {
-      "title": "Lighting",
+      "title": "Lighting a workshop and a mine",
       "sub": "Building",
       "href": "/building/lighting",
-      "tags": "Lighting protects work speed, morale and night navigation. Torches Lanterns Oil lamps Chandeliers Fuel efficiency Path marking"
+      "tags": "Use a ceramic oil lamp for a permanent doorway marker. For a mining trip in the rain, take a lantern and leave the entrance lit. A placed torch gives light level 14 for up to 48 in-game hours without a holder. An oil lamp gives level 11 indefinitely, even in rain. A small lantern starts at 18. A large one starts at 20. Keep a light by the door One large lantern or two small ones? Spend a lining plate only where it helps"
     },
     {
       "title": "Cellars",
