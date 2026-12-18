@@ -136,7 +136,32 @@
   }
   function renderHome() {
     const featured = ['first-day-guide', 'prospecting', 'survive-winter', 'cellars', 'steel-production', 'crop-farming', 'temporal-storms', 'best-mods'].map((id) => D.pages.find((p) => p.id === id)).filter(Boolean);
-    main.innerHTML = `<section class="workbench-hero"><img src="/assets/images/hero/homepage-hero.svg" alt="Vintage Story voxel wilderness workbench scene" /><div class="hero-shade"><div class="climate-readout"><span>Temp: falling</span><span>Stability: unstable</span><span>Season: early autumn</span></div><div class="hero-copy"><span class="kicker">Uncompromising wilderness field manual</span><h1>Vintage Story Wiki</h1><p>A practical archive for stone-to-steel progression, tactile crafting, seasons, temporal storms, farming, metallurgy and survival in a ruined world reclaimed by nature.</p><div class="hero-actions"><a href="/getting-started/first-day-guide">First Day</a><a href="/crafting/knapping">Knapping</a><a href="/farming/crop-farming">Farming</a><a href="/smithing/steel-production">Steel</a><a href="/survival/temporal-stability">Temporal Stability</a></div></div></div></section>${progressStrip()}<nav class="game-news" aria-label="Game updates"><strong>News</strong><a data-gwh-news="vintage-story" href="https://gamewikihub.com/news/#vintage-story">Vintage Story news on GameWikiHub</a><a href="/updates/patch-notes/">Patch guide</a></nav>${adSlot('banner')}<section class="manual-layout"><div class="manual-grid">${D.categories.map((c, i) => `<a class="manual-card" href="/${esc(c.id)}"><span class="stamp">${ageLabels[i % ageLabels.length]}</span><h3>${esc(c.title)}</h3><p>${esc(c.summary)}</p><small>${['handbook', 'workbench', 'survey', 'archive'][i % 4]}</small></a>`).join('')}</div><aside class="workbench-panel"><div class="journal-title">Pinned Field Notes</div>${featured.map((p) => `<a class="field-link" href="/${esc(p.category)}/${esc(p.id)}"><b>${esc(p.title)}</b><span>${esc(p.summary)}</span></a>`).join('')}</aside></section>${adSlot('in-article')}`;
+    const questions = {
+      'first-day-guide': 'What do you need before nightfall?',
+      prospecting: 'Where should you take your next reading?',
+      'survive-winter': 'Which meal should you eat first? Check your stores against a late harvest.',
+      cellars: 'How can you test a storage room?',
+      'steel-production': 'What goes inside the coffin and what fuels the fires?',
+      'crop-farming': 'What should you plant next?',
+      'temporal-storms': 'Where will you wait out the storm?',
+      'best-mods': 'Would you prefer a quest list or help finding a waypoint?'
+    };
+    main.innerHTML = `<section class="workbench-hero"><img src="/assets/images/hero/homepage-hero.svg" alt="Vintage Story voxel wilderness workbench scene" /><div class="hero-shade"><div class="climate-readout"><span>Field notes</span><span>First tools</span><span>Copper</span></div><div class="hero-copy"><span class="kicker">Survival handbook</span><h1>Vintage Story Wiki</h1><p>Choose your first copper tools, plan a winter pantry and find the next step in your workshop.</p><div class="hero-actions"><a href="/getting-started/first-day-guide">First Day</a><a href="/crafting/knapping">Knapping</a><a href="/farming/crop-farming">Farming</a><a href="/smithing/steel-production">Steel</a><a href="/survival/temporal-stability">Temporal Stability</a></div></div></div></section>${progressStrip()}<nav class="game-news" aria-label="Game updates"><strong>News</strong><a data-gwh-news="vintage-story" href="https://gamewikihub.com/news/#vintage-story">Vintage Story news on GameWikiHub</a><a href="/updates/patch-notes/">Patch guide</a></nav>
+      <section class="ledger-page">
+        <div class="ledger-section">
+          <h2>You have 28 copper nuggets. What should you cast?</h2>
+          <p>Check your tool rack first. A pickaxe breaks copper ore into chunks. A hammer turns those chunks into nuggets you can smelt. If you make only a pickaxe, your first haul can sit in storage while you search for more loose copper.</p>
+          <ul>
+            <li><strong>Neither tool.</strong> Set aside 40 nuggets for both heads. With 28 in hand, look for another 12. Try surface copper or pan sand or gravel.</li>
+            <li><strong>Already have a pickaxe.</strong> Put 20 nuggets toward a hammer and keep eight for your next cast. A pickaxe from a Survival Goods trader works for this plan too.</li>
+            <li><strong>Only a prospecting pick.</strong> Keep looking for those 12 nuggets. Breaking an ore block with a prospecting pick gives no drops.</li>
+          </ul>
+          <p>Count the nuggets in your inventory. A surface bit can yield one to three, so four bits cover the gap only if all four give three. If you collect less, keep counting before you head back to the molds.</p>
+          <p>Found a patch? Mark it before you leave. Read the <a href="/exploration/prospecting/">prospecting guide</a> for the return trip or check the <a href="/crafting/clay-forming/">clay forming guide</a> before making molds.</p>
+          <p>These tool costs and ore drops follow the <a href="https://wiki.vintagestory.at/Mining">Vintage Story mining guide for 1.22.7</a>.</p>
+        </div>
+      </section>
+      ${adSlot('banner')}<section class="manual-layout"><div class="manual-grid">${D.categories.map((c, i) => `<a class="manual-card" href="/${esc(c.id)}"><span class="stamp">${String(i + 1).padStart(2, "0")}</span><h3>${esc(c.title)}</h3><p>${esc(c.summary)}</p><small>Browse guides</small></a>`).join('')}</div><aside class="workbench-panel"><div class="journal-title">Pinned Field Notes</div>${featured.map((p) => `<a class="field-link" href="/${esc(p.category)}/${esc(p.id)}"><b>${esc(p.title)}</b><span>${esc(questions[p.id])}</span></a>`).join('')}</aside></section>${adSlot('in-article')}`;
   }
   function renderCategory(id) {
     const c = category(id);

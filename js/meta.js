@@ -38,7 +38,7 @@
     const info = routeInfo(route);
     const canonical = S.baseUrl + (info.route.endsWith('/') || info.route.endsWith('.html') ? info.route : info.route + '/');
     let title = S.shortName + ' - Wilderness Survival Handbook';
-    let description = S.defaultDescription;
+    let description = info.kind === 'home' ? 'Plan your first copper tools in Vintage Story, compare ore yields and find guides to prospecting, farming, food storage and winter survival.' : S.defaultDescription;
     let keywords = ['Vintage Story wiki', 'Vintage Story guide'];
     let ogType = 'website';
 
@@ -80,13 +80,8 @@
         '@type': 'WebSite',
         name: S.name,
         url: S.baseUrl,
-        description: S.defaultDescription,
-        publisher,
-        potentialAction: {
-          '@type': 'SearchAction',
-          target: S.baseUrl + '/?q={search_term_string}',
-          'query-input': 'required name=search_term_string'
-        }
+        description: seo.description,
+        publisher
       };
     }
     if (info.kind === 'detail') {

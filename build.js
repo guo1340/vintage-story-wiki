@@ -132,7 +132,7 @@ function writeSitemap(allRoutes) {
   const urls = allRoutes.map((r) => {
     const loc = M.seoFor(r).canonical;
     const info = M.routeInfo(r);
-    const modified = info.page?.lastUpdated || (info.kind === 'category' && info.category.lastUpdated) || D.site.lastUpdated;
+    const modified = r === '/' ? '2026-12-18' : info.page?.lastUpdated || (info.kind === 'category' && info.category.lastUpdated) || D.site.lastUpdated;
     return `  <url><loc>${loc}</loc><lastmod>${modified}</lastmod><changefreq>${r === '/' ? 'daily' : 'weekly'}</changefreq><priority>${r === '/' ? '1.0' : (r.split('/').filter(Boolean).length === 1 ? '0.8' : '0.7')}</priority></url>`;
   }).join('\n');
   fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`, 'utf8');
