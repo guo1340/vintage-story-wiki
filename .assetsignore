@@ -1,0 +1,5 @@
+/.git/
+/.wrangler/
+/.env*
+/.dev.vars*
+/.github/
