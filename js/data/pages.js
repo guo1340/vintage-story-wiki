@@ -252,64 +252,59 @@
       "category": "getting-started",
       "id": "survival-priorities",
       "title": "Survival Priorities",
-      "summary": "Food, shelter, tools, storage, farming, smithing and winter stores come in that order.",
+      "summary": "If daylight is running out, put food, a knife and a way to light a fire ahead of a permanent house. Make one trip do several jobs.",
       "keyInfo": [
-        "Food before ambition",
-        "Shelter before nightfall",
-        "Storage before hoarding",
-        "Farming before winter",
-        "Smithing before heavy industry"
+        "Ripe berries can be eaten raw",
+        "Knife cuts dry grass",
+        "Four firewood to build a pit"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Food, shelter, tools, storage, farming, smithing and winter stores come in that order.</p>"
+          "h": "Spend the first stick",
+          "body": "<p>In temperate or colder country, check ripe berry bushes. Pick the berries by hand and eat some before setting out again. Keep track of the bush so you can return. Look for sticks in branchy leaves and knap a stone knife blade. Combine it with a stick to make the knife.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Food before ambition",
-            "Shelter before nightfall",
-            "Storage before hoarding",
-            "Farming before winter",
-            "Smithing before heavy industry"
-          ]
+          "h": "Make a short loop for fuel",
+          "body": "<p>Use the knife to cut grass and gather cattails. If the hotbar is full, ten reeds make a handbasket with three more slots. Make a stone axe with a knapped head and a stick. Split a log with the axe in the crafting grid for firewood.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Leave enough for the evening",
+          "body": "<p>At a sheltered spot, put dry grass on a solid block and add four firewood to build a firepit. Keep extra fuel and a firestarter or lit torch ready. If you arrive with exactly four pieces, the structure takes all four. Gather more before you rely on it for cooking.</p><p>Before another trip, check how you will get indoors if a drifter follows you. A fence alone leaves you in range of thrown rocks. Carry food back to shelter and set aside a place for healing supplies before expanding the house.</p>"
         }
       ],
       "related": [
         {
-          "label": "Food before ambition",
-          "href": "/getting-started"
+          "label": "Storage Systems",
+          "href": "/building/storage-systems/"
         },
         {
-          "label": "Shelter before nightfall",
-          "href": "/getting-started"
+          "label": "Drifters",
+          "href": "/creatures/drifters/"
         },
         {
-          "label": "Storage before hoarding",
-          "href": "/getting-started"
+          "label": "Healing",
+          "href": "/creatures/healing/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Opening survival priorities for a temperate start. Firepit steps use the 1.20.7 reference. The route is a suggested order.",
+      "references": [
+        {
+          "label": "Vintage Story Wiki — Foraging",
+          "url": "https://wiki.vintagestory.at/Foraging"
+        },
+        {
+          "label": "Vintage Story Wiki — Firepit",
+          "url": "https://wiki.vintagestory.at/Firepit"
+        },
+        {
+          "label": "Vintage Story Wiki — Drifter",
+          "url": "https://wiki.vintagestory.at/Drifter"
+        }
       ]
     },
     {
@@ -786,66 +781,51 @@
       "category": "crafting",
       "id": "windmill-power",
       "title": "Windmill Power",
-      "summary": "A good windmill is a production system, not a decoration.",
+      "summary": "First read wind speed and potential output at the rotor. Then test one machine at a time to separate weak wind from an overloaded drive.",
       "keyInfo": [
-        "Sail count",
-        "Height",
-        "Clearance",
-        "Torque path",
-        "Workshop placement",
-        "Maintenance"
+        "Two normal sets give 40 kN at full wind",
+        "Machine resistance adds load",
+        "Higher gearing can reduce torque"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>A good windmill is a production system, not a decoration.</p>"
+          "h": "Interpret the rotor reading",
+          "body": "<p>A normal set of sails gives 20 kN of potential output at 100% wind. Two sets at 50% wind also give 20 kN. If yesterday's single set ran a quern and today's double set barely turns it, compare wind readings before moving the tower.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Sail count",
-            "Height",
-            "Clearance",
-            "Torque path",
-            "Workshop placement",
-            "Maintenance"
-          ]
+          "h": "Test the load in stages",
+          "body": "<p>Try the quern alone during a strong breeze. One normal set can run it slowly in those conditions. A helve hammer is a different test. At sea level, one normal set cannot start one even in storm winds. Two sets can run it slowly in a strong breeze.</p><p>If the quern turns alone but stops with the hammer connected, compare both runs at similar wind. A large gear can exchange speed for torque. Choose more torque to overcome resistance before trying to speed up the output.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Check the second tower",
+          "body": "<p>Nearby rotors can halve output through turbulence. The documented radius is one and a half times the sail radius. For a large rotor with ten-block sails, keep another rotor beyond fifteen blocks. Check both rotor sizes when laying out a pair.</p>"
         }
       ],
       "related": [
         {
-          "label": "Sail count",
-          "href": "/crafting"
+          "label": "How to Build a Windmill",
+          "href": "/guides/build-a-windmill/"
         },
         {
-          "label": "Height",
-          "href": "/crafting"
-        },
-        {
-          "label": "Clearance",
-          "href": "/crafting"
+          "label": "Iron Guide",
+          "href": "/guides/iron-guide/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Normal sail sets for load examples. Spacing example uses a large rotor. Later builds may change output.",
+      "references": [
+        {
+          "label": "Vintage Story Wiki — Windmill",
+          "url": "https://wiki.vintagestory.at/Windmill"
+        },
+        {
+          "label": "Vintage Story Wiki — Mechanical power",
+          "url": "https://wiki.vintagestory.at/Mechanical_power"
+        }
       ]
     },
     {
@@ -1008,66 +988,51 @@
       "category": "farming",
       "id": "fruit-trees",
       "title": "Fruit Trees",
-      "summary": "Orchards are slow to establish but excellent long-term food infrastructure.",
+      "summary": "A cutting can take root and still miss its first harvest. Check establishment, winter chilling and the ripe window separately before replacing the tree.",
       "keyInfo": [
-        "Tree placement",
-        "Seasons",
-        "Harvest timing",
-        "Storage",
-        "Climate",
-        "Spacing"
+        "Rooting chance 40%",
+        "Graft union chance 60%",
+        "Inspect the seasonal state"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Orchards are slow to establish but excellent long-term food infrastructure.</p>"
+          "h": "Take a branch, then choose a site",
+          "body": "<p>Use an axe on a fruit tree branch for a cutting. The mature stem yields firewood instead. Plant the cutting on soil, sand or gravel, or graft it to a horizontal opening in an existing fruit tree stem. A graft keeps its own species' climate requirements.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Tree placement",
-            "Seasons",
-            "Harvest timing",
-            "Storage",
-            "Climate",
-            "Spacing"
-          ]
+          "h": "Recognize an establishment failure",
+          "body": "<p>A planted cutting has a 40% rooting chance. A graft has a 60% chance of joining the host. The difference is 20 percentage points. Neither method guarantees success, so keep more than one cutting if you are making a long trip.</p><p>A living tree that is growing slowly presents a different problem. Growth needs a temperature of at least 12°C at noon. Check that reading before deciding the planting failed.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Read a tree that never flowers",
+          "body": "<p>Deciduous trees need a period of cold while dormant. The requirement varies from 220 to 280 in-game hours. Look for <strong>Dormant (Vernalized)</strong> in the block display. A cutting that has yet to establish cannot accumulate that cold exposure. Warmth then helps the tree leave dormancy and flower.</p><p>Evergreens follow a seasonal schedule without the same chilling requirement. Once fruit is ripe, harvest the fruit-bearing leaf blocks while the display still shows the ripe stage. The fruit will disappear if you leave it too long.</p>"
         }
       ],
       "related": [
         {
-          "label": "Tree placement",
-          "href": "/farming"
+          "label": "Biomes",
+          "href": "/exploration/biomes/"
         },
         {
-          "label": "Seasons",
-          "href": "/farming"
+          "label": "Climate Settings",
+          "href": "/world-generation/climate-settings/"
         },
         {
-          "label": "Harvest timing",
-          "href": "/farming"
+          "label": "Storage Systems",
+          "href": "/building/storage-systems/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Vintage Story. Check the handbook for changes in other versions. Examples assume default settings.",
+      "references": [
+        {
+          "label": "Vintage Story Wiki — Fruit tree",
+          "url": "https://wiki.vintagestory.at/Fruit_tree"
+        }
       ]
     },
     {
@@ -1677,66 +1642,55 @@
       "category": "exploration",
       "id": "biomes",
       "title": "Biomes",
-      "summary": "Biomes define climate, food options, hazards and which survival plan makes sense.",
+      "summary": "Look at rainfall, temperature and rock separately. A forest edge can tell you where to scout, but it cannot tell you whether the site will grow the food you want.",
       "keyInfo": [
-        "Forests",
-        "Plains",
-        "Tundra",
-        "Mountains",
-        "Deserts",
-        "Swamps"
+        "C shows current temperature",
+        "Rainfall is regional",
+        "Altitude affects winter"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Biomes define climate, food options, hazards and which survival plan makes sense.</p>"
+          "h": "Read the ground before naming the region",
+          "body": "<p>Vintage Story builds environments from overlapping conditions including temperature, rainfall, rock, vegetation and water. You can cross a change in tree cover without crossing an equivalent boundary for soil or minerals. Check the ground and exposed rock again on each side of a ridge.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Forests",
-            "Plains",
-            "Tundra",
-            "Mountains",
-            "Deserts",
-            "Swamps"
-          ]
+          "h": "Compare two camps at the same time",
+          "body": "<p>Imagine a green hillside and a drier valley. Check the ambient reading with C at both sites. Inspect actual soil fertility and look for wild food. Greener ground can suggest higher rainfall, but one clear afternoon tells you little about the year's rain.</p><p>With admin privileges, run <code>/wgen pos climate</code> at each candidate to compare local yearly averages. Mark the location of each reading. Comparing the hill today with the valley next season mixes two different effects.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Check the winter route",
+          "body": "<p>Latitude, elevation and precipitation all affect winter conditions. A higher path may keep snow later in the year. Bare ground lower down can still be too cold for a crop. If the hill has better resources but the valley has the food you need, keep a marked route between them before choosing a permanent base.</p>"
         }
       ],
       "related": [
         {
-          "label": "Forests",
-          "href": "/exploration"
+          "label": "Climate Settings",
+          "href": "/world-generation/climate-settings/"
         },
         {
-          "label": "Plains",
-          "href": "/exploration"
+          "label": "Fruit Trees",
+          "href": "/farming/fruit-trees/"
         },
         {
-          "label": "Tundra",
-          "href": "/exploration"
+          "label": "Survival Priorities",
+          "href": "/getting-started/survival-priorities/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Vintage Story. Check the handbook for changes in other versions. Examples assume default settings.",
+      "references": [
+        {
+          "label": "Vintage Story Wiki — World generation",
+          "url": "https://wiki.vintagestory.at/World_generation"
+        },
+        {
+          "label": "Vintage Story Wiki — Temperature",
+          "url": "https://wiki.vintagestory.at/Temperature"
+        }
       ]
     },
     {
@@ -1811,132 +1765,98 @@
       "category": "exploration",
       "id": "traders",
       "title": "Traders",
-      "summary": "Traders turn exploration into targeted progression and rare-item access.",
+      "summary": "Check the trader's remaining stock and gear balance before hauling a second load. A purchase and sale can clear together even if one would fail alone.",
       "keyInfo": [
-        "Trader types",
-        "Useful goods",
-        "Rare items",
-        "Routes",
-        "Trade strategy",
-        "Marking camps"
+        "Rusty gears pay the balance",
+        "Red cross means depleted stock",
+        "Check the delivery timer"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Traders turn exploration into targeted progression and rare-item access.</p>"
+          "h": "Find an outpost you can return to",
+          "body": "<p>Look for a banner outside a small settlement. An outpost may be a fenced hut or a converted ruin. A land claim protects nearby blocks. You can use the bed, but plan on carrying your own cooking supplies and storage.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Trader types",
-            "Useful goods",
-            "Rare items",
-            "Routes",
-            "Trade strategy",
-            "Marking camps"
-          ]
+          "h": "Balance one transaction",
+          "body": "<p>Select the goods you want from the trader's offer and move what you are selling into the lower right trade slots. Check the net cost. Neither side can finish with a negative gear balance.</p><p>Suppose you have three gears and the trader has one. You want an item priced at six and can sell goods worth four. Selling first would cost the trader more than they have. Buying first would cost you too much. Together you pay two gears, leaving you with one and the trader with three.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Know when to come back",
+          "body": "<p>A red cross over a trade means stock is exhausted. Read the next delivery time at the top of the window. Deliveries occur every seven days and randomize stock, so a return trip for the same item can fail. Record a second supplier when a particular purchase matters.</p>"
         }
       ],
       "related": [
         {
-          "label": "Trader types",
-          "href": "/exploration"
+          "label": "Ruins & Lore",
+          "href": "/exploration/ruins-lore/"
         },
         {
-          "label": "Useful goods",
-          "href": "/exploration"
-        },
-        {
-          "label": "Rare items",
-          "href": "/exploration"
+          "label": "Storage Systems",
+          "href": "/building/storage-systems/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Vintage Story 1.21.5 trader reference. Example prices are hypothetical.",
+      "references": [
+        {
+          "label": "Vintage Story Wiki — Trader",
+          "url": "https://wiki.vintagestory.at/Trader"
+        }
       ]
     },
     {
       "category": "exploration",
       "id": "ruins-lore",
       "title": "Ruins & Lore",
-      "summary": "Ruins are resource sites, danger zones and story fragments in one.",
+      "summary": "For written fragments, look for bony soil. For supplies, check the upper walls as well as the floor. Keep ordinary finds separate from the locations that advance the story.",
       "keyInfo": [
-        "Ruins",
-        "Translocators",
-        "Archives",
-        "Lore fragments",
-        "Loot safety",
-        "Hidden locations"
+        "Scan the upper level",
+        "Check large foundations for basements",
+        "Pan bony soil for fragments"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Ruins are resource sites, danger zones and story fragments in one.</p>"
+          "h": "Read a surface foundation",
+          "body": "<p>Walk the perimeter before digging. A cracked vessel at ground level can be only the first find. Look up at surviving tower walls and former second floors. Larger ruins can also have basements. Where a foundation runs into shallow water, trace the shoreline before deciding which way to dig.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Ruins",
-            "Translocators",
-            "Archives",
-            "Lore fragments",
-            "Loot safety",
-            "Hidden locations"
-          ]
+          "h": "Choose what to carry back",
+          "body": "<p>Bony soil can yield pieces of written history through panning. Keep some even if the visible loot is modest. If your goal is an account of the site, record where you found the soil and distinguish what a fragment says from your interpretation of the building.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Decide whether to descend",
+          "body": "<p>Underground ruins can contain rooms cut into tunnels, with shelves, pots and remains. Scout an exit before sorting finds. If your goal is to advance the plot, ordinary fragments serve a different purpose from story locations such as the Resonance Archives. Traders can also help you access story content.</p>"
         }
       ],
       "related": [
         {
-          "label": "Ruins",
-          "href": "/exploration"
+          "label": "Traders",
+          "href": "/exploration/traders/"
         },
         {
-          "label": "Translocators",
-          "href": "/exploration"
-        },
-        {
-          "label": "Archives",
-          "href": "/exploration"
+          "label": "Drifters",
+          "href": "/creatures/drifters/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Light location spoilers. Ruins reference for 1.21.6 and trader reference for 1.21.5. Finds vary by generated site.",
+      "references": [
+        {
+          "label": "Vintage Story Wiki — Ruins",
+          "url": "https://wiki.vintagestory.at/Ruins"
+        },
+        {
+          "label": "Vintage Story Wiki — Trader",
+          "url": "https://wiki.vintagestory.at/Trader"
+        }
       ]
     },
     {
@@ -1995,132 +1915,110 @@
       "category": "creatures",
       "id": "drifters",
       "title": "Drifters",
-      "summary": "Drifters punish poor lighting, bad timing and careless temporal exposure.",
+      "summary": "A fence can stop a drifter's approach and still leave you exposed to rocks. Check whether you are dealing with a surface rift, a cave encounter or a temporal storm.",
       "keyInfo": [
-        "Variants",
-        "Spawn mechanics",
-        "Attack behavior",
-        "Weaknesses",
-        "Loot",
-        "Farming safety"
+        "Break the throwing line",
+        "Scout the return route",
+        "Storms allow indoor spawns"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Drifters punish poor lighting, bad timing and careless temporal exposure.</p>"
+          "h": "At a surface entrance",
+          "body": "<p>Look for a nearby temporal rift. Rifts can bring drifters, bowtorn and shivers to the surface. Check the path back to your door before crossing the open yard. Sunlight can make a drifter flee, but waiting in sight of it is a gamble.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Variants",
-            "Spawn mechanics",
-            "Attack behavior",
-            "Weaknesses",
-            "Loot",
-            "Farming safety"
-          ]
+          "h": "When a fence seems to work",
+          "body": "<p>A drifter without a path to you can switch from a melee approach to throwing rocks over a fence or gate. Move behind a solid wall before opening your inventory. At a cave mouth, make the first bend your fallback point instead of standing at the lip.</p><p>Deeper underground you can meet more dangerous variants. If you took a heavy hit on the way in, turn back while you can still reach that corner.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "When light stops helping",
+          "body": "<p>A temporal storm changes the spawn rules. Even bright indoor space can admit a drifter if its body fits. Before the storm, move food, healing items and a weapon into reach. Shut the exterior entrance to limit arrivals from outside and leave an escape path if something appears beside you.</p>"
         }
       ],
       "related": [
         {
-          "label": "Variants",
-          "href": "/creatures"
+          "label": "Healing",
+          "href": "/creatures/healing/"
         },
         {
-          "label": "Spawn mechanics",
-          "href": "/creatures"
-        },
-        {
-          "label": "Attack behavior",
-          "href": "/creatures"
+          "label": "Survival Priorities",
+          "href": "/getting-started/survival-priorities/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Standard survival. Drifter behavior is documented for 1.19.1. Rift and storm guidance uses the separate event references. No precise spawn radius assumed.",
+      "references": [
+        {
+          "label": "Vintage Story Wiki — Drifter",
+          "url": "https://wiki.vintagestory.at/Drifter"
+        },
+        {
+          "label": "Vintage Story Wiki — Temporal rift",
+          "url": "https://wiki.vintagestory.at/Temporal_rift"
+        },
+        {
+          "label": "Vintage Story Wiki — Temporal storm",
+          "url": "https://wiki.vintagestory.at/Temporal_storm"
+        }
       ]
     },
     {
       "category": "creatures",
       "id": "wildlife",
       "title": "Wildlife",
-      "summary": "Animals are resources until they become a combat problem.",
+      "summary": "A missing crop, a wolf on the trail and a bear against a pen call for three different checks. Start with what can reach the other side of the fence.",
       "keyInfo": [
-        "Wolves",
-        "Bears",
-        "Hyenas",
-        "Rabbits",
-        "Deer",
-        "Habitats"
+        "Inspect the waterline",
+        "Keep away from the rail",
+        "Check for animals inside"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Animals are resources until they become a combat problem.</p>"
+          "h": "Crops disappear inside a fenced field",
+          "body": "<p>Check for hares before rebuilding the gate. They eat growing grain and many vegetables at different stages, with exceptions such as onions and pumpkins. An adult cannot normally clear a fence, but water beside it can give a jumping hare extra height.</p><p>Walk both sides of the perimeter. Check for a pond against the fence and tall grass on untilled soil inside. Hares can appear on that grass. Moving the fence away from the pond fixes only the first problem.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Wolves",
-            "Bears",
-            "Hyenas",
-            "Rabbits",
-            "Deer",
-            "Habitats"
-          ]
+          "h": "A pup runs out of sight",
+          "body": "<p>Stop before following it. Pups flee, while adult wolves pursue players and can lunge during an attack. Choose a route with a clear view back to shelter. Clearing nearby trees may help you see the approach, but it does not prevent wolf spawns.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "A bear is outside the pen",
+          "body": "<p>On level ground a fence can keep a bear from jumping in. It can still strike across a one-block fence. Step away from the rail before tending livestock and move lanterns off the fence top. They can give a bear a way over. If a wounded bear runs, leave it space. It can resume normal behavior.</p>"
         }
       ],
       "related": [
         {
-          "label": "Wolves",
-          "href": "/creatures"
+          "label": "Healing",
+          "href": "/creatures/healing/"
         },
         {
-          "label": "Bears",
-          "href": "/creatures"
-        },
-        {
-          "label": "Hyenas",
-          "href": "/creatures"
+          "label": "Survival Priorities",
+          "href": "/getting-started/survival-priorities/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded survival with hostile wildlife. Wolf and bear behavior follows 1.21.6 documentation.",
+      "references": [
+        {
+          "label": "Vintage Story Wiki — Hare",
+          "url": "https://wiki.vintagestory.at/Hare"
+        },
+        {
+          "label": "Vintage Story Wiki — Wolf",
+          "url": "https://wiki.vintagestory.at/Wolf"
+        },
+        {
+          "label": "Vintage Story Wiki — Bear",
+          "url": "https://wiki.vintagestory.at/Bear"
+        }
       ]
     },
     {
@@ -2199,66 +2097,47 @@
       "category": "creatures",
       "id": "healing",
       "title": "Healing",
-      "summary": "Good healing starts before the wound: bandages, nutrition and retreat routes.",
+      "summary": "Read the red bar in one-point divisions, then decide how much health you need before the next fight. A reed poultice restores 2 HP and a linen horsetail one restores 4.",
       "keyInfo": [
-        "Bandages",
-        "Poultices",
-        "Nutrition",
-        "Rest",
-        "Combat withdrawal",
-        "Travel kit"
+        "4 horsetail with 2 reeds",
+        "Clean bandage heals 3 HP",
+        "Alcohol-soaked bandage heals 7 HP"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Good healing starts before the wound: bandages, nutrition and retreat routes.</p>"
+          "h": "Get out of striking distance first",
+          "body": "<p>Low health drains color from your view and can make it sway. Get behind cover. Check the red bar after the damage display settles and count the missing divisions. A hit can also knock you back, so move away from drops while you assess the injury.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Bandages",
-            "Poultices",
-            "Nutrition",
-            "Rest",
-            "Combat withdrawal",
-            "Travel kit"
-          ]
+          "h": "Choose a recipe from what you have",
+          "body": "<p>Combine four horsetail with two reeds for the basic poultice recipe. With one linen instead of the reeds, the result heals 4 HP per application. A clean bandage restores 3 HP and can be made with two flax twine without a knife. Adding 0.2 L of aqua vitae to a clean bandage raises its healing to 7 HP.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Pack for a second injury",
+          "body": "<p>If you are missing 6 HP, one linen horsetail poultice and one reed horsetail poultice cover the gap exactly. Two clean bandages do the same. Save the soaked bandage if you have time and cheaper supplies to spare.</p><p>Food matters during recovery. Regeneration uses satiety and slows below 75% satiety. If the red bar barely moves between fights, eat and reassess before heading back.</p>"
         }
       ],
       "related": [
         {
-          "label": "Bandages",
-          "href": "/creatures"
+          "label": "Drifters",
+          "href": "/creatures/drifters/"
         },
         {
-          "label": "Poultices",
-          "href": "/creatures"
-        },
-        {
-          "label": "Nutrition",
-          "href": "/creatures"
+          "label": "Wildlife",
+          "href": "/creatures/wildlife/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded survival, Vintage Story 1.21.4 health reference. HP values are per item used.",
+      "references": [
+        {
+          "label": "Vintage Story Wiki — Healing",
+          "url": "https://wiki.vintagestory.at/Healing"
+        }
       ]
     },
     {
@@ -2320,66 +2199,55 @@
       "category": "building",
       "id": "storage-systems",
       "title": "Storage Systems",
-      "summary": "Storage is how you convert clutter into survival speed.",
+      "summary": "Use a handbasket for the next trip, a wall rack for tools and a fired vessel for the harvest. Count what has to move before spending reeds.",
       "keyInfo": [
-        "Chests",
-        "Vessels",
-        "Crates",
-        "Labels",
-        "Workshop zones",
-        "Overflow control"
+        "Handbasket adds 3 slots",
+        "Tool rack holds 4 tools",
+        "Storage vessel has 12 slots"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Storage is how you convert clutter into survival speed.</p>"
+          "h": "Spend 24 reeds two different ways",
+          "body": "<p>Twenty-four cattails can make an eight-slot stationary reed basket. If your problem is carrying finds home, two handbaskets use twenty reeds instead. With two free bag positions they add six portable slots and leave four reeds. Empty the stationary basket before you try to move it.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Chests",
-            "Vessels",
-            "Crates",
-            "Labels",
-            "Workshop zones",
-            "Overflow control"
-          ]
+          "h": "Clear the workshop floor",
+          "body": "<p>Mount a six-stick tool rack where you enter the workshop. Four tools on the wall can free up to four slots if each occupied a separate one. Once you have boards, a chest gives sixteen slots. Reserve it for items that do not benefit from food preservation.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Give grain the best space",
+          "body": "<p>Shape a storage vessel from clay and fire it. If using a pit kiln, allow eight pieces of fuel on top for this vessel. Its twelve slots accept general goods, but the extra spoilage benefit applies to grain and vegetables. Put those inside before filling it with stone.</p><p>A cellar and vessel can work together. If the harvest fills the vessel, move any spare tools to the rack before making more pottery.</p>"
         }
       ],
       "related": [
         {
-          "label": "Chests",
-          "href": "/building"
+          "label": "Survival Priorities",
+          "href": "/getting-started/survival-priorities/"
         },
         {
-          "label": "Vessels",
-          "href": "/building"
-        },
-        {
-          "label": "Crates",
-          "href": "/building"
+          "label": "Fruit Trees",
+          "href": "/farming/fruit-trees/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Vintage Story. Check the handbook for changes in other versions. Examples assume default settings.",
+      "references": [
+        {
+          "label": "Vintage Story Wiki — Foraging",
+          "url": "https://wiki.vintagestory.at/Foraging"
+        },
+        {
+          "label": "Vintage Story Wiki — Storage",
+          "url": "https://wiki.vintagestory.at/Storage"
+        },
+        {
+          "label": "Vintage Story Wiki — Storage vessel",
+          "url": "https://wiki.vintagestory.at/Storage_vessel"
+        }
       ]
     },
     {
@@ -2505,132 +2373,114 @@
       "category": "world-generation",
       "id": "world-presets",
       "title": "World Presets",
-      "summary": "World settings quietly decide the shape and difficulty of an entire save.",
+      "summary": "Choose Exploration to keep your inventory while learning, Standard for the usual survival pressures and Creative Building for a construction test. Check the story settings before committing to a long save.",
       "keyInfo": [
-        "Preset tradeoffs",
-        "Climate",
-        "Ore abundance",
-        "Caves",
-        "Temporal settings",
-        "Difficulty"
+        "Choose a preset in Singleplayer",
+        "Customize individual rules",
+        "Save a favorite playstyle"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>World settings quietly decide the shape and difficulty of an entire save.</p>"
+          "h": "Decide what a death should cost",
+          "body": "<p>In Singleplayer, open Create New World. Exploration lets you keep inventory after death and reduces pressure from hunger and hostile creatures. Standard includes temporal stability, and the default death rule drops your inventory. If the only thing you dislike is losing gear, start with Standard and change that one rule in Customize.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Preset tradeoffs",
-            "Climate",
-            "Ore abundance",
-            "Caves",
-            "Temporal settings",
-            "Difficulty"
-          ]
+          "h": "Keep the challenge you actually want",
+          "body": "<p>Wilderness Survival increases survival difficulty and makes surface ores rarer. Homo sapiens removes lore and evidence of earlier civilizations, so avoid it if you plan to follow the story. Creative Building gives you a flat testing environment for trying a structure before gathering its materials in survival.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Run a short trial",
+          "body": "<p>For a first attempt at metalworking, check surface copper and tin frequency before starting. For a building trial, check the game mode. Switching to Creative later can change your abilities but will not redesign the terrain you already chose.</p><p>When a setup works, use the pencil beside the world to duplicate its playstyle. Paste it into Customize for the next world and review the settings before you start.</p>"
         }
       ],
       "related": [
         {
-          "label": "Preset tradeoffs",
-          "href": "/world-generation"
+          "label": "Climate Settings",
+          "href": "/world-generation/climate-settings/"
         },
         {
-          "label": "Climate",
-          "href": "/world-generation"
+          "label": "Custom Seeds",
+          "href": "/world-generation/custom-seeds/"
         },
         {
-          "label": "Ore abundance",
-          "href": "/world-generation"
+          "label": "Survival Priorities",
+          "href": "/getting-started/survival-priorities/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Singleplayer. Preset details follow the Getting Started guide. Duplicate playstyle instructions are documented for 1.20. Confirm the choices shown by your build.",
+      "references": [
+        {
+          "label": "Vintage Story Wiki — Getting started",
+          "url": "https://wiki.vintagestory.at/Getting_started"
+        },
+        {
+          "label": "Vintage Story Wiki — Playstyle",
+          "url": "https://wiki.vintagestory.at/Playstyle"
+        },
+        {
+          "label": "Vintage Story Wiki — World configuration",
+          "url": "https://wiki.vintagestory.at/World_Configuration"
+        }
       ]
     },
     {
       "category": "world-generation",
       "id": "climate-settings",
       "title": "Climate Settings",
-      "summary": "Climate settings change farming, clothing, travel and base location value.",
+      "summary": "Change starting climate to move the opening challenge. Change climate distribution to alter the pattern of warm and cold regions. Keep a copy of the original settings for comparison.",
       "keyInfo": [
-        "Temperature",
-        "Rainfall",
-        "Seasons",
-        "Crop viability",
-        "Regional planning",
-        "Risk"
+        "Starting climate is chosen at creation",
+        "Realistic or patchy distribution",
+        "Global multipliers apply to new chunks"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Climate settings change farming, clothing, travel and base location value.</p>"
+          "h": "Choose the first growing season",
+          "body": "<p>Starting climate offers icy, cool, temperate, warm and hot bands. If you want to practice survival without beginning in the cold, start with temperate and leave the other climate settings unchanged. Starting climate is a creation-time choice.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Temperature",
-            "Rainfall",
-            "Seasons",
-            "Crop viability",
-            "Regional planning",
-            "Risk"
-          ]
+          "h": "Decide how travel should work",
+          "body": "<p>Realistic distribution uses an equator and poles. The pole-to-equator distance controls the scale. Patchy distribution puts climate regions in a less orderly pattern. For a journey toward warmer latitudes, start with realistic distribution and record the distance you chose. Set both controls during world creation.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Diagnose a change that appears to do nothing",
+          "body": "<p>Global temperature and precipitation change how new terrain generates. They leave previously generated chunks alone. If you are testing a wetter climate, compare fresh worlds with the same seed and change only precipitation. Revisiting a familiar field in the original save gives a poor test.</p><p>If winter crop loss is the only problem, inspect the harsh winter setting separately. It affects cold damage to crops and winter wildlife. It also changes the challenge beyond the farm.</p>"
         }
       ],
       "related": [
         {
-          "label": "Temperature",
-          "href": "/world-generation"
+          "label": "World Presets",
+          "href": "/world-generation/world-presets/"
         },
         {
-          "label": "Rainfall",
-          "href": "/world-generation"
+          "label": "Custom Seeds",
+          "href": "/world-generation/custom-seeds/"
         },
         {
-          "label": "Seasons",
-          "href": "/world-generation"
+          "label": "Biomes",
+          "href": "/exploration/biomes/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Vintage Story. Check the handbook for changes in other versions. Examples assume default settings.",
+      "references": [
+        {
+          "label": "Vintage Story Wiki — World configuration",
+          "url": "https://wiki.vintagestory.at/World_Configuration"
+        },
+        {
+          "label": "Vintage Story Wiki — Getting started",
+          "url": "https://wiki.vintagestory.at/Getting_started"
+        }
       ]
     },
     {
@@ -2693,66 +2543,59 @@
       "category": "world-generation",
       "id": "custom-seeds",
       "title": "Custom Seeds",
-      "summary": "Seeds are useful when you want a planned challenge or reproducible world.",
+      "summary": "Record the seed and the generation settings together. If two maps disagree, compare the settings before assuming the seed was copied incorrectly.",
       "keyInfo": [
-        "Seed selection",
-        "Spawn region",
-        "Climate testing",
-        "Resource checks",
-        "Sharing worlds",
-        "Challenge runs"
+        "Use /info seed where permitted",
+        "Duplicate the playstyle separately",
+        "Compare a fresh world"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Seeds are useful when you want a planned challenge or reproducible world.</p>"
+          "h": "Make a record you can share",
+          "body": "<p>Where you have permission to run it, <code>/info seed</code> shows the world seed. Copy the value exactly. Record the game version, enabled mods, starting climate, landcover, landcover scale and landform scale alongside it. Include a location and one recognizable landmark for comparison.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Seed selection",
-            "Spawn region",
-            "Climate testing",
-            "Resource checks",
-            "Sharing worlds",
-            "Challenge runs"
-          ]
+          "h": "Carry the settings to a new world",
+          "body": "<p>In the documented singleplayer interface, click the pencil beside your source world and choose Duplicate playstyle. Start a new world, open Customize and press Ctrl+V to paste the settings. Check the intended seed separately before generating the world. Keep your original save intact.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Test one difference at a time",
+          "body": "<p>For a coastline comparison, create two fresh worlds with the same seed and the same playstyle. Change only landcover in the second. This controls the amount of land. Landcover scale changes the scale of the pattern, while landform scale affects the size of landforms.</p><p>Compare the same coordinates and map scale in both. If the maps disagree unexpectedly, compare the recorded controls, versions and mods. The seed alone is insufficient evidence that two setups match.</p>"
         }
       ],
       "related": [
         {
-          "label": "Seed selection",
-          "href": "/world-generation"
+          "label": "World Presets",
+          "href": "/world-generation/world-presets/"
         },
         {
-          "label": "Spawn region",
-          "href": "/world-generation"
+          "label": "Climate Settings",
+          "href": "/world-generation/climate-settings/"
         },
         {
-          "label": "Climate testing",
-          "href": "/world-generation"
+          "label": "Biomes",
+          "href": "/exploration/biomes/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Singleplayer configuration comparison. Duplicate playstyle workflow documented in 1.20. Exact replication across builds or mods is not guaranteed.",
+      "references": [
+        {
+          "label": "Vintage Story Wiki — Server commands",
+          "url": "https://wiki.vintagestory.at/Server_commands"
+        },
+        {
+          "label": "Vintage Story Wiki — Playstyle",
+          "url": "https://wiki.vintagestory.at/Playstyle"
+        },
+        {
+          "label": "Vintage Story Wiki — World configuration",
+          "url": "https://wiki.vintagestory.at/World_Configuration"
+        }
       ]
     },
     {
@@ -2882,132 +2725,102 @@
       "category": "guides",
       "id": "iron-guide",
       "title": "Iron Guide",
-      "summary": "Iron is a logistics project: ore, charcoal, bloomery work and tool planning.",
+      "summary": "Iron needs two workstations beyond the mine. Smelt nuggets in a bloomery, then work the bloom on a bronze or better anvil to obtain an ingot.",
       "keyInfo": [
-        "Finding ore",
-        "Charcoal scale",
-        "Bloomery use",
-        "Anvil work",
-        "Tool heads",
-        "Expansion"
+        "Bronze or better pickaxe",
+        "20 nuggets per bloom",
+        "Up to six blooms per firing"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Iron is a logistics project: ore, charcoal, bloomery work and tool planning.</p>"
+          "h": "Make sure you can finish the job",
+          "body": "<p>Look for hematite, magnetite or limonite. These form deep deposits without surface bits. Use a bronze or better pickaxe for ordinary mining. Check that you also have a forge, hammer and bronze or better anvil. A crucible cannot take iron ore through this process.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Finding ore",
-            "Charcoal scale",
-            "Bloomery use",
-            "Anvil work",
-            "Tool heads",
-            "Expansion"
-          ]
+          "h": "Count complete batches before lighting",
+          "body": "<p>Put the fireclay brick bloomery base on a solid surface with the chimney on top. Load the base with iron nuggets and suitable fuel such as charcoal. Allow one fuel per twenty nuggets, up to six blooms.</p><p>With 74 nuggets, set aside 14 and load 60 with three charcoal. With only 19 nuggets, wait. The bloomery can ignite without enough material for a complete bloom.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Collect and refine",
+          "body": "<p>Light the base with a torch or firestarter. Check for chimney smoke and a glowing opening. After ten in-game hours, confirm completion in the block display. Equip tongs in the off hand and break the structure to recover the hot blooms and some bricks.</p><p>Heat a bloom in the forge and work it on the anvil. Remove the slag and hammer the iron into ingot shape. A powered helve hammer can automate this part if you process blooms regularly.</p>"
         }
       ],
       "related": [
         {
-          "label": "Finding ore",
-          "href": "/guides"
+          "label": "How to Find Ore Fast",
+          "href": "/guides/find-ore-fast/"
         },
         {
-          "label": "Charcoal scale",
-          "href": "/guides"
-        },
-        {
-          "label": "Bloomery use",
-          "href": "/guides"
+          "label": "Windmill Power",
+          "href": "/crafting/windmill-power/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded Vintage Story. Check the handbook for changes in other versions. Examples assume default settings.",
+      "references": [
+        {
+          "label": "Vintage Story Wiki — Iron",
+          "url": "https://wiki.vintagestory.at/Iron"
+        },
+        {
+          "label": "Vintage Story Wiki — Bloomery",
+          "url": "https://wiki.vintagestory.at/Bloomery"
+        }
       ]
     },
     {
       "category": "guides",
       "id": "build-a-windmill",
       "title": "How to Build a Windmill",
-      "summary": "Windmills pay off when they are placed for wind, torque and workshop flow.",
+      "summary": "Start with the wooden axle and put the rotor on the outside. Leave room for the longest blades you plan to fit before building a balcony or roof.",
       "keyInfo": [
-        "Site choice",
-        "Sails",
-        "Axles",
-        "Gearing",
-        "Helve hammer",
-        "Troubleshooting"
+        "Normal wooden rotor",
+        "Four sails per set",
+        "One more block of clearance per added set"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Windmills pay off when they are placed for wind, torque and workshop flow.</p>"
+          "h": "Choose the wall and the parts",
+          "body": "<p>Use an exposed site with daylight. Wind speed benefits from elevation above sea level. Trace a straight line from the wall to the machine and mark any right turns. Each turn needs an angled gear.</p><p>For a normal wooden rotor, have a hammer, chisel, two logs, resin and rendered fat ready. A normal set of four sails uses four support beams, six sticks and four linen. Large windmills use different rotors and sails. Check the matching handbook recipe before making the cloth.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Site choice",
-            "Sails",
-            "Axles",
-            "Gearing",
-            "Helve hammer",
-            "Troubleshooting"
-          ]
+          "h": "Test the sweep before adding cloth",
+          "body": "<p>Place a wooden axle and attach the rotor from outside. Check the entire circle, including the ground and overhanging roof. Allow up to five clear blocks in every direction for a full normal rotor. Use the rotor while holding four matching sails to install a set.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Run the first machine",
+          "body": "<p>With wind present, check that the rotor turns. Extend the axle toward your machine and add the angled gears at the bends. Try a quern on its own before connecting more equipment.</p><p>If the sails drop as items, check for a solid block in the sweep. Clear it before refitting the sails. Each additional set needs one more block of clearance, so inspect the roof again after any upgrade.</p>"
         }
       ],
       "related": [
         {
-          "label": "Site choice",
-          "href": "/guides"
+          "label": "Windmill Power",
+          "href": "/crafting/windmill-power/"
         },
         {
-          "label": "Sails",
-          "href": "/guides"
-        },
-        {
-          "label": "Axles",
-          "href": "/guides"
+          "label": "Iron Guide",
+          "href": "/guides/iron-guide/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Normal wooden windmill under the two-size windmill rules. Check the handbook in older versions for sail ingredients.",
+      "references": [
+        {
+          "label": "Vintage Story Wiki — Windmill",
+          "url": "https://wiki.vintagestory.at/Windmill"
+        },
+        {
+          "label": "Vintage Story Wiki — Quern",
+          "url": "https://wiki.vintagestory.at/Quern"
+        }
       ]
     },
     {
@@ -3103,66 +2916,55 @@
       "category": "guides",
       "id": "find-ore-fast",
       "title": "How to Find Ore Fast",
-      "summary": "Fast ore discovery is systematic sampling, not wandering with hope.",
+      "summary": "For first copper, mark the loose bits. For deep ore, take three spaced readings with a prospecting pick, then use a node search in promising rock.",
       "keyInfo": [
-        "Prospecting grid",
-        "Density reading",
-        "Geology",
-        "Cave checks",
-        "Map notes",
-        "Follow-up shafts"
+        "F changes prospecting mode",
+        "Three samples for density",
+        "One sample for node search"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Fast ore discovery is systematic sampling, not wandering with hope.</p>"
+          "h": "Start with the right kind of clue",
+          "body": "<p>Mark surface ore bits before collecting them. They indicate a deposit below, so you can come back with a pickaxe. A density search misses surface copper and surface tin. Iron ores are deep deposits with no loose surface trail, so switch methods when looking for iron.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Prospecting grid",
-            "Density reading",
-            "Geology",
-            "Cave checks",
-            "Map notes",
-            "Follow-up shafts"
-          ]
+          "h": "Take three full samples",
+          "body": "<p>Select Density Search with F. On a straight line of exposed rock, break blocks at positions 0, 5 and 10 with the prospecting pick. Each new sample is five blocks from the nearest previous one. Breaking adjacent blocks can give only partial credit.</p><p>Compare results at several locations and mark the promising readings. High density describes a better prospect over an area. It cannot confirm a vein under the sampled block.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Narrow the search underground",
+          "body": "<p>Use F to select Node Search if enabled. Break one stone block and read the chat result. If nothing is detected, move the center of your search. The result covers a limited radius. A radius of zero disables the mode.</p><p>Three full density samples cost three durability. Three node checks cost six more. For that nine-point budget, save the node checks until you have a target area.</p>"
         }
       ],
       "related": [
         {
-          "label": "Prospecting grid",
-          "href": "/guides"
+          "label": "Iron Guide",
+          "href": "/guides/iron-guide/"
         },
         {
-          "label": "Density reading",
-          "href": "/guides"
-        },
-        {
-          "label": "Geology",
-          "href": "/guides"
+          "label": "Climate Settings",
+          "href": "/world-generation/climate-settings/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Standard prospecting controls. Node search depends on the world configuration. The sample layout fits both the Mining and Prospecting Pick references.",
+      "references": [
+        {
+          "label": "Vintage Story Wiki — Mining",
+          "url": "https://wiki.vintagestory.at/Mining"
+        },
+        {
+          "label": "Vintage Story Wiki — Prospecting pick",
+          "url": "https://wiki.vintagestory.at/Prospecting_pick"
+        },
+        {
+          "label": "Vintage Story Wiki — Iron",
+          "url": "https://wiki.vintagestory.at/Iron"
+        }
       ]
     },
     {

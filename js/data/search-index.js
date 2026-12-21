@@ -98,7 +98,7 @@
       "title": "Survival Priorities",
       "sub": "Getting Started",
       "href": "/getting-started/survival-priorities",
-      "tags": "Food, shelter, tools, storage, farming, smithing and winter stores come in that order. Food before ambition Shelter before nightfall Storage before hoarding Farming before winter Smithing before heavy industry"
+      "tags": "If daylight is running out, put food, a knife and a way to light a fire ahead of a permanent house. Make one trip do several jobs. Ripe berries can be eaten raw Knife cuts dry grass Four firewood to build a pit Spend the first stick Make a short loop for fuel Leave enough for the evening"
     },
     {
       "title": "Hunger & Nutrition",
@@ -146,7 +146,7 @@
       "title": "Windmill Power",
       "sub": "Crafting",
       "href": "/crafting/windmill-power",
-      "tags": "A good windmill is a production system, not a decoration. Sail count Height Clearance Torque path Workshop placement Maintenance"
+      "tags": "First read wind speed and potential output at the rotor. Then test one machine at a time to separate weak wind from an overloaded drive. Two normal sets give 40 kN at full wind Machine resistance adds load Higher gearing can reduce torque Interpret the rotor reading Test the load in stages Check the second tower"
     },
     {
       "title": "Crop Farming Guide",
@@ -164,7 +164,7 @@
       "title": "Fruit Trees",
       "sub": "Farming",
       "href": "/farming/fruit-trees",
-      "tags": "Orchards are slow to establish but excellent long-term food infrastructure. Tree placement Seasons Harvest timing Storage Climate Spacing"
+      "tags": "A cutting can take root and still miss its first harvest. Check establishment, winter chilling and the ripe window separately before replacing the tree. Rooting chance 40% Graft union chance 60% Inspect the seasonal state Take a branch, then choose a site Recognize an establishment failure Read a tree that never flowers"
     },
     {
       "title": "Bee Keeping",
@@ -218,7 +218,7 @@
       "title": "Biomes",
       "sub": "Exploration",
       "href": "/exploration/biomes",
-      "tags": "Biomes define climate, food options, hazards and which survival plan makes sense. Forests Plains Tundra Mountains Deserts Swamps"
+      "tags": "Look at rainfall, temperature and rock separately. A forest edge can tell you where to scout, but it cannot tell you whether the site will grow the food you want. C shows current temperature Rainfall is regional Altitude affects winter Read the ground before naming the region Compare two camps at the same time Check the winter route"
     },
     {
       "title": "Prospecting",
@@ -230,13 +230,13 @@
       "title": "Traders",
       "sub": "Exploration",
       "href": "/exploration/traders",
-      "tags": "Traders turn exploration into targeted progression and rare-item access. Trader types Useful goods Rare items Routes Trade strategy Marking camps"
+      "tags": "Check the trader's remaining stock and gear balance before hauling a second load. A purchase and sale can clear together even if one would fail alone. Rusty gears pay the balance Red cross means depleted stock Check the delivery timer Find an outpost you can return to Balance one transaction Know when to come back"
     },
     {
       "title": "Ruins & Lore",
       "sub": "Exploration",
       "href": "/exploration/ruins-lore",
-      "tags": "Ruins are resource sites, danger zones and story fragments in one. Ruins Translocators Archives Lore fragments Loot safety Hidden locations"
+      "tags": "For written fragments, look for bony soil. For supplies, check the upper walls as well as the floor. Keep ordinary finds separate from the locations that advance the story. Scan the upper level Check large foundations for basements Pan bony soil for fragments Read a surface foundation Choose what to carry back Decide whether to descend"
     },
     {
       "title": "Cave Exploration",
@@ -248,13 +248,13 @@
       "title": "Drifters",
       "sub": "Creatures",
       "href": "/creatures/drifters",
-      "tags": "Drifters punish poor lighting, bad timing and careless temporal exposure. Variants Spawn mechanics Attack behavior Weaknesses Loot Farming safety"
+      "tags": "A fence can stop a drifter's approach and still leave you exposed to rocks. Check whether you are dealing with a surface rift, a cave encounter or a temporal storm. Break the throwing line Scout the return route Storms allow indoor spawns At a surface entrance When a fence seems to work When light stops helping"
     },
     {
       "title": "Wildlife",
       "sub": "Creatures",
       "href": "/creatures/wildlife",
-      "tags": "Animals are resources until they become a combat problem. Wolves Bears Hyenas Rabbits Deer Habitats"
+      "tags": "A missing crop, a wolf on the trail and a bear against a pen call for three different checks. Start with what can reach the other side of the fence. Inspect the waterline Keep away from the rail Check for animals inside Crops disappear inside a fenced field A pup runs out of sight A bear is outside the pen"
     },
     {
       "title": "Vintage Story weapons: when to throw your last spear",
@@ -266,7 +266,7 @@
       "title": "Healing",
       "sub": "Creatures",
       "href": "/creatures/healing",
-      "tags": "Good healing starts before the wound: bandages, nutrition and retreat routes. Bandages Poultices Nutrition Rest Combat withdrawal Travel kit"
+      "tags": "Read the red bar in one-point divisions, then decide how much health you need before the next fight. A reed poultice restores 2 HP and a linen horsetail one restores 4. 4 horsetail with 2 reeds Clean bandage heals 3 HP Alcohol-soaked bandage heals 7 HP Get out of striking distance first Choose a recipe from what you have Pack for a second injury"
     },
     {
       "title": "House Building",
@@ -278,7 +278,7 @@
       "title": "Storage Systems",
       "sub": "Building",
       "href": "/building/storage-systems",
-      "tags": "Storage is how you convert clutter into survival speed. Chests Vessels Crates Labels Workshop zones Overflow control"
+      "tags": "Use a handbasket for the next trip, a wall rack for tools and a fired vessel for the harvest. Count what has to move before spending reeds. Handbasket adds 3 slots Tool rack holds 4 tools Storage vessel has 12 slots Spend 24 reeds two different ways Clear the workshop floor Give grain the best space"
     },
     {
       "title": "Lighting a workshop and a mine",
@@ -296,13 +296,13 @@
       "title": "World Presets",
       "sub": "World Generation",
       "href": "/world-generation/world-presets",
-      "tags": "World settings quietly decide the shape and difficulty of an entire save. Preset tradeoffs Climate Ore abundance Caves Temporal settings Difficulty"
+      "tags": "Choose Exploration to keep your inventory while learning, Standard for the usual survival pressures and Creative Building for a construction test. Check the story settings before committing to a long save. Choose a preset in Singleplayer Customize individual rules Save a favorite playstyle Decide what a death should cost Keep the challenge you actually want Run a short trial"
     },
     {
       "title": "Climate Settings",
       "sub": "World Generation",
       "href": "/world-generation/climate-settings",
-      "tags": "Climate settings change farming, clothing, travel and base location value. Temperature Rainfall Seasons Crop viability Regional planning Risk"
+      "tags": "Change starting climate to move the opening challenge. Change climate distribution to alter the pattern of warm and cold regions. Keep a copy of the original settings for comparison. Starting climate is chosen at creation Realistic or patchy distribution Global multipliers apply to new chunks Choose the first growing season Decide how travel should work Diagnose a change that appears to do nothing"
     },
     {
       "title": "Ore Abundance",
@@ -314,7 +314,7 @@
       "title": "Custom Seeds",
       "sub": "World Generation",
       "href": "/world-generation/custom-seeds",
-      "tags": "Seeds are useful when you want a planned challenge or reproducible world. Seed selection Spawn region Climate testing Resource checks Sharing worlds Challenge runs"
+      "tags": "Record the seed and the generation settings together. If two maps disagree, compare the settings before assuming the seed was copied incorrectly. Use /info seed where permitted Duplicate the playstyle separately Compare a fresh world Make a record you can share Carry the settings to a new world Test one difference at a time"
     },
     {
       "title": "First Winter Survival Guide and Food Planner",
@@ -332,13 +332,13 @@
       "title": "Iron Guide",
       "sub": "Guides",
       "href": "/guides/iron-guide",
-      "tags": "Iron is a logistics project: ore, charcoal, bloomery work and tool planning. Finding ore Charcoal scale Bloomery use Anvil work Tool heads Expansion"
+      "tags": "Iron needs two workstations beyond the mine. Smelt nuggets in a bloomery, then work the bloom on a bronze or better anvil to obtain an ingot. Bronze or better pickaxe 20 nuggets per bloom Up to six blooms per firing Make sure you can finish the job Count complete batches before lighting Collect and refine"
     },
     {
       "title": "How to Build a Windmill",
       "sub": "Guides",
       "href": "/guides/build-a-windmill",
-      "tags": "Windmills pay off when they are placed for wind, torque and workshop flow. Site choice Sails Axles Gearing Helve hammer Troubleshooting"
+      "tags": "Start with the wooden axle and put the rotor on the outside. Leave room for the longest blades you plan to fit before building a balcony or roof. Normal wooden rotor Four sails per set One more block of clearance per added set Choose the wall and the parts Test the sweep before adding cloth Run the first machine"
     },
     {
       "title": "Temporal Storm Survival Guide",
@@ -350,7 +350,7 @@
       "title": "How to Find Ore Fast",
       "sub": "Guides",
       "href": "/guides/find-ore-fast",
-      "tags": "Fast ore discovery is systematic sampling, not wandering with hope. Prospecting grid Density reading Geology Cave checks Map notes Follow-up shafts"
+      "tags": "For first copper, mark the loose bits. For deep ore, take three spaced readings with a prospecting pick, then use a node search in promising rock. F changes prospecting mode Three samples for density One sample for node search Start with the right kind of clue Take three full samples Narrow the search underground"
     },
     {
       "title": "Best Mods for Quests and Navigation",
