@@ -257,10 +257,10 @@
       "tags": "Animals are resources until they become a combat problem. Wolves Bears Hyenas Rabbits Deer Habitats"
     },
     {
-      "title": "Weapons",
+      "title": "Vintage Story weapons: when to throw your last spear",
       "sub": "Creatures",
       "href": "/creatures/weapons",
-      "tags": "Choose weapons by reach, durability, stamina and the fight you expect. Spears Bows Swords Maces Shields Durability"
+      "tags": "A flint spear hits harder when thrown, but a missed throw can leave you empty-handed. Choose a backup, compare copper upgrades and learn how to cancel a shot. Flint spear: 2 melee or 4 thrown Copper spear: 2.75 melee or 5 thrown Copper falx: 3.75 melee Bow: carry arrows Build a pair before your first hunt Keep the point or take the shot? Where to spend your first copper Check your class before comparing hits"
     },
     {
       "title": "Healing",

@@ -2126,67 +2126,73 @@
     {
       "category": "creatures",
       "id": "weapons",
-      "title": "Weapons",
-      "summary": "Choose weapons by reach, durability, stamina and the fight you expect.",
+      "title": "Vintage Story weapons: when to throw your last spear",
+      "summary": "A flint spear hits harder when thrown, but a missed throw can leave you empty-handed. Choose a backup, compare copper upgrades and learn how to cancel a shot.",
       "keyInfo": [
-        "Spears",
-        "Bows",
-        "Swords",
-        "Maces",
-        "Shields",
-        "Durability"
+        "Flint spear: 2 melee or 4 thrown",
+        "Copper spear: 2.75 melee or 5 thrown",
+        "Copper falx: 3.75 melee",
+        "Bow: carry arrows"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Choose weapons by reach, durability, stamina and the fight you expect.</p>"
+          "h": "Build a pair before your first hunt",
+          "body": "<p>For a first trip with flint, knap a spearhead and combine it with one stick in the crafting grid. If you have a knife and a log, make a wooden club and put it beside the spear on your hotbar. Try switching between them before approaching <a href=\"/creatures/wildlife/\">wildlife</a>.</p><p>Ask where a missed spear would land. On open ground with a clear way back, I would take the throw and switch to the club. Across a ravine or at the mouth of a dark cave, I would keep the spear for its longer reach. If you pack two spears instead, leave two slots free for them. They do not stack.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Spears",
-            "Bows",
-            "Swords",
-            "Maces",
-            "Shields",
-            "Durability"
-          ]
+          "h": "Keep the point or take the shot?",
+          "body": "<p>With default mouse controls, left-click to stab. Hold the right button to aim a throw and release to throw. If the target moves behind cover, scroll to a different hotbar slot while still holding the button. This cancels the throw. The same cancellation works with a drawn bow.</p><p>A flint spear has 4 base attack power thrown and 2 in melee. One landed throw therefore matches two landed stabs on paper. That comparison assumes no modifiers or mitigation and says nothing about how quickly you can land the hits. For repeated attempts from one position, pack a bow with arrows in your inventory. Hold the right button to draw and release to fire.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
+          "h": "Where to spend your first copper",
+          "body": "<p>Compare two weapons made from the same metal before committing to a blade. These are base values from the weapon tables.</p><ul><li><strong>Copper spear</strong> — 2.75 melee, 5 thrown, 140 durability. Smith a spearhead and attach a stick. Choose it if you rely on reach or want a ranged opening.</li><li><strong>Copper falx</strong> — 3.75 melee, 250 durability. Cast the blade with 100 units of copper or smith it from one ingot, then fit a stick. Choose it for repeated close fights.</li></ul><p>In melee the falx gains 1 point of base attack and 110 durability over the copper spear, at the cost of reach. If your flint spear is still useful for opening throws, pairing it with a copper falx gives you both roles without making two metal weapons.</p>"
         },
         {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Check your class before comparing hits",
+          "body": "<p>The Hunter gains 20% ranged damage and loses 15% melee damage. Throwing a spear counts as ranged combat. The Blackguard gains 30% melee damage and loses 15% ranged damage. That makes the backup weapon especially important for a Blackguard who likes to open with a throw.</p><p>For example, applying just the Hunter's ranged bonus to a flint throw gives 4 × 1.20 = 4.8. Applying just the Blackguard's melee bonus to a flint stab gives 2 × 1.30 = 2.6. These examples isolate class effects. Do not use them to predict how many hits a particular creature will take.</p>"
         }
       ],
       "related": [
         {
-          "label": "Spears",
-          "href": "/creatures"
+          "label": "Wildlife",
+          "href": "/creatures/wildlife/"
         },
         {
-          "label": "Bows",
-          "href": "/creatures"
+          "label": "Healing",
+          "href": "/creatures/healing/"
         },
         {
-          "label": "Swords",
-          "href": "/creatures"
+          "label": "Drifters",
+          "href": "/creatures/drifters/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Unmodded combat with default controls. Weapons and Spear tables cover 1.22.0. Figures are base values unless a class is specified. Loadout choices are editorial recommendations.",
+      "references": [
+        {
+          "label": "Vintage Story Wiki — Weapons",
+          "url": "https://wiki.vintagestory.at/Weapons"
+        },
+        {
+          "label": "Vintage Story Wiki — Spear",
+          "url": "https://wiki.vintagestory.at/Spear"
+        },
+        {
+          "label": "Vintage Story Wiki — Club",
+          "url": "https://wiki.vintagestory.at/Club"
+        },
+        {
+          "label": "Vintage Story Wiki — Falx",
+          "url": "https://wiki.vintagestory.at/Falx"
+        },
+        {
+          "label": "Vintage Story Wiki — Classes",
+          "url": "https://wiki.vintagestory.at/Classes"
+        }
       ]
     },
     {
