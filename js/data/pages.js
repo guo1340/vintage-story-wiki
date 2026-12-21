@@ -186,66 +186,59 @@
       "category": "getting-started",
       "id": "early-game-progression",
       "title": "Early Game Progression",
-      "summary": "Move from stone to copper, bronze, iron and steel with deliberate resource goals.",
+      "summary": "Save forty loose copper nuggets for a pickaxe and a hammer. The pickaxe gets you ore chunks and the hammer lets you extract the next batch of nuggets from them.",
       "keyInfo": [
-        "Stone age tools",
-        "Copper prospecting",
-        "Bronze alloys",
-        "Iron blooms",
-        "Steel preparation",
-        "When to move base"
+        "40 loose copper nuggets",
+        "Two fired tool molds",
+        "Charcoal and tongs"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Move from stone to copper, bronze, iron and steel with deliberate resource goals.</p>"
+          "h": "Turn surface finds into a return route",
+          "body": "<p>Collect loose copper on the surface and record where you found it. Give the closest find a landmark you can recognize on a return trip. If the search stalls, panning is another way to gather nuggets before you have a pickaxe.</p><p>Count loose nuggets separately from rock chunks. The loose pieces can go straight into a crucible. A chunk that still needs a hammer cannot fund the hammer you are about to cast.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Stone age tools",
-            "Copper prospecting",
-            "Bronze alloys",
-            "Iron blooms",
-            "Steel preparation",
-            "When to move base"
-          ]
+          "h": "Decide whether to light the fire",
+          "body": "<p>Each copper nugget supplies five metal units. At 100 units per head, a pickaxe and hammer need 200 units together. A pile of 35 gives you 175 units, leaving a shortfall of 25 units or five more nuggets. Gather those first if you want to pour both heads in one session.</p><p>While you search, form a crucible and the two different tool molds from clay. Fire the pottery in a pit kiln. Set out both finished molds near the firepit and have charcoal and tongs ready before you start smelting.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
+          "h": "Pour before the crucible cools",
+          "body": "<p>Melt the loose copper in the crucible over the firepit with charcoal. Put the tongs in your off hand, take the hot crucible in your active slot and aim at the first mold. Pour a full head, then move directly to the second mold.</p><p>If the copper solidifies in the crucible, heat it again. Before gathering more ore, check whether your missing metal is still in the vessel or already sitting in the first mold.</p>"
         },
         {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Prove the mining loop works",
+          "body": "<p>Take the finished pickaxe back to the marked area and investigate for copper ore. Once you have mined a chunk, put it below the hammer in the crafting grid. Set aside the extracted nuggets for your next cast. Only then decide how much copper you can spare for additional tools.</p>"
         }
       ],
       "related": [
         {
-          "label": "Stone age tools",
-          "href": "/getting-started"
+          "label": "Bee Keeping",
+          "href": "/farming/bee-keeping/"
         },
         {
-          "label": "Copper prospecting",
-          "href": "/getting-started"
-        },
-        {
-          "label": "Bronze alloys",
-          "href": "/getting-started"
+          "label": "Hardcore Mods",
+          "href": "/mods/hardcore-mods/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Standard survival through the first copper mining trip. The casting and pottery references cover 1.20.7. Check the handbook for recipe changes on other builds.",
+      "references": [
+        {
+          "label": "Vintage Story Wiki — Copper",
+          "url": "https://wiki.vintagestory.at/Copper"
+        },
+        {
+          "label": "Vintage Story Wiki — Casting",
+          "url": "https://wiki.vintagestory.at/Casting"
+        },
+        {
+          "label": "Vintage Story Wiki — Clay forming",
+          "url": "https://wiki.vintagestory.at/Clay_forming"
+        }
       ]
     },
     {
@@ -1039,66 +1032,47 @@
       "category": "farming",
       "id": "bee-keeping",
       "title": "Bee Keeping",
-      "summary": "Bees are quiet food and wax production if you give them time and flowers.",
+      "summary": "Put an empty skep near a wild hive, wait for a swarm and leave a bag slot free for the trip home. Keep the first colony alive until a second skep fills.",
       "keyInfo": [
-        "Skep placement",
-        "Flower range",
-        "Honeycomb",
-        "Wax",
-        "Expansion",
-        "Safety"
+        "Read hive information with B",
+        "Transport in a bag slot",
+        "Preserve a breeding colony"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Bees are quiet food and wax production if you give them time and flowers.</p>"
+          "h": "Find a hive that can divide",
+          "body": "<p>Listen for buzzing in a warm, rainy forest. Stop and check under branches and logs when the sound grows louder. Once you spot the hive, use B to show block information and aim at it. Look for population size, detected flowers and a swarm estimate.</p><p>Place the empty skep near the trunk, within seven blocks horizontally and five vertically of the hive. A tall tree can put a ground-level skep too far below the bees. In that case, raise the skep on a support close to the hive.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Skep placement",
-            "Flower range",
-            "Honeycomb",
-            "Wax",
-            "Expansion",
-            "Safety"
-          ]
+          "h": "Diagnose a missing swarm timer",
+          "body": "<p>Bees need a large population before they divide. For a large population the documented flower requirement is five plus three per other occupied hive or skep in range. Two occupied neighbors bring that to eleven flowers. An empty receiving skep adds nothing to that count.</p><p>That threshold is for population growth. It does not promise a swarm. Add extra flowers close to the hive and give the bees time to find them. Recheck the flower count before moving the skep. In freezing weather the bees may be dormant.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
+          "h": "Move the colony without destroying it",
+          "body": "<p>Once the skep fills, pick it up into a free bag slot. Breaking it at the tree destroys the container and can release angry bees. Place it on a solid block beside flowers at home. The move reduces its population, so allow time for recovery.</p>"
         },
         {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Harvest only the surplus",
+          "body": "<p>Set an empty skep near your first colony. Wait until it fills so that harvesting one leaves a source for the next swarm. On the skep you plan to harvest, check for a bright yellow entrance and confirm the harvestable state in block information. Break that skep, collect the honeycomb and retreat. Replace it with an empty one.</p>"
         }
       ],
       "related": [
         {
-          "label": "Skep placement",
-          "href": "/farming"
-        },
-        {
-          "label": "Flower range",
-          "href": "/farming"
-        },
-        {
-          "label": "Honeycomb",
-          "href": "/farming"
+          "label": "Early Game Progression",
+          "href": "/getting-started/early-game-progression/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Survival beekeeping using the wiki’s 1.18.15 rules. Compare the hive readout in your build before planning a harvest.",
+      "references": [
+        {
+          "label": "Vintage Story Wiki — Beekeeping",
+          "url": "https://wiki.vintagestory.at/Beekeeping"
+        }
       ]
     },
     {
@@ -3101,132 +3075,102 @@
       "category": "mods",
       "id": "graphics-mods",
       "title": "Graphics Mods",
-      "summary": "Visual mods can improve atmosphere, readability and immersion.",
+      "summary": "If the exposed sides of grassy terraces look bare, start with a texture pack. If you lose sight of steps when you walk indoors, compare shader lighting first.",
       "keyInfo": [
-        "Texture packs",
-        "Lighting",
-        "Shaders",
-        "Performance",
-        "Compatibility",
-        "Screenshots"
+        "Grass on block sides",
+        "Light adaptation at a doorway",
+        "Compare the same forest path"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Visual mods can improve atmosphere, readability and immersion.</p>"
+          "h": "Choose a hillside for the texture test",
+          "body": "<p>Stand downhill from a staircase of grass blocks. R.Better grass 0.0.3 extends the surface cover down the sides of each block. Check the edge of the next step from below before deciding to keep it. A hillside can look smoother in a screenshot while being harder to climb by eye.</p><p>Tall grass is a separate visual problem. If stems obstruct the path, changing the texture on the soil underneath them will leave that obstruction in place.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Texture packs",
-            "Lighting",
-            "Shaders",
-            "Performance",
-            "Compatibility",
-            "Screenshots"
-          ]
+          "h": "Walk from daylight into a workshop",
+          "body": "<p>Vintage Shaders 0.1.43 changes how the view adjusts to brightness, adds cloud shadows and alters water rendering. Try a doorway with a dark floor and a bright sky outside. Walk in, turn around and walk out. Can you still pick out the threshold in both directions?</p><p>If your main concern is finding a path across shallow water, repeat the comparison on a riverbank. Judge the edge of the submerged blocks from the approach you actually use.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Isolate a slowdown",
+          "body": "<p>The shader author flags dense forests as a possible performance problem. Keep the view distance and other graphics settings fixed. Walk a short wooded route without either mod, then repeat with only the shader enabled. Try the texture pack alone on the same route.</p><p>If only the shader run stutters, keep the texture pack for a longer trial. If the unmodified run already stutters, resolve that baseline first. These are suggested comparisons, with no measured frame rate assumed.</p>"
         }
       ],
       "related": [
         {
-          "label": "Texture packs",
-          "href": "/mods"
+          "label": "Hardcore Mods",
+          "href": "/mods/hardcore-mods/"
         },
         {
-          "label": "Lighting",
-          "href": "/mods"
-        },
-        {
-          "label": "Shaders",
-          "href": "/mods"
+          "label": "Early Game Progression",
+          "href": "/getting-started/early-game-progression/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Client-side graphics on Vintage Story 1.22.2. These two example files both list that game build. Later builds need a fresh compatibility check.",
+      "references": [
+        {
+          "label": "Vintage Story Mod DB — Better grass",
+          "url": "https://mods.vintagestory.at/show/mod/4038"
+        },
+        {
+          "label": "Vintage Story Mod DB — Vintage Shaders",
+          "url": "https://mods.vintagestory.at/show/mod/49742"
+        }
       ]
     },
     {
       "category": "mods",
       "id": "hardcore-mods",
       "title": "Hardcore Mods",
-      "summary": "Hardcore mods make scarcity, weather and combat harsher for veteran players.",
+      "summary": "Choose Extreme Weathers if the challenge you want is getting home through a storm. Choose Better Than Boats if you want to rethink the route to your first copper tools.",
       "keyInfo": [
-        "Scarcity",
-        "Hostile worlds",
-        "Combat danger",
-        "Food pressure",
-        "Server balance",
-        "Run goals"
+        "Storm shelter trial",
+        "Workbench before copper progression",
+        "Use separate test worlds"
       ],
       "sections": [
         {
-          "h": "Quick Summary",
-          "body": "<p>Hardcore mods make scarcity, weather and combat harsher for veteran players.</p>"
+          "h": "Make the first storm about shelter",
+          "body": "<p>Extreme Weathers 1.8.7 is an alpha. Its author describes hurricanes that can push loose items and put out exposed fires. Pick a route between your shelter and a work site. Before bad weather hits, work out where you could stop to relight a fire and which supplies you could leave behind.</p><p>The author lists structural destruction as disabled by default. Check the actual configuration before relying on that setting. If the walk home is already hard enough, leave damage off and keep your buildings out of the experiment.</p>"
         },
         {
-          "h": "Key Information",
-          "list": [
-            "Scarcity",
-            "Hostile worlds",
-            "Combat danger",
-            "Food pressure",
-            "Server balance",
-            "Run goals"
-          ]
+          "h": "Give a slow start a concrete goal",
+          "body": "<p>Better Than Boats 6.6.66 changes progression. The author puts tool upkeep, shelter and a workbench in the opening stage on the way to copper. Press K for the achievement list if you lose track of the next goal.</p><p>Try a run where success means reaching the workbench with food left and a usable tool set. If repeated gathering is what you dislike about the opening game, that extra pressure is a reason to choose the weather trial instead.</p>"
         },
         {
-          "h": "Practical Strategy",
-          "body": "<p>Treat this topic as part of a larger survival chain. Gather the inputs before you need them, keep notes on locations and recipes, and avoid spending rare materials until the next step in progression is clear.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Starting too late in the season",
-            "Using scarce materials without a plan",
-            "Ignoring storage and travel time",
-            "Failing to mark useful locations on the map"
-          ]
-        },
-        {
-          "h": "Related Planning",
-          "body": "<p>Connect this page with your food plan, base location, tool progression and winter preparation. Vintage Story rewards players who build systems instead of chasing one-off wins.</p>"
+          "h": "Decide what the group will accept",
+          "body": "<p>For a shared world, ask each player what they would be willing to repeat after a setback. A group happy to reroute a trip may still hate rebuilding a workshop. Start that group on the weather trial with destruction off.</p><p>Keep the existing save backed up. Test each mod in its own new world and write down its file version and settings. If a trial stalls before copper, you can then tell which rule set you are evaluating.</p>"
         }
       ],
       "related": [
         {
-          "label": "Scarcity",
-          "href": "/mods"
+          "label": "Early Game Progression",
+          "href": "/getting-started/early-game-progression/"
         },
         {
-          "label": "Hostile worlds",
-          "href": "/mods"
-        },
-        {
-          "label": "Combat danger",
-          "href": "/mods"
+          "label": "Graphics Mods",
+          "href": "/mods/graphics-mods/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Separate trial worlds on Vintage Story 1.22.7. Both projects list client and server components. Their listings do not establish that the two work together.",
+      "references": [
+        {
+          "label": "Vintage Story Mod DB — Extreme Weathers",
+          "url": "https://mods.vintagestory.at/show/mod/58501"
+        },
+        {
+          "label": "Vintage Story Mod DB — Better Than Boats",
+          "url": "https://mods.vintagestory.at/show/mod/69187"
+        }
       ]
     },
     {

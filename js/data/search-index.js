@@ -92,7 +92,7 @@
       "title": "Early Game Progression",
       "sub": "Getting Started",
       "href": "/getting-started/early-game-progression",
-      "tags": "Move from stone to copper, bronze, iron and steel with deliberate resource goals. Stone age tools Copper prospecting Bronze alloys Iron blooms Steel preparation When to move base"
+      "tags": "Save forty loose copper nuggets for a pickaxe and a hammer. The pickaxe gets you ore chunks and the hammer lets you extract the next batch of nuggets from them. 40 loose copper nuggets Two fired tool molds Charcoal and tongs Turn surface finds into a return route Decide whether to light the fire Pour before the crucible cools Prove the mining loop works"
     },
     {
       "title": "Survival Priorities",
@@ -170,7 +170,7 @@
       "title": "Bee Keeping",
       "sub": "Farming",
       "href": "/farming/bee-keeping",
-      "tags": "Bees are quiet food and wax production if you give them time and flowers. Skep placement Flower range Honeycomb Wax Expansion Safety"
+      "tags": "Put an empty skep near a wild hive, wait for a swarm and leave a bag slot free for the trip home. Keep the first colony alive until a second skep fills. Read hive information with B Transport in a bag slot Preserve a breeding colony Find a hive that can divide Diagnose a missing swarm timer Move the colony without destroying it Harvest only the surplus"
     },
     {
       "title": "Food Preservation Guide",
@@ -368,13 +368,13 @@
       "title": "Graphics Mods",
       "sub": "Mods",
       "href": "/mods/graphics-mods",
-      "tags": "Visual mods can improve atmosphere, readability and immersion. Texture packs Lighting Shaders Performance Compatibility Screenshots"
+      "tags": "If the exposed sides of grassy terraces look bare, start with a texture pack. If you lose sight of steps when you walk indoors, compare shader lighting first. Grass on block sides Light adaptation at a doorway Compare the same forest path Choose a hillside for the texture test Walk from daylight into a workshop Isolate a slowdown"
     },
     {
       "title": "Hardcore Mods",
       "sub": "Mods",
       "href": "/mods/hardcore-mods",
-      "tags": "Hardcore mods make scarcity, weather and combat harsher for veteran players. Scarcity Hostile worlds Combat danger Food pressure Server balance Run goals"
+      "tags": "Choose Extreme Weathers if the challenge you want is getting home through a storm. Choose Better Than Boats if you want to rethink the route to your first copper tools. Storm shelter trial Workbench before copper progression Use separate test worlds Make the first storm about shelter Give a slow start a concrete goal Decide what the group will accept"
     },
     {
       "title": "Mod Installation Guide",
