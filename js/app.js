@@ -186,7 +186,7 @@
   function renderInfo(slug) {
     const p = D.infoPages[slug];
     if (!p) return render404(slug);
-    main.innerHTML = `${adSlot('banner')}<article class="ledger-page"><header class="ledger-head"><div><div class="breadcrumb">Camp Records / ${esc(p.title)}</div><h1>${esc(p.title)}</h1></div></header><div class="ledger-layout"><section class="ledger-section">${p.body}</section><aside class="inspection-card"><b>Camp Records</b><a href="/about">About</a><a href="/privacy-policy">Privacy Policy</a><a href="/contact">Contact</a></aside></div>${sourceNotes(null)}</article>`;
+    main.innerHTML = `${adSlot('banner')}<article class="ledger-page"><header class="ledger-head"><div><div class="breadcrumb">Camp Records / ${esc(p.title)}</div><h1>${esc(p.title)}</h1></div></header><div class="ledger-layout"><section class="ledger-section">${p.body}</section><aside class="inspection-card"><b>Camp Records</b><a href="/about">About</a><a href="/privacy-policy">Privacy Policy</a><a href="/contact">Contact</a></aside></div>${slug === 'contact' ? '' : sourceNotes(null)}</article>`;
   }
   function render404(slug) {
     main.innerHTML = `<section class="ledger-page"><header class="ledger-head"><div><h1>Field Note Missing</h1><p>No field record found for <code>${esc(slug)}</code>.</p><p><a href="/">Return to camp</a></p></div></header></section>`;

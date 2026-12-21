@@ -171,7 +171,9 @@
     },
     "contact": {
       "title": "Contact",
-      "body": "<p>Use this page to report corrections, suggest new pages, request removals or ask about the Vintage Story Wiki project.</p><h3>Email</h3><p><a href=\"mailto:contact@gamewikihub.com\">contact@gamewikihub.com</a></p><h3>What to include</h3><ul><li>The page URL or title.</li><li>What information is wrong, missing or outdated.</li><li>A source, screenshot, patch note or clear explanation when available.</li></ul><h3>Unofficial site notice</h3><p>For official support, purchases, bug reports or account issues, contact Vintage Story or the relevant store/platform support channel.</p>"
+      "body": "<p>Email <a href=\"mailto:contact@gamewikihub.com\">contact@gamewikihub.com</a> about this independent Vintage Story wiki.</p><h3>Report a guide error</h3><p>Include the page link, the specific step or number you think is wrong and your game version. Mention relevant mods or world settings. A patch note or a cropped screenshot helps.</p><p>For example, if a crop grows more slowly than expected, include the plant name, the growth stage and the moisture and nutrient readings for that patch of soil.</p><h3>Privacy and removal requests</h3><p>Identify the page or material and explain what you want changed. Leave out passwords, payment details and unrelated personal information. See the <a href=\"/privacy-policy/\">privacy policy</a> for more information.</p><h3>Need help signing in?</h3><p>Game accounts and forum accounts have separate logins. The <a href=\"https://www.vintagestory.at/faq.html/\">official Vintage Story FAQ</a> explains where to reset your game password and how to reach game support.</p>",
+      "summary": "Email the Vintage Story Wiki editor about a guide correction, a broken link, a removal request or a privacy question.",
+      "lastUpdated": "2026-12-21"
     }
   }
 });

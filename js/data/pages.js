@@ -825,89 +825,64 @@
       "category": "farming",
       "id": "crop-farming",
       "title": "Crop Farming Guide",
-      "summary": "Farming is the safest long-term food plan, but only if you start early enough and rotate crops intelligently.",
+      "summary": "After carrots, skip flax if potassium is low. Both use K. Try onions on a plot rich in P, or turnips where N is still high.",
       "keyInfo": [
-        "Plant early",
-        "Protect from animals",
-        "Rotate nutrients",
-        "Save seed stock",
-        "Use good soil wisely",
-        "Plan harvests around winter"
+        "Turnips use N",
+        "Onions use P",
+        "Carrots and flax use K",
+        "Fresh water goes level with farmland"
       ],
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>Farming is the point where a Vintage Story run starts becoming stable. Foraging and hunting keep you alive, but farming lets you plan. The catch is timing: a farm is only useful if crops mature before cold weather, animals, or poor nutrient planning ruin the harvest.</p><p>Your first farm does not need to be pretty. It needs seeds in the ground, enough fertility to grow, protection from animals, and a plan for what happens after harvest.</p>"
+          "h": "How to start a field with one water block",
+          "body": "<p>Set a fresh water source in the middle of a level three-by-three square. Use a hoe on the eight soil blocks around it, including the corners. Sow seeds from mature wild crops. Fence the patch and check for grass blocks inside the fence where animals could spawn.</p><p>Water reaches diagonally at the same height. A field directly above a lake can still dry out. If you cannot move the water, use a watering can and check the moisture again before expanding the field.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>A farm gives predictable calories and seed control. It also supports cooking, animal husbandry, linen, and winter storage. Without crops, you are stuck reacting to the map: berries here, animals there, roots somewhere else.</p><p>Farming also teaches the rhythm of Vintage Story. The game rewards players who think in seasons, not minutes. Planting too late is not a small mistake; it can erase an entire food plan.</p>"
+          "h": "What to plant after harvest",
+          "body": "<p>Check the farmland's N, P and K readings. A crop uses one of those nutrients as it grows. Changing vegetables only helps a depleted plot if the next crop draws on a different nutrient.</p><ul><li><strong>Low nitrogen (N) after turnips?</strong> Try onions if phosphorus (P) is plentiful.</li><li><strong>Low P after onions?</strong> Choose carrots if potassium (K) is available.</li><li><strong>Low K after carrots?</strong> Save flax for another plot. Turnips can use the nitrogen here if it has recovered.</li></ul><p>If all three readings are poor, harvest any mature plants and leave the soil empty. Unused nutrients recover more slowly under a growing crop, and a ripe crop left standing stops natural recovery altogether.</p>"
         },
         {
-          "h": "Practical Uses",
-          "body": "<p>Start with a small mixed farm near water or a reliable watering plan. Plant whatever seeds you have, but prioritize grains and vegetables for winter security. If you find flax, consider it valuable even when the food value is not exciting, because linen becomes important for progression.</p><p>Rotate crops based on nutrient pressure. Do not plant the same demanding crop repeatedly in the same soil and then wonder why growth slows. Keep some seeds back after every harvest.</p>"
+          "h": "Split a small harvest across two beds",
+          "body": "<p>Suppose you have eight harvested carrot plots low in K and eight onion plots low in P. You want six flax plants and ten turnips. If K is still strong in the onion bed, put all six flax there. That leaves two spaces beside the flax and eight in the former carrot bed. Plant the ten turnips only if both beds still have enough N for good growth.</p><p>This is a space plan. Before sowing, check whether your local temperatures suit the crop. If only the former carrot bed has good N, plant eight turnips and keep two seeds for later.</p>"
         },
         {
-          "h": "Strengths",
-          "body": "<p>Farming scales better than most early food options. A few lucky berries help today; a farm helps for the rest of the year. Crops also pair perfectly with preservation: grain and vegetables stored correctly can carry long winters and long mining projects.</p><p>A planned farm reduces risky travel. When food is predictable, you can spend more time prospecting, smithing, building, and exploring instead of chasing the next meal.</p>"
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>Farming is slow. It does not solve hunger immediately, and a late start can fail even if the setup is technically correct. It also needs protection. Animals can turn a promising field into a lesson if you leave it exposed.</p><p>The system can feel opaque because soil fertility, nutrients, temperature, and season all matter. New players often interpret slow growth as random when the issue is usually timing, nutrients, or climate.</p>"
-        },
-        {
-          "h": "Community Opinions",
-          "body": "<p>Community advice strongly favors early farming. In first winter discussions, one of the most repeated recommendations is to get crops in the ground as soon as seeds and workable soil are available.</p><p>There is room for playstyle. Nomadic players may delay a permanent farm, and hunters can survive longer than expected, but most beginner-friendly advice points toward a farm before serious mining or ambitious building.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Waiting until autumn to plant the first serious crops.",
-            "Eating all seed stock after harvest.",
-            "Ignoring crop nutrient categories and exhausting soil.",
-            "Leaving fields unfenced or poorly protected.",
-            "Planting far from the base and forgetting to check growth.",
-            "Using rare good soil without a rotation plan."
-          ]
-        },
-        {
-          "h": "Recommendations",
-          "body": "<p>Start small, start early, and expand only after the first field is working. Keep one grain, one vegetable, and any flax line you can maintain. Protect the field before you decorate it.</p><p>If you are unsure what to do next in spring or summer, plant something. Almost every other plan benefits from a harvest waiting at home.</p>"
-        },
-        {
-          "h": "Related Articles",
-          "body": "<p>Pair farming with <a href=\"/farming/food-preservation\">Food Preservation</a>, <a href=\"/guides/survive-winter\">First Winter Survival Guide</a>, <a href=\"/farming/animal-husbandry\">Animal Husbandry</a>, <a href=\"/farming/cooking\">Cooking</a>, and <a href=\"/getting-started/survival-priorities\">Survival Priorities</a>.</p>"
+          "h": "Why a moist field can still grow slowly",
+          "body": "<p>Compare two plants of the same crop. If the slow one has less of its required nutrient, adding more water alone will leave that difference in place. If both have similar moisture and nutrients, compare shade and temperature. Once the crops mature, move the harvest into <a href=\"/farming/food-preservation/\">storage vessels or sealed meals</a>.</p>"
         }
       ],
       "related": [
         {
-          "label": "Food Preservation",
-          "href": "/farming/food-preservation"
+          "label": "Store the harvest",
+          "href": "/farming/food-preservation/"
         },
         {
-          "label": "First Winter Survival Guide",
-          "href": "/guides/survive-winter"
-        },
-        {
-          "label": "Animal Husbandry",
-          "href": "/farming/animal-husbandry"
-        },
-        {
-          "label": "Cooking",
-          "href": "/farming/cooking"
-        },
-        {
-          "label": "Survival Priorities",
-          "href": "/getting-started/survival-priorities"
-        },
-        {
-          "label": "Beginner Mistakes",
-          "href": "/getting-started/beginner-mistakes"
+          "label": "Plan winter food",
+          "href": "/guides/survive-winter/"
         }
       ],
       "sources": [
         "officialWiki",
         "forums"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Vintage Story 1.22, unmodded outdoor farming. The example counts planting spaces only.",
+      "references": [
+        {
+          "label": "Farming on the Vintage Story Wiki — irrigation, crop rotation and wildlife",
+          "url": "https://wiki.vintagestory.at/Farming"
+        },
+        {
+          "label": "Carrots and flax share potassium",
+          "url": "https://wiki.vintagestory.at/Carrot"
+        },
+        {
+          "label": "Turnip nutrient and growing conditions",
+          "url": "https://wiki.vintagestory.at/Turnip"
+        },
+        {
+          "label": "Onion nutrient and temperature sensitivity",
+          "url": "https://wiki.vintagestory.at/Onion"
+        }
       ]
     },
     {
@@ -1079,89 +1054,80 @@
       "category": "farming",
       "id": "food-preservation",
       "title": "Food Preservation Guide",
-      "summary": "Food preservation is the difference between having food and having food when the season turns against you.",
+      "summary": "Store grain and vegetables in storage vessels. Seal cooked meals in crocks with fat or beeswax. Serving one bowl breaks the seal.",
       "keyInfo": [
-        "Cellars slow spoilage",
-        "Sealed crocks are high priority",
-        "Grain is reliable winter food",
-        "Pickling helps vegetables",
-        "Store meals before they decay",
-        "Keep daily food separate from reserves"
+        "Four meal servings per crock",
+        "Seal with fat or beeswax",
+        "Lower perish speed is better",
+        "Compare identical containers"
       ],
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>Food preservation is not a side system in Vintage Story. It is the survival system that lets farming, hunting, cooking, and winter planning actually pay off. A pile of fresh meat in summer is not a food reserve; it is a countdown. A cellar full of sealed meals, grain, vegetables, and emergency roots is a reserve.</p><p>The core idea is simple: slow spoilage, preserve meals, and separate short-term food from long-term food. Eat fragile food first. Store stable food carefully. Convert valuable ingredients into meals when you can protect those meals from decay.</p>"
+          "h": "Choose what to preserve first",
+          "body": "<p>Keep grain and vegetables in a storage vessel to slow spoilage. Leave older stacks separate if you plan to eat them first. Combining stacks of the same food averages their remaining perish time.</p><p>Check ingredients before cooking a batch for winter. A partly spoiled ingredient can leave the finished meal already spoiling. Use fresh ingredients for the meals you intend to keep longest.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>New players often starve with food nearby because it was stored badly. Spoilage turns a good hunt or harvest into rot, and rot is not a winter plan. Preservation gives you time to travel, mine, prospect, and build without constantly returning to forage.</p><p>It also improves decision making. Once you have preserved food, you can choose when to explore caves, when to mine copper, and when to stay indoors during storms. Without preservation, hunger makes those decisions for you.</p>"
+          "h": "How to fill, seal and open a crock",
+          "body": "<ol><li>Fire a clay crock in a kiln. Use the empty fired crock on a cooking pot containing a finished meal. Check the contents on the label.</li><li>Place fat or beeswax above the filled crock in the crafting grid to seal it. Store the sealed crock in a cellar.</li><li>Use an empty bowl on the crock when you want a serving. That breaks the seal. Finish that batch before opening another.</li></ol><p>For cooked meals, an unsealed crock has a perish speed multiplier of 0.85 and a sealed one has a multiplier of 0.10. These figures describe the crock alone. Pickled vegetables follow different rules.</p>"
         },
         {
-          "h": "Practical Uses",
-          "body": "<p>Build a cellar early, even if it is ugly. Prioritize solid enclosure, low sunlight, and practical access over looks. Store vessels, crocks, grain, and vegetables there. Do not assume every underground room works well; check whether food is actually receiving the preservation benefit.</p><p>Cook meals before ingredients decay, then seal crocks when you have the materials. Sealed meals are especially valuable for winter, long mining trips, and recovery after death. Keep some unsealed daily food near the kitchen and move the long-term reserve somewhere you will not casually eat it.</p>"
+          "h": "How many crocks for ten servings?",
+          "body": "<p>Suppose you have ten servings of the same fresh meal across two pots, six in one and four in the other. For dinner now, take two bowls from the pot with six. The remaining eight fill two four-serving crocks exactly. Seal both. If all ten servings must go into storage, take four servings from each pot for two full crocks. Put the last two servings in a third crock and open that one first.</p>"
         },
         {
-          "h": "Strengths",
-          "body": "<p>The strength of preservation is compounding value. A small farm becomes much stronger when its output lasts. A hunt becomes more useful when meat can become meals instead of emergency snacks. Cellars and crocks do not just reduce waste; they convert seasonal abundance into long-term freedom.</p><p>Grain is especially strong because it stores well and supports later cooking. Vegetables fill meal variety. Meat is excellent but needs more active handling. Fruit is useful, but it is not the backbone of a first winter unless you have a strong preservation plan.</p>"
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>Preservation has setup costs. Cellars take time and suitable blocks. Crock sealing needs extra materials. Some advanced food chains may not be available in the first few days. If you wait until food is already close to rot, preservation can only slow the remaining decline.</p><p>The other weakness is organization. Mixed storage makes players eat the wrong food first. Keep short-term meals separate from winter reserves. Label mentally by purpose: daily food, travel food, seed stock, winter reserve, and emergency backup.</p>"
-        },
-        {
-          "h": "Community Opinions",
-          "body": "<p>Community discussions about winter nearly always mention cellars and preserved meals. Experienced players tend to see preservation as routine infrastructure, while newer players often treat it as optional until their first spoiled harvest.</p><p>Players debate exact food priorities, but the broad advice is consistent: get a cellar, store grain, seal meals when possible, and do not expect raw foraging to carry a full season.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Calling any basement a cellar without checking light and enclosure.",
-            "Cooking large batches without sealing or eating them in time.",
-            "Using every grain as food and saving no seed stock.",
-            "Letting meat spoil because it felt abundant after one hunt.",
-            "Keeping winter reserves in the same chest as daily snacks.",
-            "Ignoring container organization until the cellar becomes unreadable."
-          ]
-        },
-        {
-          "h": "Recommendations",
-          "body": "<p>Build preservation in layers: first a basic cellar, then storage vessels, then crocks, then sealed crocks, then better food categories and backup reserves. Do not wait for a perfect base. A plain room that works is better than a beautiful kitchen that spoils everything.</p><p>For a first winter, I would rather have modest meals preserved correctly than a huge pile of fresh ingredients stored badly. Preservation turns average farming into survival security.</p>"
-        },
-        {
-          "h": "Related Articles",
-          "body": "<p>Use this with <a href=\"/guides/survive-winter\">First Winter Survival Guide</a>, <a href=\"/farming/crop-farming\">Crop Farming</a>, <a href=\"/building/cellars\">Cellars</a>, <a href=\"/farming/cooking\">Cooking</a>, and <a href=\"/getting-started/beginner-mistakes\">Beginner Mistakes</a>.</p>"
+          "h": "Test the cellar before moving your reserves",
+          "body": "<p>Compare the stored food perish speed on two identical shelves, one in the kitchen and one in the cellar. A lower reading means slower decay. For example, if one reads 0.50 and the other 0.25, the second runs at half the rate. With the same starting freshness and unchanged conditions, the food would last twice as long.</p><p>If the readings match, cold weather may already be keeping both shelves cool. Check again in warmer weather. Look for sunlight and gaps around the door using the <a href=\"/building/cellars/\">cellar guide</a>. Digging deeper by itself gives no preservation bonus.</p>"
         }
       ],
       "related": [
         {
-          "label": "First Winter Survival Guide",
-          "href": "/guides/survive-winter"
+          "label": "Check a cellar",
+          "href": "/building/cellars/"
         },
         {
-          "label": "Crop Farming",
-          "href": "/farming/crop-farming"
+          "label": "Plan winter portions",
+          "href": "/guides/survive-winter/"
         },
         {
-          "label": "Cellars",
-          "href": "/building/cellars"
+          "label": "Choose the next crop",
+          "href": "/farming/crop-farming/"
         },
         {
-          "label": "Cooking",
-          "href": "/farming/cooking"
-        },
-        {
-          "label": "Beginner Mistakes",
-          "href": "/getting-started/beginner-mistakes"
-        },
-        {
-          "label": "Survival Priorities",
-          "href": "/getting-started/survival-priorities"
+          "label": "Cook a meal",
+          "href": "/farming/cooking/"
         }
       ],
       "sources": [
         "officialWiki",
         "forums"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Vintage Story 1.22, unmodded. The shelf readings are hypothetical and change with storage conditions.",
+      "references": [
+        {
+          "label": "Vintage Story Wiki — food freshness, combining stacks and storage",
+          "url": "https://wiki.vintagestory.at/Food_preservation"
+        },
+        {
+          "label": "Crock capacity, filling and serving",
+          "url": "https://wiki.vintagestory.at/Crock"
+        },
+        {
+          "label": "Cooking in batches and portion limits",
+          "url": "https://wiki.vintagestory.at/Cooking"
+        },
+        {
+          "label": "Developer code for crock perish speed",
+          "url": "https://github.com/anegostudios/vssurvivalmod/blob/master/Block/BlockCrock.cs"
+        },
+        {
+          "label": "Storage vessels for vegetables and grain",
+          "url": "https://wiki.vintagestory.at/Storage_vessel"
+        },
+        {
+          "label": "Room conditions and cellar cooling",
+          "url": "https://wiki.vintagestory.at/Room"
+        }
       ]
     },
     {

@@ -152,7 +152,7 @@
       "title": "Crop Farming Guide",
       "sub": "Farming",
       "href": "/farming/crop-farming",
-      "tags": "Farming is the safest long-term food plan, but only if you start early enough and rotate crops intelligently. Plant early Protect from animals Rotate nutrients Save seed stock Use good soil wisely Plan harvests around winter"
+      "tags": "After carrots, skip flax if potassium is low. Both use K. Try onions on a plot rich in P, or turnips where N is still high. Turnips use N Onions use P Carrots and flax use K Fresh water goes level with farmland How to start a field with one water block What to plant after harvest Split a small harvest across two beds Why a moist field can still grow slowly"
     },
     {
       "title": "Animal Husbandry",
@@ -176,7 +176,7 @@
       "title": "Food Preservation Guide",
       "sub": "Farming",
       "href": "/farming/food-preservation",
-      "tags": "Food preservation is the difference between having food and having food when the season turns against you. Cellars slow spoilage Sealed crocks are high priority Grain is reliable winter food Pickling helps vegetables Store meals before they decay Keep daily food separate from reserves"
+      "tags": "Store grain and vegetables in storage vessels. Seal cooked meals in crocks with fat or beeswax. Serving one bowl breaks the seal. Four meal servings per crock Seal with fat or beeswax Lower perish speed is better Compare identical containers Choose what to preserve first How to fill, seal and open a crock How many crocks for ten servings? Test the cellar before moving your reserves"
     },
     {
       "title": "Cooking",
@@ -410,7 +410,7 @@
       "title": "Contact",
       "sub": "Site Info",
       "href": "/contact",
-      "tags": " Use this page to report corrections, suggest new pages, request removals or ask about the Vintage Story Wiki project.  Email   contact@gamewikihub.com   What to include   The page URL or title.  What information is wrong, missing or outdated.  A source, screenshot, patch note or clear explanation when available.   Unofficial site notice  For official support, purchases, bug reports or account issues, contact Vintage Story or the relevant store/platform support channel. "
+      "tags": "Email contact@gamewikihub.com about this independent Vintage Story wiki. Report a guide error Include the page link, the specific step or number you think is wrong and your game version. Mention relevant mods or world settings. A patch note or a cropped screenshot helps. For example, if a crop grows more slowly than expected, include the plant name, the growth stage and the moisture and nutrient readings for that patch of soil. Privacy and removal requests Identify the page or material and explain what you want changed. Leave out passwords, payment details and unrelated personal information. See the privacy policy for more information. Need help signing in? Game accounts and forum accounts have separate logins. The official Vintage Story FAQ explains where to reset your game password and how to reach game support."
     }
   ]
 });
