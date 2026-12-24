@@ -43,8 +43,8 @@
     let ogType = 'website';
 
     if (info.kind === 'category') {
-      title = info.category.title + ' | ' + S.titleSuffix;
-      description = clip(info.category.summary + ' Vintage Story guide pages for practical survival planning.');
+      title = (info.category.heading || info.category.title) + ' | ' + S.titleSuffix;
+      description = clip(info.category.intro || (info.category.summary + ' Vintage Story guide pages for practical survival planning.'));
       keywords = ['Vintage Story ' + info.category.title.toLowerCase(), 'Vintage Story wiki', 'Vintage Story guide'];
     } else if (info.kind === 'detail') {
       title = info.page.title + ' | ' + S.titleSuffix;

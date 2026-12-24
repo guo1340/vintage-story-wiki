@@ -46,7 +46,57 @@
       "id": "survival",
       "title": "Survival",
       "icon": "campfire",
-      "summary": "Hunger, body temperature, weather, temporal stability and winter readiness."
+      "summary": "Hunger, body temperature, weather, temporal stability and winter readiness.",
+      "heading": "Survival checks on the way home",
+      "intro": "Shivering after a swim? Head for shelter and warm up beside a lit firepit. Press C to check the air temperature around you. Your character can still be wet.",
+      "lead": "Suppose you have 60 in-game minutes before you want to be home. The walk takes 35 minutes and you want 15 minutes to spare. That leaves 10 minutes for stops. A 12-minute detour to check on your pottery would use two minutes of your reserve.",
+      "tip": "In this example, head home. If rain put out your pit kiln, it lost its progress. Build a nonflammable roof over it before firing again. Use your own travel times for this check.",
+      "scope": "Vintage Story 1.22.8 on PC with default controls, true winters, temporal stability and storms enabled.",
+      "cardNotes": {
+        "hunger-nutrition": [
+          "Check the green satiety bar above the hotbar. When you have room to eat, choose food from a nutrient group you are low on.",
+          "Packing a meal"
+        ],
+        "body-temperature": [
+          "Swimming and rain can leave you wet. Check your clothing for warmth before setting out again.",
+          "Cold and wet"
+        ],
+        "temporal-stability": [
+          "A blue gear turning counterclockwise signals falling stability. Watch for clockwise movement as you recover. Check chat for separate temporal storm warnings.",
+          "Gear direction"
+        ],
+        "weather": [
+          "Use the local rainfall rating to plan where you need cover. Check the sky before firing pottery outdoors.",
+          "Rain and snow"
+        ]
+      },
+      "references": [
+        {
+          "label": "Temperature, wetness and warming up",
+          "url": "https://wiki.vintagestory.at/Temperature"
+        },
+        {
+          "label": "Shelter and interrupted kiln firings",
+          "url": "https://wiki.vintagestory.at/Pit_kiln"
+        },
+        {
+          "label": "Hunger bar and nutrition",
+          "url": "https://wiki.vintagestory.at/Satiety"
+        },
+        {
+          "label": "Reading the blue gear",
+          "url": "https://wiki.vintagestory.at/Temporal_stability"
+        },
+        {
+          "label": "Storm warnings in chat",
+          "url": "https://wiki.vintagestory.at/Temporal_storm"
+        },
+        {
+          "label": "Local rainfall and weather",
+          "url": "https://wiki.vintagestory.at/Weather"
+        }
+      ],
+      "lastUpdated": "2026-12-24"
     },
     {
       "id": "crafting",
@@ -129,7 +179,45 @@
       "id": "world-generation",
       "title": "World Generation",
       "icon": "globe",
-      "summary": "Climate, ore abundance, caves, temporal settings and custom seeds."
+      "summary": "Climate, ore abundance, caves, temporal settings and custom seeds.",
+      "heading": "World generation choices before you start",
+      "intro": "Want a warmer start or more days before winter? Choose a starting climate for your spawn area. Lengthen the months if you like the climate and want more time.",
+      "lead": "Compare three full months with seasons enabled. The default nine days per month gives you 27 days. At 12 days per month you get 36 days, or nine extra days to gather and build. The longer calendar also stretches winter.",
+      "tip": "To compare settings, record the seed with /info seed where permitted. Use Duplicate playstyle on the existing world, then paste the settings with Ctrl+V in Customize for the new world. Change one setting and keep a note of both values.",
+      "scope": "Vintage Story 1.22.8 on PC. Examples use unmodded world settings and whole in-game days.",
+      "cardNotes": {
+        "world-presets": [
+          "Start with Standard for the usual survival rules. Choose Exploration if you want to keep your inventory when you die.",
+          "Death rules"
+        ],
+        "climate-settings": [
+          "Pick the starting climate during world creation. Choose realistic or patchy climate separately to control how climates are distributed.",
+          "Spawn and climate pattern"
+        ],
+        "ore-abundance": [
+          "For easier surface copper or tin, check their individual settings. The global ore rate applies to underground deposits.",
+          "Surface finds"
+        ],
+        "custom-seeds": [
+          "Save the seed alongside your preset and custom values so you can explain which settings you tested.",
+          "Repeat a setup"
+        ]
+      },
+      "references": [
+        {
+          "label": "Climate, month length and deposit settings",
+          "url": "https://wiki.vintagestory.at/World_Configuration"
+        },
+        {
+          "label": "Preset rules and copying settings",
+          "url": "https://wiki.vintagestory.at/Playstyle"
+        },
+        {
+          "label": "World information and the seed command",
+          "url": "https://wiki.vintagestory.at/Server_commands"
+        }
+      ],
+      "lastUpdated": "2026-12-24"
     },
     {
       "id": "guides",

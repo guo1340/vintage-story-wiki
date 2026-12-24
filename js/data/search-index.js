@@ -14,7 +14,7 @@
       "title": "Survival",
       "sub": "Category",
       "href": "/survival",
-      "tags": "Hunger, body temperature, weather, temporal stability and winter readiness."
+      "tags": "Hunger, body temperature, weather, temporal stability and winter readiness. Wet clothes, shivering, kiln rain cover and gear direction."
     },
     {
       "title": "Crafting",
@@ -56,7 +56,7 @@
       "title": "World Generation",
       "sub": "Category",
       "href": "/world-generation",
-      "tags": "Climate, ore abundance, caves, temporal settings and custom seeds."
+      "tags": "Climate, ore abundance, caves, temporal settings and custom seeds. Calendar, month length, starting climate and duplicate playstyle."
     },
     {
       "title": "Guides",
