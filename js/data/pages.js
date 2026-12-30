@@ -3251,26 +3251,24 @@
       "category": "updates",
       "id": "patch-notes",
       "title": "Vintage Story Patch Notes for 1.22.7 and 1.23 Preview",
-      "summary": "Find the auction search box in stable 1.22.7 and check which melee and swimming changes belong to the 1.23.0-pre.1 preview.",
+      "summary": "Check why auction search can vanish between visits to the same server, when to update your client and which combat changes belong to the preview.",
       "keyInfo": [
-        "1.22.7 stable",
-        "Auction search",
-        "75 listings",
-        "1.23.0-pre.1 preview",
-        "Melee combat"
+        "1.22.8 stable",
+        "1.22.7 auction search",
+        "1.23.0-pre.1 combat"
       ],
       "sections": [
         {
-          "h": "August 16, 2026 · Where is auction search?",
-          "body": "<p>In the stable 1.22.7 release the search box appears once the auction list has at least 75 entries by default. A small server can run the correct build and still show no search controls. Count the listings before reinstalling a UI mod.</p><p>For a shorter list, try <code>.cf auctionSearchbarThreshold 20</code>. This sets the threshold to 20 listings. A market with 30 entries should now qualify, while a list of 12 is still below the cutoff. Use <code>.cf auctionSearchbarThreshold 75</code> to return to the published default.</p><p>The patch also changed how purchases count toward the buyer’s limit. If you hit a limit after buying several lots, account for those purchases before assuming a missing search box or a bad filter caused the problem.</p>"
+          "h": "Before joining a 1.22.7 server · December 21, 2026",
+          "body": "<p>Tyron recommends updating clients on 1.22.7 or earlier to 1.22.8. The stable patch addresses a client vulnerability when connecting to a malicious server. A player on 1.22.8 can still join a 1.22.7 server. If you run a modded game, compare your mod files with the server’s requirements separately.</p>"
         },
         {
-          "h": "November 19, 2026 · What to try in 1.23.0-pre.1",
-          "body": "<p>The combat update is a preview. Use a separate test world if you want to compare it with your stable game. Tyron describes experimental hit detection that follows the weapon during a swing, more varied attacks and changes to knockback.</p><p>Try a familiar weapon on level ground first. Compare the same attack in tall grass and then near water with room to retreat. Attacks can pass through tall grass in this preview, while fighting from the water is less effective. Keep an escape route on land.</p>"
+          "h": "August 16, 2026 · Where did the auction search box go?",
+          "body": "<p>Start with the length of the list. In 1.22.7 the default minimum for showing search controls is 75 items. Imagine a market with 76 entries. If two leave the list before your next visit, the remaining 74 fall just below the cutoff. One new listing brings it back to 75.</p><p>On a quieter market, enter <code>.cf auctionSearchbarThreshold 20</code> to lower the minimum. A list of 20 qualifies and a list of 19 still falls short. To return to the published default, use <code>.cf auctionSearchbarThreshold 75</code>.</p><p>A purchase limit calls for a separate check. The same patch makes sold auctions count toward the buyer’s limit. Changing the search threshold only affects when the controls appear.</p>"
         },
         {
-          "h": "Reporting a combat difference",
-          "body": "<p>Include the full build, whether experimental hit detection was enabled, the weapon, the target and where both were standing. A missed blow in shallow water and a missed blow on dry ground give very different starting points for a bug report.</p>"
+          "h": "November 19, 2026 · Did my weapon change?",
+          "body": "<p>Check for the full label <strong>1.23.0-pre.1</strong> before comparing attacks. This preview introduced experimental hit detection that checks where a swinging weapon meets its target. It also allows attacks through tall grass and makes fighting while swimming less effective.</p><p>To report a missed swing, try the same weapon and target on open ground, then in tall grass. Keep both on dry land for that comparison. Record the full build and whether experimental hit detection was active. Save a swimming test for a separate report so a change in footing cannot explain both results.</p>"
         }
       ],
       "related": [
@@ -3281,19 +3279,32 @@
         {
           "label": "Weapons",
           "href": "/creatures/weapons/"
-        }
-      ],
-      "lastUpdated": "2026-12-17",
-      "releaseSources": [
-        {
-          "label": "Tyron · 1.22.7 auction house changes",
-          "url": "https://www.vintagestory.at/blog.html/news/v1227-auction-house-upgrades-r449/"
         },
         {
-          "label": "Tyron · 1.23.0-pre.1 combat preview",
-          "url": "https://www.vintagestory.at/blog.html/news/v1230-pre1-the-combat-nature-and-fancy-physics-update-r450/"
+          "label": "Mechanical power preview",
+          "href": "/updates/upcoming-features/"
+        },
+        {
+          "label": "More Vintage Story news on GameWikiHub",
+          "href": "https://gamewikihub.com/news/#vintage-story"
         }
-      ]
+      ],
+      "lastUpdated": "2026-12-30",
+      "references": [
+        {
+          "url": "https://www.vintagestory.at/blog.html/news/v1228-vulnerability-patches-r452/",
+          "label": "Tyron · 1.22.8 client update"
+        },
+        {
+          "url": "https://www.vintagestory.at/blog.html/news/v1227-auction-house-upgrades-r449/",
+          "label": "Tyron · 1.22.7 auction changes"
+        },
+        {
+          "url": "https://www.vintagestory.at/blog.html/news/v1230-pre1-the-combat-nature-and-fancy-physics-update-r450/",
+          "label": "Tyron · 1.23.0-pre.1 preview"
+        }
+      ],
+      "scope": "Developer sources for the stable client update, auction settings and experimental combat changes. The market counts are examples."
     },
     {
       "category": "updates",

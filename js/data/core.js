@@ -450,7 +450,55 @@
       "id": "creatures",
       "title": "Creatures",
       "icon": "shield",
-      "summary": "Drifters, wildlife, weapons, armor, healing and combat habits."
+      "summary": "Drifters, wildlife, weapons, armor, healing and combat habits.",
+      "heading": "What got past your farm fence?",
+      "intro": "Check where the damage landed. A hare can ruin the crops inside a fence. A drifter can hurt you while it stays outside.",
+      "lead": "Look for a dry plant where grain was growing. Walk the outside of the fence, especially the stretch along the pond. An adult hare normally jumps one block, but a jump out of water can give it enough height to cross. Move that stretch away from the water before you replant.",
+      "tip": "If you lost health while harvesting, check the far side before opening the gate. A drifter blocked from reaching you can throw rocks over a fence. Leave the exposed row and pick a route indoors. Fixing the pond edge may spare your grain while leaving you exposed to the same throw.",
+      "pageOrder": [
+        "wildlife",
+        "drifters",
+        "weapons",
+        "healing"
+      ],
+      "cardNotes": {
+        "wildlife": [
+          "Trace a possible entry from the water to the field and check which crops the hare eats.",
+          "Crop damage"
+        ],
+        "drifters": [
+          "Check the ground beyond the gate before walking out to recover a dropped item.",
+          "Thrown rocks"
+        ],
+        "weapons": [
+          "A flint spear lists 2 damage in melee and 4 when thrown. Before taking the extra 2, decide what you will use if you miss.",
+          "Last spear"
+        ],
+        "healing": [
+          "Missing 4 HP? Two reed horsetail poultices restore the same amount as one linen horsetail poultice at the listed values.",
+          "Packing a medical kit"
+        ]
+      },
+      "scope": "Unmodded encounters. The spear example uses the 1.22.0 wiki table and the healing guide uses the health table marked 1.21.4. Check your build before using these values in a preview.",
+      "references": [
+        {
+          "url": "https://wiki.vintagestory.at/Hare",
+          "label": "Crop damage and jumps from water"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Drifter",
+          "label": "Rock throwing over fences"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Spear",
+          "label": "Melee and thrown damage"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Healing",
+          "label": "Recovery per poultice"
+        }
+      ],
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "building",
@@ -640,13 +688,112 @@
       "id": "updates",
       "title": "Updates",
       "icon": "scroll",
-      "summary": "Patch notes, version changes, upcoming features and developer news."
+      "summary": "Patch notes, version changes, upcoming features and developer news.",
+      "heading": "Which Vintage Story update do you need?",
+      "intro": "On a 1.22.7 server, you can update your client to stable 1.22.8 before the server changes. The developer confirms these two builds can connect.",
+      "lead": "Suppose your group meets tonight. One player wants the December client fix and another wants to test new windmill parts. The first can install 1.22.8 and join the existing 1.22.7 server. Check your mods separately. The developer’s network compatibility statement covers the game versions.",
+      "tip": "For the windmill experiment, use a separate test world on 1.23.0-pre.1. Try attaching the rotor to the other available end of an axle. That placement change appeared in a November preview, even though the December stable update came later.",
+      "pageOrder": [
+        "patch-notes",
+        "upcoming-features"
+      ],
+      "cardNotes": {
+        "patch-notes": [
+          "Find the auction search threshold and the December 1.22.8 client update, then compare attacks in the preview.",
+          "Client, trading and combat"
+        ],
+        "upcoming-features": [
+          "Take a mill layout into the preview to check rotor placement and how angled gears work together.",
+          "Mechanical power"
+        ]
+      },
+      "scope": "Selected developer announcements through December 21, 2026. The preview and stable builds follow different release tracks.",
+      "references": [
+        {
+          "url": "https://www.vintagestory.at/blog.html/news/v1228-vulnerability-patches-r452/",
+          "label": "Tyron · 1.22.8 client update"
+        },
+        {
+          "url": "https://www.vintagestory.at/blog.html/news/v1227-auction-house-upgrades-r449/",
+          "label": "Tyron · 1.22.7 auction changes"
+        },
+        {
+          "url": "https://www.vintagestory.at/blog.html/news/v1230-pre1-the-combat-nature-and-fancy-physics-update-r450/",
+          "label": "Tyron · 1.23.0-pre.1 preview"
+        }
+      ],
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "mods",
       "title": "Mods",
       "icon": "gear",
-      "summary": "Best mods, QoL mods, graphics mods, hardcore mods and installation."
+      "summary": "Best mods, QoL mods, graphics mods, hardcore mods and installation.",
+      "heading": "Which Vintage Story mod changed your game?",
+      "intro": "If two new mods went in together, try four combinations on fresh worlds. A problem that needs both can disappear whichever one you switch off.",
+      "lead": "Imagine the kiln timer disappears after you add a second interface mod. Start with the base game and keep Essentials, Creative Mode and Survival Mode enabled. Then try Better Pit Kiln Timer Continued alone. Look at a firing pit kiln and check the block information for a countdown. Match the file to your game build first. The timer’s 1.3.1 download names game version 1.22.7.",
+      "tip": "Try the other mod alone, then both together. Use the same fuel and check the same stage of firing each time. Expect a timer only in the two trials that include it. If it works alone but vanishes with both, report that combination with both filenames. If it never appears, check the timer file and look for a second copy first.",
+      "pageOrder": [
+        "installation-guide",
+        "qol-mods",
+        "best-mods",
+        "graphics-mods",
+        "hardcore-mods"
+      ],
+      "cardNotes": {
+        "installation-guide": [
+          "Open the Mods folder through Mod Manager. Leave the ZIP intact and reload the list before checking what is enabled.",
+          "File placement"
+        ],
+        "qol-mods": [
+          "Read the kiln countdown in game hours and minutes. Compare the display with your waypoint options.",
+          "Time and direction"
+        ],
+        "best-mods": [
+          "Would a quest book help you choose a goal, or would a compass help you reach a pin you already placed?",
+          "Goals and navigation"
+        ],
+        "graphics-mods": [
+          "Compare the side of the same grassy block before and after changing the texture pack.",
+          "Grass cover"
+        ],
+        "hardcore-mods": [
+          "Before adding Extreme Weathers, decide how a sandstorm would change the route back to camp.",
+          "Travel hazards"
+        ]
+      },
+      "scope": "Single-player test plan for two independent add-ons. The example uses the documented 1.22.7 file. No conflict or support for a later build is assumed.",
+      "references": [
+        {
+          "url": "https://wiki.vintagestory.at/Adding_mods",
+          "label": "Mod Manager, ZIP files and built-in mods"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Troubleshooting_Mods",
+          "label": "Version matching and isolating conflicts"
+        },
+        {
+          "url": "https://mods.vintagestory.at/betterpitkilntimercontinued",
+          "label": "Kiln timer file, block information and units"
+        },
+        {
+          "url": "https://mods.vintagestory.at/questline",
+          "label": "Questline book"
+        },
+        {
+          "url": "https://mods.vintagestory.at/waypointcompass",
+          "label": "Compass watch and pinned waypoints"
+        },
+        {
+          "url": "https://mods.vintagestory.at/show/mod/4038",
+          "label": "R.Better grass textures"
+        },
+        {
+          "url": "https://mods.vintagestory.at/show/mod/58501",
+          "label": "Extreme Weathers and sandstorms"
+        }
+      ],
+      "lastUpdated": "2026-12-30"
     }
   ],
   "tips": [

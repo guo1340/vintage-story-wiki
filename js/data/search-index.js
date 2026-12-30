@@ -44,7 +44,7 @@
       "title": "Creatures",
       "sub": "Category",
       "href": "/creatures",
-      "tags": "Drifters, wildlife, weapons, armor, healing and combat habits."
+      "tags": "What got past your farm fence? Check where the damage landed. A hare can ruin the crops inside a fence. A drifter can hurt you while it stays outside."
     },
     {
       "title": "Building",
@@ -68,13 +68,13 @@
       "title": "Updates",
       "sub": "Category",
       "href": "/updates",
-      "tags": "Patch notes, version changes, upcoming features and developer news."
+      "tags": "Which Vintage Story update do you need? On a 1.22.7 server, you can update your client to stable 1.22.8 before the server changes. The developer confirms these two builds can connect."
     },
     {
       "title": "Mods",
       "sub": "Category",
       "href": "/mods",
-      "tags": "Best mods, QoL mods, graphics mods, hardcore mods and installation."
+      "tags": "Which Vintage Story mod changed your game? If two new mods went in together, try four combinations on fresh worlds. A problem that needs both can disappear whichever one you switch off."
     },
     {
       "title": "First Day Guide",
@@ -386,7 +386,7 @@
       "title": "Vintage Story Patch Notes for 1.22.7 and 1.23 Preview",
       "sub": "Updates",
       "href": "/updates/patch-notes",
-      "tags": "Find the auction search box in stable 1.22.7 and check which melee and swimming changes belong to the 1.23.0-pre.1 preview. 1.22.7 stable Auction search 75 listings 1.23.0-pre.1 preview Melee combat"
+      "tags": "Check why auction search can vanish between visits to the same server, when to update your client and which combat changes belong to the preview. 1.22.8 stable 1.22.7 auction search 1.23.0-pre.1 combat"
     },
     {
       "title": "Upcoming Features in the 1.23 Mechanical Power Preview",
