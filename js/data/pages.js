@@ -8,58 +8,29 @@
       "category": "getting-started",
       "id": "first-day-guide",
       "title": "First Day Guide",
-      "summary": "Your first day should create momentum: tools, food, fire, shelter, map notes, and a plan for tomorrow.",
+      "summary": "Make a knife, find food and pick a camp before dusk. If you find cattails, decide whether you need more room on the walk home or somewhere to store your haul.",
       "keyInfo": [
-        "Gather stones and sticks",
-        "Knapping comes first",
-        "Make knife and axe",
-        "Collect food before dusk",
-        "Mark useful resources",
-        "Sleep near safety, not beauty"
+        "Knife for grass and reeds",
+        "Axe for firewood",
+        "10 reeds per hand basket",
+        "24 reeds per reed chest"
       ],
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>The first day in Vintage Story is not about building a perfect base. It is about buying time. You need a knife, an axe, food, fire, a temporary shelter, and enough map awareness that day two has direction.</p><p>Do not compare the first day to late-game screenshots. A dirt alcove, a firepit, and a basket of berries is a perfectly respectable beginning if it keeps you alive and lets you start farming or scouting the next morning.</p>"
+          "h": "Start where you find food",
+          "body": "<p>Pick ripe berries by hand if you see them. Eat some if you’re hungry and mark the patch on your map. Choose a nearby place you can recognize on the way back. You can move camp once you know what’s beyond the next ridge.</p><p>Look on the ground for flint and break leafy branches for sticks. With two pieces of flint, sneak and right-click the ground. Choose the knife blade, chip away the orange outline and combine the blade with a stick. Gather more stone and repeat the process for an axe. See <a href=\"/crafting/knapping/\">knapping</a> if you can’t start the pattern.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>The first day sets the pace for the first week. If you waste daylight wandering, you enter night without tools. If you skip food, you spend day two reacting to hunger. If you fail to mark resources, you may walk past clay, copper, or good soil and never find it again.</p><p>A strong first day reduces panic. You can make decisions from safety rather than sprinting through darkness with no torch and no plan.</p>"
+          "h": "You reach the pond with a full hotbar",
+          "body": "<p>Cut mature cattails with the knife. Leave their roots in place for regrowth. If you need room immediately, collect ten reeds for a hand basket and equip it in a free bag slot.</p><p>Suppose you can gather 24 reeds and have two bag slots free. Each basket adds three slots. Two baskets use 20 reeds, give you six slots and leave four reeds. One reed chest uses all 24 and gives you eight slots at camp. I’d make the baskets if I still had to carry food and firewood back. If your bags are already full of tools you want to leave behind, build the chest in your shelter.</p>"
         },
         {
-          "h": "Practical Uses",
-          "body": "<p>Start by collecting loose stones, flint if available, sticks, dry grass, cattails, berries, mushrooms, and any seeds you notice. Knapping a knife and axe matters because those tools unlock harvesting, wood, and basic crafting flow.</p><p>Before dusk, choose a temporary shelter near useful resources rather than a scenic forever home. Mark clay, copper bits, peat, traders, berry clusters, animals, and high fertility soil.</p>"
+          "h": "Get a fire going before dark",
+          "body": "<p>Cut grass with the knife and split a log with the axe in the crafting grid. Reserve one dry grass and two sticks for a firestarter. Place separate dry grass on solid ground, add four pieces of firewood and use the firestarter. Keep extra fuel for cooking.</p><p>Put up a temporary shelter near your supplies and mark it on the map. Check you can find the entrance from the berry patch before you go any farther. If you have a bed, remember that sleeping in it leaves your spawn point unchanged.</p>"
         },
         {
-          "h": "Strengths",
-          "body": "<p>A disciplined first day gives you options. With tools and a firepit, you can cook. With map markers, you can return to resources. With shelter, you can survive night and temporal instability scares.</p><p>The best part is that none of this requires luck. Good loot helps, but a functional first day mostly comes from priority discipline.</p>"
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The first day does not solve long-term survival. Berries spoil, temporary shelter is cramped, and stone tools are limited. Treat day one as a launchpad, not a finished settlement.</p><p>Another weakness is over-planning. If you spend too long looking for the perfect base location, you may lose the simple survival window.</p>"
-        },
-        {
-          "h": "Community Opinions",
-          "body": "<p>Beginner discussions often emphasize the same early checklist: get stone tools, gather food, make shelter, and mark resources. More experienced players also recommend getting reeds, poultice materials, and early seeds when possible.</p><p>There is debate over whether to settle immediately or roam. For a brand-new player, a temporary camp is usually safer because it teaches the systems without committing you to a bad permanent location.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Walking all day without making tools.",
-            "Building a pretty house before collecting food.",
-            "Ignoring cattails, seeds, clay, and surface copper markers.",
-            "Staying outside after dark without torches or a route home.",
-            "Choosing a permanent base before understanding nearby resources.",
-            "Eating every gathered seed instead of saving farm options."
-          ]
-        },
-        {
-          "h": "Recommendations",
-          "body": "<p>End day one with a knife, axe, firepit, basic food, a covered sleeping spot, and at least five useful map markers. If you also have reeds, clay marked, seeds, and horsetail, you are ahead of schedule.</p><p>Your day-two goal should be stability: improve storage, expand food gathering, scout water and soil, and begin thinking about farming.</p>"
-        },
-        {
-          "h": "Related Articles",
-          "body": "<p>Continue with <a href=\"/getting-started/survival-priorities\">Survival Priorities</a>, <a href=\"/getting-started/beginner-mistakes\">Beginner Mistakes</a>, <a href=\"/crafting/knapping\">Knapping</a>, <a href=\"/farming/crop-farming\">Crop Farming</a>, and <a href=\"/guides/survive-winter\">First Winter Survival Guide</a>.</p>"
+          "h": "If the pond is still out of sight",
+          "body": "<p>Skip the basket for now. Leave bulky finds for tomorrow and carry food, tools and fire supplies back while you can still see the route. Use the <a href=\"/getting-started/survival-priorities/\">survival priorities guide</a> to decide what to fetch next.</p>"
         }
       ],
       "related": [
@@ -91,64 +62,95 @@
       "sources": [
         "officialWiki",
         "forums"
+      ],
+      "lastUpdated": "2026-12-30",
+      "scope": "Vintage Story 1.22.8 on PC, unmodded. Temperate start with the map enabled.",
+      "references": [
+        {
+          "url": "https://wiki.vintagestory.at/Survival_Guide_-_Your_first_day",
+          "label": "First tools, berry bushes and shelter"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Berry",
+          "label": "Eating berries raw"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Worldmap",
+          "label": "Map markers"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Knapping",
+          "label": "Stone tools and handles"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Knife",
+          "label": "Harvesting grass and reeds"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Reed",
+          "label": "Cattail habitat and regrowth"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Foraging",
+          "label": "Sticks and portable inventory"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Hand_basket",
+          "label": "Basket capacity"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Reed_chest",
+          "label": "Reed chest recipe"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Container",
+          "label": "Stationary storage and capacity"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Firepit",
+          "label": "Splitting wood and building the fire"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Firestarter",
+          "label": "Grass and sticks"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Bed",
+          "label": "Sleeping and spawn points"
+        },
+        {
+          "url": "https://www.vintagestory.at/blog.html/news/v1228-vulnerability-patches-r452/",
+          "label": "Stable release 1.22.8"
+        }
       ]
     },
     {
       "category": "getting-started",
       "id": "beginner-mistakes",
       "title": "Common Beginner Mistakes",
-      "summary": "Most beginner failures come from treating Vintage Story like a fast survival game instead of a seasonal planning game.",
+      "summary": "Already mined copper but still can’t cast a hammer? Count the loose nuggets first. Then check the other places a missing step can stall your camp.",
       "keyInfo": [
-        "Plant too late",
-        "Store food badly",
-        "Waste early copper",
-        "Ignore map markers",
-        "Fight storms unprepared",
-        "Overbuild before food is stable"
+        "Mark surface copper before collecting it",
+        "20 loose copper nuggets for a hammer",
+        "Protect the kiln from rain",
+        "Keep meal portions sealed"
       ],
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>Vintage Story punishes familiar survival-game habits. New players often focus on a bigger house, deeper mine, or longer exploration trip while the invisible problems grow: food is spoiling, crops are unplanted, winter is approaching, and the map has no notes.</p><p>Most beginner mistakes are easy to avoid once you understand the priority order. The game is hard, but it is rarely unfair. It tells you what matters through seasons, spoilage, tool gates, and danger.</p>"
+          "h": "You made a pickaxe and ran out of copper",
+          "body": "<p>A pickaxe breaks copper ore into chunks. You still need a hammer to crush the chunks into nuggets. If you can’t borrow a hammer, put the chunks aside and gather loose copper.</p><p>Say you have 13 loose nuggets and a stack of chunks. The hammer head needs 20 nuggets, so you’re seven short. A surface bit can give one to three nuggets. Even two perfect finds only give six. You’ll need at least three bits, or seven if each yields one. Stop when the loose pile reaches 20.</p><p>If you haven’t poured either tool yet, put aside <a href=\"/guides/copper-guide/\">40 nuggets for both heads</a>.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Avoiding mistakes saves more time than perfect optimization. A beginner who plants early, marks ore, preserves food, and avoids unnecessary fights will progress faster than a player who knows recipes but keeps losing tools, meals, and daylight.</p><p>These mistakes compound. A late farm leads to weak winter storage. Weak storage leads to desperate travel. Desperate travel leads to death far from home.</p>"
+          "h": "You collected every surface bit and lost the deposit",
+          "body": "<p>Look for another patch. Before picking it clean, right-click the spot on the large map and name the waypoint after the ore. The bits point to a deposit below. In multiplayer, have your partner mark it too. Your waypoints are local to you.</p>"
         },
         {
-          "h": "Practical Uses",
-          "body": "<p>Use this page as a checklist when your run starts feeling messy. Ask: do I have food for the next week, seeds for the next planting, a safe shelter, a marked map, a storage plan, and a clear metal goal?</p><p>The best beginner habit is writing things down with map markers. Mark copper bits, clay, peat, traders, ruins, animals, berry patches, and good soil. A marked map is a second inventory that never spoils.</p>"
+          "h": "Your clay molds still aren’t fired",
+          "body": "<p>If rain or snow put out the pit kiln, the firing progress reset. Cover it with a nonflammable roof before relighting it. If you can’t even add grass, inspect the sides of the pit for flammable or partial blocks. The <a href=\"/crafting/clay-forming/\">clay forming guide</a> covers the layers.</p>"
         },
         {
-          "h": "Strengths",
-          "body": "<p>Correcting beginner mistakes makes every other guide easier. Smithing is smoother when copper is not wasted. Winter is easier when farming started early. Exploration is safer when routes are marked.</p><p>Good fundamentals make the game feel slower in a pleasant way. You stop sprinting between emergencies and start choosing projects.</p>"
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>Beginner advice can sound cautious. Vintage Story is at its best when you explore and experiment, so do not turn every session into chores. The goal is enough preparation that exploration does not destroy the run.</p><p>Some mistakes are world-dependent. A warm climate, generous food, or changed world settings can make winter easier. Still, the habits transfer well.</p>"
-        },
-        {
-          "h": "Community Opinions",
-          "body": "<p>Community advice for new players repeatedly returns to the same themes: farm early, make a cellar, preserve food, mark resources, and do not rush metal progression without understanding what each tool unlocks.</p><p>Temporal storms are more divisive. Some players enjoy the pressure; others see them as annoyance early on. Either way, the community lesson is consistent: hiding in a random hut is not the same as preparing a storm-safe space.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Building a large permanent base before food is stable.",
-            "Exploring until dusk with no torch, food, or route home.",
-            "Mining copper but forgetting where the surface readings were.",
-            "Using early ingots on low-impact tools before progression unlocks.",
-            "Ignoring cellars until food is already spoiling.",
-            "Assuming temporal storms cannot threaten a simple shelter."
-          ]
-        },
-        {
-          "h": "Recommendations",
-          "body": "<p>Prioritize in this order: food, shelter, tools, storage, farming, preservation, metal progression, winter preparation, then ambitious builds. When you feel lost, return to that order.</p><p>For early copper, think unlocks rather than upgrades. Ask what new capability a tool gives you. If the answer is only slightly better durability, wait until the core progression tools are covered.</p>"
-        },
-        {
-          "h": "Related Articles",
-          "body": "<p>Start with <a href=\"/getting-started/first-day-guide\">First Day Guide</a>, then use <a href=\"/getting-started/survival-priorities\">Survival Priorities</a>, <a href=\"/guides/survive-winter\">First Winter Survival Guide</a>, <a href=\"/farming/food-preservation\">Food Preservation</a>, and <a href=\"/guides/copper-guide\">Copper Guide</a>.</p>"
+          "h": "Your stored meals spoil sooner than expected",
+          "body": "<p>Check whether someone served a bowl from a sealed crock. Taking a serving breaks the seal. When you’re cooking for later, serve the portions you want now from the pot and seal the remainder in a crock with fat or beeswax. One crock holds up to four servings.</p><p>If the trouble is raw grain, move it into a storage vessel. Compare <a href=\"/farming/food-preservation/\">storage options</a> before preparing a larger batch.</p>"
         }
       ],
       "related": [
@@ -180,6 +182,42 @@
       "sources": [
         "officialWiki",
         "forums"
+      ],
+      "lastUpdated": "2026-12-30",
+      "scope": "Vintage Story 1.22.8 on PC, unmodded. Survival with the world map enabled.",
+      "references": [
+        {
+          "url": "https://wiki.vintagestory.at/Mining",
+          "label": "Breaking ore, hammer cost, copper bits and deposits"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Copper",
+          "label": "Surface nugget yields"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Worldmap",
+          "label": "Waypoints in multiplayer"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Pit_kiln",
+          "label": "Pit walls, precipitation and restarting"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Bowl",
+          "label": "Taking a serving from the pot"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Crock",
+          "label": "Capacity and broken seals"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Food_preservation",
+          "label": "Grain storage and sealing meals"
+        },
+        {
+          "url": "https://www.vintagestory.at/blog.html/news/v1228-vulnerability-patches-r452/",
+          "label": "Stable release 1.22.8"
+        }
       ]
     },
     {
@@ -2767,58 +2805,33 @@
       "category": "guides",
       "id": "temporal-storms",
       "title": "Temporal Storm Survival Guide",
-      "summary": "Temporal storms are less about bravery and more about shelter design, spawn control, supplies, and knowing when not to fight.",
+      "summary": "When chat says a storm is approaching, bring supplies within reach. When it says imminent, stay near your fallback spot. Drifters can appear in a lit room.",
       "keyInfo": [
-        "Read storm warnings",
-        "Prepare a storm room",
-        "Expect indoor danger",
-        "Keep food and healing ready",
-        "Avoid corpse-chain deaths",
-        "Decide risk before the storm"
+        "Approaching and imminent are separate warnings",
+        "Light alone can’t prevent indoor spawns",
+        "Keep a second route clear",
+        "Watch the blue gear"
       ],
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>Temporal storms are one of Vintage Story's most memorable pressure checks. The sky changes, visibility gets strange, and drifters can turn a normal night into a survival test. New players often assume a simple hut is enough, then learn that storm danger can appear much closer than expected.</p><p>The right mindset is preparation, not heroics. Decide before the storm whether you are hiding, fighting, looting, or simply waiting. A confused storm plan usually becomes a corpse run.</p>"
+          "h": "Read the warning before you set off",
+          "body": "<p>An approaching storm is your cue to finish the trip you’re already on. If you’re underground, start climbing out. If you’re home, bring food, poultices and a weapon to the place where you plan to wait.</p><p>The imminent message comes second. Leave the ore or the extra tools where they are. If home is still far away, choose the nearest usable shelter. Fog and visual distortion can make familiar ground hard to read once the storm starts.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Storms can interrupt mining, travel, building, farming, and recovery. If you are far from home or carrying important gear, a warning matters. Getting caught in the open is not just dangerous; it can scatter your items and create repeated deaths if you rush back while the storm is still active.</p><p>Learning storms also teaches general base safety. A good storm room improves lighting, supplies, exits, and storage discipline.</p>"
+          "h": "Test the route from your hiding place",
+          "body": "<p>Stand where you plan to wait. Can you reach your food and healing items if a drifter appears in the doorway? A lit, enclosed room can keep outside enemies away, but a drifter can still appear inside if there is enough space. Slabs or loose rocks on the floor won’t reliably prevent this.</p><p>Imagine a bedroom with two doors. Both open onto the same short hallway leading to your supply chest. Block the hallway in your mind. You now have zero clear routes to that chest, even with two doors. Move a portion of food and a poultice into the bedroom before the warning escalates.</p><p>Choose a second path that avoids that hallway. Walk it once in daylight and check where you could turn around if the far end were occupied.</p>"
         },
         {
-          "h": "Practical Uses",
-          "body": "<p>Create a storm room before you need it. Keep it enclosed, lit, supplied, and easy to reach from your main work areas. Store food, healing, spare weapons, blocks, torches, and a backup tool there.</p><p>When a warning appears, stop risky travel unless you are close to safety. If you choose to fight, fight on prepared terrain with clear movement, not in cluttered storage rooms or doorways.</p>"
+          "h": "If a drifter appears beside you",
+          "body": "<p>Use the clear path to make space. Avoid backing into the corner where you stored your spare equipment. If you intend to fight, a narrow approach can limit how many enemies reach you together. Leave room behind you to retreat.</p>"
         },
         {
-          "h": "Strengths",
-          "body": "<p>Temporal storms add tension and can produce useful drops or combat opportunities for prepared players. They also break routine in a way that fits Vintage Story's hostile atmosphere.</p><p>Prepared fighting can be worthwhile if you have armor, weapons, healing, and a safe layout. Early on, survival is usually the better reward.</p>"
+          "h": "Why the bed won’t work",
+          "body": "<p>With the default storm sleep setting you can’t get into bed during a storm. If you’re already asleep, the storm wakes you. Check the world setting before planning around sleep.</p>"
         },
         {
-          "h": "Weaknesses",
-          "body": "<p>The weakness is frustration. Community threads show many new players feel blindsided when enemies appear in places they thought were safe.</p><p>Because the risk is high and the reward is not always necessary, some players choose to reduce or disable storm pressure in world settings. That is a valid preference for homestead-focused runs.</p>"
-        },
-        {
-          "h": "Community Opinions",
-          "body": "<p>Community opinion on temporal storms is divided. Some players love the panic and atmosphere; others view storms as an interruption to the slower survival loop.</p><p>The practical consensus is still clear: do not treat the first storm as a fair duel. Prepare a room, keep supplies, and avoid unnecessary corpse runs.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "list": [
-            "Ignoring storm warnings because the base is nearby.",
-            "Assuming any enclosed hut is fully storm-safe.",
-            "Fighting in storage rooms full of obstacles.",
-            "Running back to a death marker while the storm is still active.",
-            "Keeping no food, healing, or backup weapon in the shelter.",
-            "Choosing risk during the storm without deciding what reward is worth it."
-          ]
-        },
-        {
-          "h": "Recommendations",
-          "body": "<p>For new players, hide first and learn the pattern. Build a dedicated storm room, keep supplies inside, and use the first few storms to understand the danger before trying to farm combat rewards.</p><p>If storms are ruining your enjoyment, adjust world settings. Vintage Story supports different playstyles, and a survival handbook should help you make that choice rather than shame it.</p>"
-        },
-        {
-          "h": "Related Articles",
-          "body": "<p>Storm preparation connects to <a href=\"/survival/temporal-stability\">Temporal Stability</a>, <a href=\"/creatures/drifters\">Drifters</a>, <a href=\"/creatures/weapons\">Weapons</a>, <a href=\"/building/house-building\">House Building</a>, and <a href=\"/getting-started/beginner-mistakes\">Beginner Mistakes</a>.</p>"
+          "h": "Before returning to the mine",
+          "body": "<p>Check the blue gear on the hotbar. Stability can fall quickly during a storm. Counterclockwise rotation signals instability and clockwise rotation means you’re recovering. If the gear keeps turning counterclockwise, check <a href=\"/survival/temporal-stability/\">local temporal stability</a> before descending again.</p>"
         }
       ],
       "related": [
@@ -2850,6 +2863,26 @@
       "sources": [
         "officialWiki",
         "forums"
+      ],
+      "lastUpdated": "2026-12-30",
+      "scope": "Vintage Story 1.22.8 on PC, unmodded. Temporal storms and stability enabled. Sleeping through storms is disabled by default.",
+      "references": [
+        {
+          "url": "https://wiki.vintagestory.at/Temporal_storm",
+          "label": "Storm warnings, visibility, indoor spawns and preparation"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Bed",
+          "label": "Default sleep restriction and forced waking"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Temporal_stability",
+          "label": "Storm effects and blue gear direction"
+        },
+        {
+          "url": "https://www.vintagestory.at/blog.html/news/v1228-vulnerability-patches-r452/",
+          "label": "Stable release 1.22.8"
+        }
       ]
     },
     {

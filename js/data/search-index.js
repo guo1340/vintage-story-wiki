@@ -80,13 +80,13 @@
       "title": "First Day Guide",
       "sub": "Getting Started",
       "href": "/getting-started/first-day-guide",
-      "tags": "Your first day should create momentum: tools, food, fire, shelter, map notes, and a plan for tomorrow. Gather stones and sticks Knapping comes first Make knife and axe Collect food before dusk Mark useful resources Sleep near safety, not beauty"
+      "tags": "Make a knife, find food and pick a camp before dusk. If you find cattails, decide whether you need more room on the walk home or somewhere to store your haul. Knife for grass and reeds Axe for firewood 10 reeds per hand basket 24 reeds per reed chest Start where you find food You reach the pond with a full hotbar Get a fire going before dark If the pond is still out of sight"
     },
     {
       "title": "Common Beginner Mistakes",
       "sub": "Getting Started",
       "href": "/getting-started/beginner-mistakes",
-      "tags": "Most beginner failures come from treating Vintage Story like a fast survival game instead of a seasonal planning game. Plant too late Store food badly Waste early copper Ignore map markers Fight storms unprepared Overbuild before food is stable"
+      "tags": "Already mined copper but still can’t cast a hammer? Count the loose nuggets first. Then check the other places a missing step can stall your camp. Mark surface copper before collecting it 20 loose copper nuggets for a hammer Protect the kiln from rain Keep meal portions sealed You made a pickaxe and ran out of copper You collected every surface bit and lost the deposit Your clay molds still aren’t fired Your stored meals spoil sooner than expected"
     },
     {
       "title": "Early Game Progression",
@@ -344,7 +344,7 @@
       "title": "Temporal Storm Survival Guide",
       "sub": "Guides",
       "href": "/guides/temporal-storms",
-      "tags": "Temporal storms are less about bravery and more about shelter design, spawn control, supplies, and knowing when not to fight. Read storm warnings Prepare a storm room Expect indoor danger Keep food and healing ready Avoid corpse-chain deaths Decide risk before the storm"
+      "tags": "When chat says a storm is approaching, bring supplies within reach. When it says imminent, stay near your fallback spot. Drifters can appear in a lit room. Approaching and imminent are separate warnings Light alone can’t prevent indoor spawns Keep a second route clear Watch the blue gear Read the warning before you set off Test the route from your hiding place If a drifter appears beside you Why the bed won’t work Before returning to the mine"
     },
     {
       "title": "How to Find Ore Fast",
