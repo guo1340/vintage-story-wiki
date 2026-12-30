@@ -20,13 +20,13 @@
       "title": "Crafting",
       "sub": "Category",
       "href": "/crafting",
-      "tags": "Knapping, clay forming, storage, recipes and mechanical power."
+      "tags": "Knapping, clay forming, storage, recipes and mechanical power. Pit kiln loads, bowls, dry grass and sticks."
     },
     {
       "title": "Farming",
       "sub": "Category",
       "href": "/farming",
-      "tags": "Crops, animals, fruit trees, bees, cooking and preservation."
+      "tags": "Crops, animals, fruit trees, bees, cooking and preservation. Rye grain, porridge, chicken feed and sealed crock."
     },
     {
       "title": "Smithing",
@@ -50,7 +50,7 @@
       "title": "Building",
       "sub": "Category",
       "href": "/building",
-      "tags": "Shelter, insulation, lighting, storage, cellars and decorative blocks."
+      "tags": "Shelter, insulation, lighting, storage, cellars and decorative blocks. Cellar dimensions, room size and long walls."
     },
     {
       "title": "World Generation",

@@ -102,13 +102,161 @@
       "id": "crafting",
       "title": "Crafting",
       "icon": "tools",
-      "summary": "Knapping, clay forming, storage, recipes and mechanical power."
+      "summary": "Knapping, clay forming, storage, recipes and mechanical power.",
+      "heading": "Crafting a batch of bowls and planning a workshop",
+      "intro": "The fifth bowl costs another firing. If you have enough clay for five bowls but only one load of kiln supplies, start with four.",
+      "lead": "Shape four bowls from four pieces of clay. Put one in each corner of a pit one block deep, surrounded by full, nonflammable blocks. If a bowl takes the center and blocks the next one, pick it up and aim for a corner again.",
+      "tip": "Each firing takes 10 dry grass and 8 sticks, plus fuel. For five bowls, budget 5 pieces of clay, 20 pieces of dry grass, 16 sticks and fuel for two firings. If the last bowl can wait, make three more before you light the second kiln. All eight cost the same two firings.",
+      "cardNotes": {
+        "knapping": [
+          "Need dry grass for the kiln? Start with a knife. Gather two flints, select the knife blade and chip away the orange outline.",
+          "Preparing a cutting tool"
+        ],
+        "clay-forming": [
+          "If the kiln stops accepting grass, count your layers. Each of the five layers takes two pieces. A single piece won’t go in.",
+          "Troubleshooting pottery"
+        ],
+        "mechanical-power": [
+          "Want to stop one machine while the rest keep running? Fit a transmission on its branch with a clutch beside it.",
+          "Isolating a machine"
+        ],
+        "windmill-power": [
+          "Check the rotor’s wind speed and potential output before adding sails. Even a tall tower cannot produce power in still air.",
+          "Checking the wind"
+        ]
+      },
+      "references": [
+        {
+          "url": "https://wiki.vintagestory.at/Bowl",
+          "label": "Clay cost per bowl"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Pit_kiln",
+          "label": "Corner placement, layers and fuel"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Knapping",
+          "label": "Flint and orange outlines"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Knife",
+          "label": "Gathering dry grass"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Mechanical_power",
+          "label": "Clutch and transmission"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Windmill",
+          "label": "Rotor readings and wind"
+        },
+        {
+          "url": "https://www.vintagestory.at/blog.html/news/v1228-vulnerability-patches-r452/",
+          "label": "Stable release 1.22.8"
+        }
+      ],
+      "scope": "Vintage Story 1.22.8 on PC, unmodded.",
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "farming",
       "title": "Farming",
       "icon": "wheat",
-      "summary": "Crops, animals, fruit trees, bees, cooking and preservation."
+      "summary": "Crops, animals, fruit trees, bees, cooking and preservation.",
+      "heading": "Farming from the field to the cooking pot",
+      "intro": "Set aside chicken feed before you cook. With 14 rye grains, you can put two portions in a small trough and make six servings of plain porridge.",
+      "lead": "Start with an empty trough. Each grain you put in it makes one feed portion. After you spend two, split the remaining 12 evenly between the first two slots of a cooking pot over a firepit. Use six in each slot for a full batch. A stack of 12 in one slot won’t make porridge.",
+      "tip": "Want two servings now and four for later? Fill one crock from the pot and seal it with fat or beeswax. Take the two remaining servings from the pot with bowls. Dipping into the crock would break its seal.",
+      "pageOrder": [
+        "cooking",
+        "food-preservation",
+        "animal-husbandry",
+        "crop-farming",
+        "fruit-trees",
+        "bee-keeping"
+      ],
+      "cardNotes": {
+        "cooking": [
+          "Check the first two ingredient slots if the recipe fails. Start with one grain in each and increase both piles together.",
+          "Porridge for one to six"
+        ],
+        "food-preservation": [
+          "Keep grain in a storage vessel. For cooked meals, decide how many servings you can leave sealed before filling a crock.",
+          "Four servings per crock"
+        ],
+        "animal-husbandry": [
+          "Use a small trough for chickens and a large one for sheep. Empty a trough before switching the type of feed.",
+          "Choosing a trough"
+        ],
+        "crop-farming": [
+          "Check the soil after carrots. If potassium is low, compare the nitrogen available for turnips with the phosphorus available for onions.",
+          "Rotating crops"
+        ],
+        "fruit-trees": [
+          "A cutting can grow on its own or join an existing tree. Look for an open cut on the trunk if you want to graft.",
+          "Planting or grafting"
+        ],
+        "bee-keeping": [
+          "Check the wild hive’s population before waiting for a swarm. Free up a bag slot to carry a populated skep home.",
+          "Bringing bees home"
+        ]
+      },
+      "references": [
+        {
+          "url": "https://wiki.vintagestory.at/Trough",
+          "label": "Feed portions and trough sizes"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Chicken",
+          "label": "Rye for chickens"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Cooking",
+          "label": "Ingredient slots"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Porridge",
+          "label": "Recipe and batch limit"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Crock",
+          "label": "Capacity and seals"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Bowl",
+          "label": "Serving a meal"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Food_preservation",
+          "label": "Grain storage"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Carrot",
+          "label": "Potassium"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Turnip",
+          "label": "Nitrogen"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Onion",
+          "label": "Phosphorus"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Fruit_tree",
+          "label": "Cuttings and grafts"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Beekeeping",
+          "label": "Swarming and transport"
+        },
+        {
+          "url": "https://www.vintagestory.at/blog.html/news/v1228-vulnerability-patches-r452/",
+          "label": "Stable release 1.22.8"
+        }
+      ],
+      "scope": "Vintage Story 1.22.8 on PC, unmodded.",
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "smithing",
@@ -173,7 +321,61 @@
       "id": "building",
       "title": "Building",
       "icon": "home",
-      "summary": "Shelter, insulation, lighting, storage, cellars and decorative blocks."
+      "summary": "Shelter, insulation, lighting, storage, cellars and decorative blocks.",
+      "heading": "Building a house with a working cellar",
+      "intro": "Adding one row can turn a cellar into an ordinary room. Check the inside length, width and height before moving a wall.",
+      "lead": "Take a sealed cellar with a rectangular interior seven blocks long, seven wide and three high. It qualifies because no side exceeds seven. Extend the length to eight and a second rule applies. One side can reach nine if both others stay at seven or less and the interior contains at most 150 blocks.",
+      "tip": "The longer room measures 8 × 7 × 3, or 168 blocks. It misses the limit by 18. Move one side wall inward to make it 8 × 6 × 3. That leaves 144 blocks and keeps the long wall for storage. These examples assume solid full blocks and no gaps.",
+      "cardNotes": {
+        "house-building": [
+          "Measure between the walls. Even a small room can fail the enclosure check if you use a crude door.",
+          "Checking the seal"
+        ],
+        "storage-systems": [
+          "Keep tools on a wall rack and put harvested grain in a storage vessel. Count four tools per rack when planning wall space.",
+          "Fitting out the walls"
+        ],
+        "lighting": [
+          "Leave an oil lamp at the entrance and carry a lantern outside. Rain can put out a torch, but both of these lights keep working.",
+          "Lighting a route in rain"
+        ],
+        "cellars": [
+          "Once the room passes the size check, look for incoming sunlight and compare food storage conditions before digging deeper.",
+          "Reducing spoilage"
+        ]
+      },
+      "references": [
+        {
+          "url": "https://wiki.vintagestory.at/Room",
+          "label": "Room seals, cellar dimensions and sunlight"
+        },
+        {
+          "url": "https://github.com/anegostudios/vsessentialsmod/blob/247069ca97cce21e2677a5b385b69dd7c5c0044a/Systems/RoomRegistry.cs#L587",
+          "label": "Cellar size test in the game code"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Storage",
+          "label": "Wall racks and storage vessels"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Torch",
+          "label": "Rain and torches"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Oil_lamp",
+          "label": "Oil lamps in rain"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Lantern",
+          "label": "Weatherproof portable lighting"
+        },
+        {
+          "url": "https://www.vintagestory.at/blog.html/news/v1228-vulnerability-patches-r452/",
+          "label": "Stable release 1.22.8"
+        }
+      ],
+      "scope": "Vintage Story 1.22.8 on PC, unmodded.",
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "world-generation",
