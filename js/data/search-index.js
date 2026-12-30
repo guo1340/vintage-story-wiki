@@ -392,7 +392,7 @@
       "title": "Upcoming Features in the 1.23 Mechanical Power Preview",
       "sub": "Updates",
       "href": "/updates/upcoming-features",
-      "tags": "Check how a 1.22 windmill design translates to the November 19 preview, including rotor clearance, angled gears and clutches. 1.23.0-pre.1 November 19, 2026 Windmills Clutches"
+      "tags": "Check how a 1.22 windmill design translates to the November 19 preview, including rotor clearance, angled gears and clutches. 1.23.0-pre.1 November 19, 2026 Windmills Clutches Transmission blocks Grinding wheel Angled gears"
     },
     {
       "title": "About Vintage Story Wiki",

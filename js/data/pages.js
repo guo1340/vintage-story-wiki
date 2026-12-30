@@ -3319,16 +3319,20 @@
       ],
       "sections": [
         {
-          "h": "What to check before rebuilding a mill",
-          "body": "<p>The November 19, 2026 preview changes the obstruction test from a square to a radius around the rotor. A roof corner that looked like an obstacle in an earlier version may fall outside the new check. Try the rotor in a test world with the same roof dimensions before tearing down a tower.</p><p>Check which end of the axle you selected. The preview attaches the rotor to the available end you choose.</p>"
+          "h": "Try one drive line before converting the workshop",
+          "body": "<p>Use a temporary world running 1.23.0-pre.1 for this drill. The December 1.22.8 release is a stable client update. Installing it alone will not give you the November preview’s mechanical changes.</p><p>If you want to try your own mill, back up the older world first and test a copy. The developer recommends disabling existing mods for the preview. Take a picture of the gear train before removing any parts.</p>"
         },
         {
-          "h": "What replaces a transmission block?",
-          "body": "<p>In this preview, the clutch engages two angled gears facing each other. Old transmission blocks drop two angled gears when broken. Photograph the old arrangement before dismantling anything and test one clutch with a single load.</p>"
+          "h": "How many clutches can three old transmissions serve?",
+          "body": "<p>In this preview, breaking one legacy transmission returns two angled gears. A clutch connects a pair facing one another. Three old transmissions give you six gears, enough for three such pairs.</p><p>Suppose you spend two of those gears on a separate turn. Four remain, enough for two pairs. The third clutch now needs two more gears. This counts only the angled gears. Keep the clutches themselves on your parts list.</p>"
         },
         {
-          "h": "Does a grinding wheel interrupt power?",
-          "body": "<p>The preview lets power continue along the wheel axle. Place a load beyond the wheel and check whether that load turns. Then reload the test world and inspect the line again. The notes also describe a fix for networks that stayed stopped after a chunk reload. Confirm your server build before using this layout in a shared workshop.</p>"
+          "h": "Start at the rotor if nothing turns",
+          "body": "<p>Check which available end of the axle you selected for the rotor. The preview checks windmill clearance radially. A roof corner inside the old square can sit outside the new check. Try the original roof shape in the test world before cutting it back.</p>"
+        },
+        {
+          "h": "Trace the power past the grinding wheel",
+          "body": "<p>Read the rotation speed in the block information display on the drive side. With the clutch engaged, check again beyond the grinding wheel. Power can pass through its axle in this preview.</p><p>If the input is turning and the next section is still, check the facing gears and test a single load. Repeat after leaving and reloading the chunk. The preview notes mention a fix for networks that stayed stopped after a reload.</p>"
         }
       ],
       "related": [
@@ -3339,13 +3343,26 @@
         {
           "label": "Windmills",
           "href": "/guides/build-a-windmill/"
+        },
+        {
+          "label": "Vintage Story Patch Notes for 1.22.7 and 1.23 Preview",
+          "href": "/updates/patch-notes/"
+        },
+        {
+          "label": "More Vintage Story news on GameWikiHub",
+          "href": "https://gamewikihub.com/news/#vintage-story"
         }
       ],
-      "lastUpdated": "2026-12-17",
-      "releaseSources": [
+      "lastUpdated": "2026-12-30",
+      "scope": "Developer sources for the November 19, 2026 preview. The workshop is a proposed test layout.",
+      "references": [
         {
-          "label": "Tyron · 1.23.0-pre.1 combat preview",
-          "url": "https://www.vintagestory.at/blog.html/news/v1230-pre1-the-combat-nature-and-fancy-physics-update-r450/"
+          "url": "https://www.vintagestory.at/blog.html/news/v1230-pre1-the-combat-nature-and-fancy-physics-update-r450/",
+          "label": "Tyron · mechanical changes and preview precautions"
+        },
+        {
+          "url": "https://www.vintagestory.at/blog.html/news/v1228-vulnerability-patches-r452/",
+          "label": "Tyron · December stable client update"
         }
       ]
     }
