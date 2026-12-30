@@ -808,8 +808,21 @@
   ],
   "infoPages": {
     "about": {
-      "title": "About Vintage Story Wiki",
-      "body": "<p><strong>Vintage Story Wiki</strong> is an unofficial fan-made survival handbook for players who want practical guidance without clutter. It focuses on early survival, farming, smithing, prospecting, world generation, creatures, building and mods.</p><p>This site is not affiliated with, endorsed by, or sponsored by Anego Studios or the Vintage Story team.</p><h3>Editorial approach</h3><p>Pages are written as field notes: direct, practical and focused on what decisions help a player survive longer. Exact values can change between versions, so mechanics-heavy pages include source and update notes.</p><h3>Corrections</h3><p>Use the contact page to report outdated mechanics, missing pages, broken links or source concerns.</p>"
+      "title": "About this survival handbook",
+      "summary": "How GameWikiHub checks Vintage Story guides, how to repeat a winter food estimate and what to include when reporting a mistake.",
+      "lastUpdated": "2026-12-30",
+      "scope": "GameWikiHub editorial process and winter food planner example",
+      "references": [
+        {
+          "label": "Vintage Story developer announcements",
+          "url": "https://www.vintagestory.at/blog.html/news/"
+        },
+        {
+          "label": "Official wiki on freshness and spoilage",
+          "url": "https://wiki.vintagestory.at/Food_preservation"
+        }
+      ],
+      "body": "<p>GameWikiHub publishes this independent fan handbook for Vintage Story players. For the developer’s own wiki, visit the <a href=\"https://wiki.vintagestory.at/\">official Vintage Story Wiki</a>.</p> <h3>How we check a guide</h3> <p>We use developer announcements to check which version introduced a change and community documentation to check individual mechanics. AI tools help draft summaries and flag claims for review. When comparing a guide with your game, check the version, world settings and mods first.</p> <h3>Try a winter food estimate</h3> <p>Open the <a href=\"/guides/survive-winter/#winter-planner\">winter food calculator</a>. Suppose one player plans for three days at 1,000 satiety per day. This is a sample budget. Use your own estimate when planning a trip.</p> <p>Give batch A 2,000 satiety and one usable day. Give batch B 1,000 satiety and three usable days. Set both fields for batch C to zero.</p> <p>The pantry holds 3,000 satiety. The planner allocates 1,000 from A today and 1,000 from B tomorrow. That leaves 1,000 from A at risk and a shortfall of 1,000 on day three.</p> <p>Now give A two usable days. The planner can use A for both days and save B for the third. The shortfall disappears without adding any food. The calculator uses the cutoffs you enter. Food in the game can lose nutritional value gradually as it spoils.</p> <h3>Report a discrepancy</h3> <p>Use the <a href=\"/contact/\">contact page</a> to send the guide link, your version and the step that differed. For a calculator issue, include each batch’s satiety and usable days, the result you expected and the result you saw.</p>"
     },
     "privacy-policy": {
       "title": "Privacy Policy",
