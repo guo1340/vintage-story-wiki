@@ -8,7 +8,7 @@
       "title": "Getting Started",
       "sub": "Category",
       "href": "/getting-started",
-      "tags": "First-day priorities, beginner mistakes, early ages and survival order."
+      "tags": "First-day priorities, beginner mistakes, early ages and survival order. Bone handles, first fire, firestarter sticks."
     },
     {
       "title": "Survival",
@@ -38,7 +38,7 @@
       "title": "Exploration",
       "sub": "Category",
       "href": "/exploration",
-      "tags": "Biomes, traders, ruins, caves, prospecting and temporal danger."
+      "tags": "Biomes, traders, ruins, caves, prospecting and temporal danger. Trader lots, rusty gears, return climb."
     },
     {
       "title": "Creatures",
@@ -62,7 +62,7 @@
       "title": "Guides",
       "sub": "Category",
       "href": "/guides",
-      "tags": "High-value survival tutorials for winter, ores, windmills and progression."
+      "tags": "High-value survival tutorials for winter, ores, windmills and progression. Sail budget, wooden rotor, copper tools and storms."
     },
     {
       "title": "Updates",

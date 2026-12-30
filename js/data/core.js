@@ -40,7 +40,73 @@
       "id": "getting-started",
       "title": "Getting Started",
       "icon": "compass",
-      "summary": "First-day priorities, beginner mistakes, early ages and survival order."
+      "summary": "First-day priorities, beginner mistakes, early ages and survival order.",
+      "heading": "Getting started with tools and a first fire",
+      "intro": "Save two sticks for a firestarter before making extra handles. If sticks are scarce, check which tools you can finish with a bone instead.",
+      "lead": "Suppose you have three sticks, a regular bone and two knapped heads, one for a knife and one for an axe. Small bones and fish bones won’t work as handles. Using sticks on both heads leaves just one stick. Fit the bone to the knife blade and a stick to the axe head. Now you have both tools and the two sticks you need.",
+      "tip": "Cut dry grass with the knife. Use one piece with those two sticks to craft the firestarter. Save separate grass for the firepit. Split a log with the axe, place dry grass on a solid block and add four pieces of firewood. Keep extra fuel for cooking.",
+      "cardNotes": {
+        "first-day-guide": [
+          "Check the ground for flint and the branches for sticks. Choose a place to spend the night while there’s still time to fetch anything missing.",
+          "Before dusk"
+        ],
+        "survival-priorities": [
+          "A stone knife lets you gather dry grass. An axe lets you split logs. Check your supplies before deciding which head to knap first.",
+          "Choosing the next tool"
+        ],
+        "beginner-mistakes": [
+          "If you find copper bits before you can mine, mark the spot before collecting them. The marker gives you a place to try when you have a pickaxe.",
+          "Remembering a find"
+        ],
+        "early-game-progression": [
+          "Count loose nuggets separately from ore chunks. A hammer turns chunks into nuggets, so plan for a hammer alongside your first pickaxe.",
+          "Preparing for copper"
+        ]
+      },
+      "references": [
+        {
+          "url": "https://wiki.vintagestory.at/Knapping",
+          "label": "Flint, stick handles and bone handles"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Firestarter",
+          "label": "Two sticks and dry grass"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Knife",
+          "label": "Cutting grass"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Bone",
+          "label": "Which bones work as handles"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Firepit",
+          "label": "Firepit construction and fuel"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Firewood",
+          "label": "Splitting logs"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Foraging",
+          "label": "Sticks and basic tools"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Mining",
+          "label": "Copper bits, pickaxe and hammer"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Worldmap",
+          "label": "Saving a location"
+        },
+        {
+          "url": "https://www.vintagestory.at/blog.html/news/v1228-vulnerability-patches-r452/",
+          "label": "Stable release 1.22.8"
+        }
+      ],
+      "scope": "Vintage Story 1.22.8 on PC, unmodded. World map enabled.",
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "survival",
@@ -309,7 +375,76 @@
       "id": "exploration",
       "title": "Exploration",
       "icon": "map",
-      "summary": "Biomes, traders, ruins, caves, prospecting and temporal danger."
+      "summary": "Biomes, traders, ruins, caves, prospecting and temporal danger.",
+      "heading": "Exploration routes for trading, ruins and ore",
+      "intro": "Before carrying goods back to a trader, count how many complete lots you can sell. Leave anything that would need another buyer at home.",
+      "lead": "Suppose a trader offers two rusty gears for every six items. You have 17 eligible items, the trader can buy three lots and has only three gears. You could make two lots of six with five items left over. But a sale of both lots costs the trader four gears.",
+      "tip": "If you’re only selling, bring six items and collect two gears. Four gears in the trader’s purse would let you bring 12 instead. Mark the outpost on your map and check the offer again when you arrive. A delivery can change the stock.",
+      "pageOrder": [
+        "traders",
+        "ruins-lore",
+        "biomes",
+        "prospecting",
+        "cave-exploration"
+      ],
+      "cardNotes": {
+        "traders": [
+          "If the offer has a red cross, it’s out of stock. Otherwise check whether buying something you need would let you sell more in the same trade.",
+          "Reading the trade window"
+        ],
+        "ruins-lore": [
+          "Look above the floor for cracked vessels. For a chance at a written fragment, bring bony soil home to pan.",
+          "Searching a ruin"
+        ],
+        "biomes": [
+          "Press C to check the temperature where you stand. Compare rainfall and local rock separately before choosing a camp.",
+          "Reading the landscape"
+        ],
+        "prospecting": [
+          "Compare density readings before choosing a dig site. Switch to node search to check the rock close to you.",
+          "Regional and local readings"
+        ],
+        "cave-exploration": [
+          "Mark the branch that leads back to daylight. At a drop, test the climb back up while you still have light and ladders to spare.",
+          "Planning the return climb"
+        ]
+      },
+      "references": [
+        {
+          "url": "https://wiki.vintagestory.at/Trader",
+          "label": "Full lots, stock and gear balances"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Worldmap",
+          "label": "Map waypoints"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Ruins",
+          "label": "Vessels and bony soil"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Temperature",
+          "label": "Character screen"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/World_generation",
+          "label": "Regional conditions"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Prospecting_pick",
+          "label": "Density and node search"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Mining",
+          "label": "Light and ladders underground"
+        },
+        {
+          "url": "https://www.vintagestory.at/blog.html/news/v1228-vulnerability-patches-r452/",
+          "label": "Stable release 1.22.8"
+        }
+      ],
+      "scope": "Vintage Story 1.22.8 on PC, unmodded. Default keys with the map and node search enabled. Example prices are hypothetical.",
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "creatures",
@@ -425,7 +560,81 @@
       "id": "guides",
       "title": "Guides",
       "icon": "book",
-      "summary": "High-value survival tutorials for winter, ores, windmills and progression."
+      "summary": "High-value survival tutorials for winter, ores, windmills and progression.",
+      "heading": "Survival guides for winter, mining and windmills",
+      "intro": "Planning a windmill upgrade? Count complete sets of sails before hauling supplies up the tower. One missing piece of linen can stop the second set.",
+      "lead": "Suppose you have a normal wooden rotor and no sails yet. A set of four sails takes four support beams, six sticks and four linen. Start with 10 beams, 15 sticks and seven linen. After one set you have six beams, nine sticks and three linen left.",
+      "tip": "Bring one more linen to finish the second set. You’ll have eight sails, two spare beams and three spare sticks. Before fitting the second set, check the roof and ground again. The blades need one more block of clearance.",
+      "pageOrder": [
+        "build-a-windmill",
+        "survive-winter",
+        "temporal-storms",
+        "copper-guide",
+        "find-ore-fast",
+        "iron-guide"
+      ],
+      "cardNotes": {
+        "build-a-windmill": [
+          "Trace the path of the sails before extending the roof. A collision with a solid block can knock the sails off.",
+          "Checking the sweep"
+        ],
+        "survive-winter": [
+          "Enter your party size and estimated daily satiety needs. Compare the day supplies run short with the date you expect fresh food.",
+          "Using the food planner"
+        ],
+        "temporal-storms": [
+          "Use the first chat warning to get supplies within reach. If the message says the storm is imminent, skip the trip back to the mine.",
+          "Acting on storm warnings"
+        ],
+        "copper-guide": [
+          "Save 40 loose copper nuggets for a pickaxe and a hammer. Leave ore chunks out of that count until you have a hammer to crush them.",
+          "Funding the first tools"
+        ],
+        "find-ore-fast": [
+          "Mark loose ore bits for the deposit beneath them. For deeper targets, compare several density readings before digging.",
+          "Finding a deposit"
+        ],
+        "iron-guide": [
+          "Check your workshop before hauling iron home. A bloomery makes blooms, and working one by hand requires a bronze or better anvil.",
+          "Moving beyond the crucible"
+        ]
+      },
+      "references": [
+        {
+          "url": "https://wiki.vintagestory.at/Windmill",
+          "label": "Sail recipes and clearance"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Satiety",
+          "label": "Hunger and satiety use"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Food_preservation",
+          "label": "Keeping food fresh"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Temporal_storm",
+          "label": "The two warnings"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Mining",
+          "label": "Copper tools, surface bits and chunks"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Prospecting_pick",
+          "label": "Comparing ore readings"
+        },
+        {
+          "url": "https://wiki.vintagestory.at/Iron",
+          "label": "Bloomery and anvil requirements"
+        },
+        {
+          "url": "https://www.vintagestory.at/blog.html/news/v1228-vulnerability-patches-r452/",
+          "label": "Stable release 1.22.8"
+        }
+      ],
+      "scope": "Vintage Story 1.22.8 on PC, unmodded. Normal windmill and storms enabled.",
+      "lastUpdated": "2026-12-30"
     },
     {
       "id": "updates",
