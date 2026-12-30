@@ -135,7 +135,7 @@
     return `<div class="age-strip">${ageLabels.map((a, i) => `<div><span>${esc(a)}</span><b>${['flint', 'ore', 'alloy', 'bloom', 'cementation'][i]}</b></div>`).join('')}</div>`;
   }
   function renderHome() {
-    const featured = ['first-day-guide', 'prospecting', 'survive-winter', 'cellars', 'steel-production', 'crop-farming', 'temporal-storms', 'best-mods'].map((id) => D.pages.find((p) => p.id === id)).filter(Boolean);
+    const featured = ['first-day-guide', 'prospecting', 'survive-winter', 'cellars', 'steel-production', 'crop-farming', 'animal-husbandry', 'temporal-storms', 'best-mods'].map((id) => D.pages.find((p) => p.id === id)).filter(Boolean);
     const questions = {
       'first-day-guide': 'What do you need before nightfall?',
       prospecting: 'Where should you take your next reading?',
@@ -143,6 +143,7 @@
       cellars: 'How can you test a storage room?',
       'steel-production': 'What goes inside the coffin and what fuels the fires?',
       'crop-farming': 'What should you plant next?',
+      'animal-husbandry': 'How much rye should you save for chickens and sheep?',
       'temporal-storms': 'Where will you wait out the storm?',
       'best-mods': 'Would you prefer a quest list or help finding a waypoint?'
     };
