@@ -685,6 +685,8 @@ code { background: rgba(24,16,11,.12); border: 1px solid rgba(70,48,29,.25); col
 .infobox dd { margin: 0; color: var(--ink); }
 
 .ad-slot {
+  width: 100%;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -695,11 +697,13 @@ code { background: rgba(24,16,11,.12); border: 1px solid rgba(70,48,29,.25); col
   border: 1px dashed rgba(225,210,174,.32);
   background: rgba(20, 15, 11, .54);
 }
+/* Give each unit a measurable width and room to grow after the initial request. */
+.ad-slot > ins.adsbygoogle { width: 100%; flex: none; }
 .ad-label { color: var(--muted); font-size: 10px; text-transform: uppercase; letter-spacing: 1.8px; }
-.ad-banner { min-height: 90px; max-height: 90px; overflow: hidden; }
-.ad-rectangle { min-height: 250px; max-height: 250px; overflow: hidden; }
-.ad-half-page { min-height: 600px; max-height: 600px; overflow: hidden; }
-.ad-in-article { min-height: 280px; max-height: 280px; overflow: hidden; }
+.ad-banner { min-height: 90px; }
+.ad-rectangle { min-height: 250px; }
+.ad-half-page { min-height: 600px; }
+.ad-in-article { min-height: 280px; }
 
 footer.site {
   border-top: 1px solid rgba(184,115,51,.86);
