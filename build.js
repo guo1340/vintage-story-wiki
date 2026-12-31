@@ -111,7 +111,12 @@ function buildPage(template, route) {
   if (winter) {
     html = html.replace('</head>', '  <link rel="stylesheet" href="/css/winter-food.css" />\n    <script defer src="/js/winter-food.js"></script>\n  </head>');
   }
-  if (M.routeInfo(route).kind === 'info' || winter || route === '/smithing') {
+  const info = M.routeInfo(route);
+  const field = info.kind === 'category' ? info.category.example : info.page?.example;
+  if (field) {
+    html = html.replace('</head>', '  <link rel="stylesheet" href="/css/field-examples.css" />\n  </head>');
+  }
+  if (info.kind === 'info' || winter || route === '/smithing' || field) {
     html = html.replace(/\s*<script\b[^>]*\bsrc="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js[^"]*"[^>]*><\/script>/g, '');
   }
   html = html.replace(/<!-- vsw:head -->[\s\S]*?<!-- \/vsw:head -->/, '<!-- vsw:head -->\n' + headBlock(route) + '\n    <!-- /vsw:head -->');

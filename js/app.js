@@ -19,7 +19,11 @@
   const ageLabels = ['Stone', 'Copper', 'Bronze', 'Iron', 'Steel'];
 
   function adSlot(kind) {
-    if (D.infoPages[route().split('/')[1]] || C.winterPlanner || route() === '/smithing') return '';
+    // Keep the home feature break and the separate end-of-article slot.
+    if (kind === 'banner' && route() !== '/') return '';
+    const [, cat, slug] = route().split('/');
+    const record = slug ? page(cat, slug) : category(cat);
+    if (D.infoPages[cat] || C.winterPlanner || route() === '/smithing' || record?.example) return '';
     const banner = kind === 'banner';
     return `<div class="ad-slot ad-${esc(kind)}" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;${banner ? 'width:100%;height:90px;' : ''}" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453" ${banner ? '' : 'data-ad-format="auto"'} data-full-width-responsive="true"></ins></div>`;
   }
@@ -164,6 +168,18 @@
       </section>
       ${adSlot('banner')}<section class="manual-layout"><div class="manual-grid">${D.categories.map((c, i) => `<a class="manual-card" href="/${esc(c.id)}"><span class="stamp">${String(i + 1).padStart(2, "0")}</span><h3>${esc(c.title)}</h3><p>${esc(c.summary)}</p><small>Browse guides</small></a>`).join('')}</div><aside class="workbench-panel"><div class="journal-title">Pinned Field Notes</div>${featured.map((p) => `<a class="field-link" href="/${esc(p.category)}/${esc(p.id)}"><b>${esc(p.title)}</b><span>${esc(questions[p.id])}</span></a>`).join('')}</aside></section>${adSlot('in-article')}`;
   }
+  function fieldExample(example) {
+    if (!example) return '';
+    const rows = example.rows.map(([label, note], i) => {
+      const pit = example === category('crafting')?.example;
+      const cellar = example === category('building')?.example;
+      const squares = (count, filled) => '<span aria-hidden="true" class="plan ' + (pit ? 'pit' : 'cellar') + '">' +
+        Array.from({ length: count }, (_, n) => n < filled ? '<i></i>' : '<i class="empty"></i>').join('') + '</span>';
+      const diagram = pit ? squares(4, i ? 1 : 4) : cellar ? squares(i ? 48 : 64, i ? 48 : 64) : '';
+      return '<div><dt>' + esc(label) + '</dt><dd>' + diagram + esc(note) + '</dd></div>';
+    }).join('');
+    return '<section class="field-example"><h2>' + esc(example.title) + '</h2><dl>' + rows + '</dl><p>' + esc(example.end) + '</p></section>';
+  }
   function renderCategory(id) {
     const c = category(id);
     if (!c) return render404(id);
@@ -187,14 +203,14 @@
         <li><strong>At the forge</strong> · Put five ingots aside for each half. Keep one powdered borax ready to weld them. The seven charcoal above cover only the bloomery.</li>
       </ol>
       <p>If you have four finished ingots instead of three, a single full firing gets you to ten. Check the chest before you spend bricks on a second furnace. These counts assume no metal lost while smithing.</p>` : '';
-    const notes = [c.lead, c.tip].filter(Boolean).map(line => `<p>${esc(line)}</p>`).join('') + ledger;
+    const notes = [c.lead, c.tip].filter(Boolean).map(line => `<p>${esc(line)}</p>`).join('') + ledger + fieldExample(c.example);
     main.innerHTML = `${adSlot('banner')}<section class="category-ledger"><span class="kicker">Field section</span><h1>${esc(c.heading || c.title)}</h1><p>${esc(c.intro || c.summary)}</p>${notes}</section><section class="manual-grid wide">${cards.map((p, i) => `<a class="manual-card" href="/${esc(p.category)}/${esc(p.id)}"><span class="stamp">${esc(c.title.slice(0, 3).toUpperCase())}-${String(i + 1).padStart(2, '0')}</span><h3>${esc(p.title)}</h3><p>${esc(p.summary)}</p><small>${esc(p.keyInfo.slice(0, 2).join(' / '))}</small></a>`).join('')}</section>${c.references?.length ? `<div class="category-ledger">${sourceNotes(c)}</div>` : ''}${adSlot('in-article')}`;
   }
   function renderDetail(cat, id) {
     const c = category(cat);
     const p = page(cat, id);
     if (!c || !p) return render404(cat + '/' + id);
-    main.innerHTML = `${adSlot('banner')}<article class="ledger-page"><header class="ledger-head"><div><div class="breadcrumb"><a href="/${esc(c.id)}">${esc(c.title)}</a> / ${esc(p.title)}</div><h1>${esc(p.title)}</h1><p>${esc(p.summary)}</p></div></header><div class="ledger-layout"><div>${C.winterPlanner || ''}${sectionsHTML(p.sections, p.references?.length)}${C.winterPlanner || p.references?.length ? '' : relatedBlock(p)}${sourceNotes(p)}</div><aside class="article-rail"><div class="toolrack"><b>Key Information</b>${p.keyInfo.map((x) => `<span>${esc(x)}</span>`).join('')}</div><div class="inspection-card"><b>Workbench Tags</b><a href="/${esc(c.id)}">${esc(c.title)}</a>${relatedPages(p, 5).map((x) => `<a href="${esc(x.href)}">${esc(x.label)}</a>`).join('')}</div></aside></div></article>${adSlot('in-article')}`;
+    main.innerHTML = `${adSlot('banner')}<article class="ledger-page"><header class="ledger-head"><div><div class="breadcrumb"><a href="/${esc(c.id)}">${esc(c.title)}</a> / ${esc(p.title)}</div><h1>${esc(p.title)}</h1><p>${esc(p.summary)}</p></div></header><div class="ledger-layout"><div>${C.winterPlanner || ''}${sectionsHTML(p.sections, p.references?.length)}${C.winterPlanner || p.references?.length ? '' : relatedBlock(p)}${fieldExample(p.example)}${sourceNotes(p)}</div><aside class="article-rail"><div class="toolrack"><b>Key Information</b>${p.keyInfo.map((x) => `<span>${esc(x)}</span>`).join('')}</div><div class="inspection-card"><b>Workbench Tags</b><a href="/${esc(c.id)}">${esc(c.title)}</a>${relatedPages(p, 5).map((x) => `<a href="${esc(x.href)}">${esc(x.label)}</a>`).join('')}</div></aside></div></article>${adSlot('in-article')}`;
   }
   function renderInfo(slug) {
     const p = D.infoPages[slug];

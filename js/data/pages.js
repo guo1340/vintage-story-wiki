@@ -1824,7 +1824,7 @@
         "officialWiki",
         "officialSite"
       ],
-      "lastUpdated": "2026-12-21",
+      "lastUpdated": "2026-12-31",
       "scope": "Light location spoilers. Ruins reference for 1.21.6 and trader reference for 1.21.5. Finds vary by generated site.",
       "references": [
         {
@@ -1835,7 +1835,25 @@
           "label": "Vintage Story Wiki — Trader",
           "url": "https://wiki.vintagestory.at/Trader"
         }
-      ]
+      ],
+      "example": {
+        "title": "A field note from a shoreline ruin",
+        "rows": [
+          [
+            "Observation",
+            "A cracked vessel sits above the doorway. Two lines of stone run into the shallows. A patch of bony soil lies outside the west wall."
+          ],
+          [
+            "Interpretation",
+            "I may be looking at the remains of an upper floor. The stones might mark a larger footprint. I haven’t found a stair or a basement."
+          ],
+          [
+            "Return visit",
+            "Inspect the wall from higher ground, then follow each line of stone to its end. Keep the soil from the west wall separate when panning."
+          ]
+        ],
+        "end": "In this example, finding a written fragment would give you a text and a findspot. You would still need evidence to name the building or say who lived there."
+      }
     },
     {
       "category": "exploration",

@@ -106,7 +106,25 @@
         }
       ],
       "scope": "Vintage Story 1.22.8 on PC, unmodded. World map enabled.",
-      "lastUpdated": "2026-12-30"
+      "lastUpdated": "2026-12-31",
+      "example": {
+        "title": "What if the only bone is a fish bone?",
+        "rows": [
+          [
+            "Two sticks in reserve",
+            "Put the pair in a separate slot for the firestarter. That leaves one usable handle for two heads."
+          ],
+          [
+            "Plenty of logs, no grass",
+            "Finish the knife. Cut grass for the starter and firepit. Find one more stick before you try to split the logs."
+          ],
+          [
+            "Grass ready, no firewood",
+            "Finish the axe. Split a log, build the firepit and leave the knife blade unfinished until you find a handle."
+          ]
+        ],
+        "end": "Without a usable bone, both handles and the starter together take four sticks. Picking a tool first only changes which job you can do while looking for the fourth stick."
+      }
     },
     {
       "id": "survival",
@@ -162,7 +180,25 @@
           "url": "https://wiki.vintagestory.at/Weather"
         }
       ],
-      "lastUpdated": "2026-12-24"
+      "lastUpdated": "2026-12-31",
+      "example": {
+        "title": "Still shivering under cover?",
+        "rows": [
+          [
+            "Get out of the rain",
+            "Swimming leaves you fully wet. Stand under solid blocks so the rain can’t keep soaking you."
+          ],
+          [
+            "Check your heat source",
+            "A torch lights the room but won’t warm you. Move close to the burning firepit to dry faster."
+          ],
+          [
+            "Reassess the trip",
+            "Watch for shivering as you warm up. A higher air temperature alone tells you little about how wet you still are."
+          ]
+        ],
+        "end": "For a second crossing, look for a dry route first. Swimming again would undo the drying time you just spent by the fire."
+      }
     },
     {
       "id": "crafting",
@@ -222,7 +258,21 @@
         }
       ],
       "scope": "Vintage Story 1.22.8 on PC, unmodded.",
-      "lastUpdated": "2026-12-30"
+      "lastUpdated": "2026-12-31",
+      "example": {
+        "title": "Two firings seen from above",
+        "rows": [
+          [
+            "First pit · four bowls",
+            "Fill all four corners. Set out 10 dry grass and 8 sticks, then add the fuel for this pit."
+          ],
+          [
+            "Second pit · one bowl",
+            "Place the last bowl in a corner. You still need 10 dry grass and 8 sticks. Reserve a separate stack of fuel for this pit."
+          ]
+        ],
+        "end": "The empty corners are spare capacity. If you can wait for three more bowls, fill them before adding grass. Check the ignition prompt after adding fuel and shelter both pits from rain with a nonflammable roof."
+      }
     },
     {
       "id": "farming",
@@ -322,7 +372,25 @@
         }
       ],
       "scope": "Vintage Story 1.22.8 on PC, unmodded.",
-      "lastUpdated": "2026-12-30"
+      "lastUpdated": "2026-12-31",
+      "example": {
+        "title": "Would one more portion of feed cost you a meal?",
+        "rows": [
+          [
+            "13 grains, 2 for chickens",
+            "Eleven remain. Put five in each of the first two pot slots. You have five meals and one grain to spare."
+          ],
+          [
+            "13 grains, 3 for chickens",
+            "The spare grain goes to the trough. The same two stacks of five still fit in the pot."
+          ],
+          [
+            "13 grains, 4 for chickens",
+            "Nine remain. Cook two stacks of four. All four servings fit in one crock, leaving one loose grain."
+          ]
+        ],
+        "end": "Count bowls before sealing the crock. If you want four servings stored and one for now, stop at three feed portions."
+      }
     },
     {
       "id": "smithing",
@@ -444,7 +512,25 @@
         }
       ],
       "scope": "Vintage Story 1.22.8 on PC, unmodded. Default keys with the map and node search enabled. Example prices are hypothetical.",
-      "lastUpdated": "2026-12-30"
+      "lastUpdated": "2026-12-31",
+      "example": {
+        "title": "At the outpost with all 17 items",
+        "rows": [
+          [
+            "3 gears, 3 lots wanted",
+            "Sell 6 for 2 gears. Take 11 items home, including a whole lot the trader can’t afford."
+          ],
+          [
+            "4 gears, 3 lots wanted",
+            "Sell 12 for 4 gears. The 5 left in your pack fall one item short of a third lot."
+          ],
+          [
+            "6 gears, 1 lot wanted",
+            "Sell 6 for 2 gears. You still carry 11 back because this buyer only wants a single lot."
+          ]
+        ],
+        "end": "Before collecting item 18, check both limits again. To empty your pack in one sale at this price, the buyer would need to want three lots and have six gears."
+      }
     },
     {
       "id": "creatures",
@@ -498,7 +584,25 @@
           "label": "Recovery per poultice"
         }
       ],
-      "lastUpdated": "2026-12-30"
+      "lastUpdated": "2026-12-31",
+      "example": {
+        "title": "Trace a gap without opening the gate",
+        "rows": [
+          [
+            "Pond corner",
+            "Imagine two dry plants beside the water and an intact row by the gate. Break a dry plant to recover a seed."
+          ],
+          [
+            "Fence line",
+            "Start at the pond and follow the fence back to dry ground. Look for a stretch a hare could jump from the water, even if every fence piece is in place."
+          ],
+          [
+            "Next planting",
+            "Move the suspect stretch inland. Replant a small patch there and leave the rest of the seed in reserve."
+          ]
+        ],
+        "end": "Mark fresh damage on a sketch of the plot. If it moves to another edge, inspect that approach before rebuilding the gate. The pattern alone can’t prove where a hare crossed."
+      }
     },
     {
       "id": "building",
@@ -558,7 +662,21 @@
         }
       ],
       "scope": "Vintage Story 1.22.8 on PC, unmodded.",
-      "lastUpdated": "2026-12-30"
+      "lastUpdated": "2026-12-31",
+      "example": {
+        "title": "Does the smaller cellar always qualify?",
+        "rows": [
+          [
+            "8 × 8 floor, 2 high",
+            "64 blocks per layer × 2 layers = 128. Both floor dimensions exceed seven, so this square fails even though it uses less than 150 blocks."
+          ],
+          [
+            "8 × 6 floor, 3 high",
+            "48 blocks per layer × 3 layers = 144. Only one dimension exceeds seven, so the taller, narrower space qualifies."
+          ]
+        ],
+        "end": "Sketch the interior on the ground before you dig. On an eight-block run, mark off six rows for a three-high cellar. A seventh row would add 24 blocks and take it over the limit."
+      }
     },
     {
       "id": "world-generation",
@@ -602,7 +720,21 @@
           "url": "https://wiki.vintagestory.at/Server_commands"
         }
       ],
-      "lastUpdated": "2026-12-24"
+      "lastUpdated": "2026-12-31",
+      "example": {
+        "title": "Two ways to change the next world",
+        "rows": [
+          [
+            "Warm start, 9-day months",
+            "Choose Warm for a warmer spawn area. Three months still pass in 27 days, so your building schedule stays tight."
+          ],
+          [
+            "Temperate start, 12-day months",
+            "Choose Temperate and allow 36 days for the same span. You also need supplies for nine extra days over any three winter months."
+          ]
+        ],
+        "end": "To isolate the effect of climate, first compare Warm and Temperate with nine days on both worlds. Then try longer months on the one you prefer. Calendar days alone won’t tell you the date of the first frost."
+      }
     },
     {
       "id": "guides",
@@ -682,7 +814,25 @@
         }
       ],
       "scope": "Vintage Story 1.22.8 on PC, unmodded. Normal windmill and storms enabled.",
-      "lastUpdated": "2026-12-30"
+      "lastUpdated": "2026-12-31",
+      "example": {
+        "title": "Check the second set before climbing",
+        "rows": [
+          [
+            "Tower chest",
+            "A second mill has 8 support beams, 11 sticks and 10 linen. You can cover two sets with beams and linen."
+          ],
+          [
+            "After four sails",
+            "Subtract 4 beams, 6 sticks and 4 linen. The chest now holds 4 beams, 5 sticks and 6 linen."
+          ],
+          [
+            "One stick later",
+            "Complete the second set with the last 4 beams, all 6 sticks and 4 linen. Only 2 linen remain."
+          ]
+        ],
+        "end": "If the roof blocks the longer sails, leave the second set in the chest. Extra cloth won’t solve a clearance problem."
+      }
     },
     {
       "id": "updates",
@@ -692,7 +842,7 @@
       "heading": "Which Vintage Story update do you need?",
       "intro": "On a 1.22.7 server, you can update your client to stable 1.22.8 before the server changes. The developer confirms these two builds can connect.",
       "lead": "Suppose your group meets tonight. One player wants the December client fix and another wants to test new windmill parts. The first can install 1.22.8 and join the existing 1.22.7 server. Check your mods separately. The developer’s network compatibility statement covers the game versions.",
-      "tip": "For the windmill experiment, use a separate test world on 1.23.0-pre.1. Try attaching the rotor to the other available end of an axle. That placement change appeared in a November preview, even though the December stable update came later.",
+      "tip": "The option to choose which available axle end takes the rotor appeared in November’s 1.23.0-pre.1 preview. The December 1.22.8 patch came later but belongs to the older stable branch.",
       "pageOrder": [
         "patch-notes",
         "upcoming-features"
@@ -707,7 +857,7 @@
           "Mechanical power"
         ]
       },
-      "scope": "Selected developer announcements through December 21, 2026. The preview and stable builds follow different release tracks.",
+      "scope": "Selected developer announcements checked December 31, 2026. The preview and stable builds follow different release tracks.",
       "references": [
         {
           "url": "https://www.vintagestory.at/blog.html/news/v1228-vulnerability-patches-r452/",
@@ -720,9 +870,31 @@
         {
           "url": "https://www.vintagestory.at/blog.html/news/v1230-pre1-the-combat-nature-and-fancy-physics-update-r450/",
           "label": "Tyron · 1.23.0-pre.1 preview"
+        },
+        {
+          "url": "https://www.vintagestory.at/blog.html/news/v1230-rc1-the-fighting-fauna-and-fancy-physics-facelift-r451/",
+          "label": "Tyron · 1.23.0-rc.1 additions and backup advice"
         }
       ],
-      "lastUpdated": "2026-12-30"
+      "lastUpdated": "2026-12-31",
+      "example": {
+        "title": "Which save should you open?",
+        "rows": [
+          [
+            "Joining a friend",
+            "For a 1.22.7 host and a 1.22.8 client, keep the existing server world in place. Compare the mod lists if joining still fails."
+          ],
+          [
+            "Trying the metal brake",
+            "The 1.23.0-rc.1 notes list a metal brake. Try it on a fresh test world. The release candidate is still a test build."
+          ],
+          [
+            "Keeping a long-running world",
+            "Make a separate backup before experimenting. For the cautious route, wait for stable 1.23 before moving the shared world."
+          ]
+        ],
+        "end": "Write the exact build beside each save. A report that says “the brake is missing on 1.22.8” describes a different test from one on 1.23.0-rc.1."
+      }
     },
     {
       "id": "mods",
