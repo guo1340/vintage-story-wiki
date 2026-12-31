@@ -149,3 +149,99 @@ function run() {
   console.log('Static prerender complete: ' + allRoutes.length + ' HTML files generated.');
 }
 run();
+
+// Include hand-picked next steps in the static article, even without JavaScript.
+function addFurtherReading() {
+  const links = {
+    "crafting/windmill-power/index.html": [
+      [
+        "https://vintage-story.gamewikihub.com/crafting/mechanical-power/",
+        "Check mechanical power requirements"
+      ]
+    ],
+    "creatures/weapons/index.html": [
+      [
+        "https://gamewikihub.com/news/vintage-story-combat-preview/",
+        "Read the Vintage Story 1.23 melee preview"
+      ],
+      [
+        "https://vintage-story.gamewikihub.com/smithing/armor/",
+        "Compare iron armor costs by piece"
+      ]
+    ],
+    "exploration/biomes/index.html": [
+      [
+        "https://vintage-story.gamewikihub.com/exploration/ruins-lore/",
+        "Explore ruins and lore"
+      ]
+    ],
+    "exploration/cave-exploration/index.html": [
+      [
+        "https://vintage-story.gamewikihub.com/building/lighting/",
+        "Light a mine and workshop"
+      ]
+    ],
+    "exploration/prospecting/index.html": [
+      [
+        "https://vintage-story.gamewikihub.com/guides/find-ore-fast/",
+        "Narrow a deep ore search"
+      ]
+    ],
+    "farming/fruit-trees/index.html": [
+      [
+        "https://vintage-story.gamewikihub.com/farming/bee-keeping/",
+        "Start keeping bees"
+      ]
+    ],
+    "getting-started/index.html": [
+      [
+        "https://vintage-story.gamewikihub.com/",
+        "Browse all Vintage Story guides"
+      ]
+    ],
+    "guides/build-a-windmill/index.html": [
+      [
+        "https://vintage-story.gamewikihub.com/updates/upcoming-features/",
+        "Check the Vintage Story 1.23 windmill preview"
+      ]
+    ],
+    "guides/find-ore-fast/index.html": [
+      [
+        "https://vintage-story.gamewikihub.com/world-generation/ore-abundance/",
+        "Understand world ore abundance settings"
+      ]
+    ],
+    "guides/survive-winter/index.html": [
+      [
+        "https://vintage-story.gamewikihub.com/about/",
+        "How this guide checks winter food estimates"
+      ]
+    ],
+    "mods/qol-mods/index.html": [
+      [
+        "https://vintage-story.gamewikihub.com/mods/graphics-mods/",
+        "Review graphics mods"
+      ]
+    ],
+    "survival/temporal-stability/index.html": [
+      [
+        "https://vintage-story.gamewikihub.com/guides/temporal-storms/",
+        "Prepare for a temporal storm"
+      ]
+    ]
+  };
+  const escapeText = text => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  for (const [name, items] of Object.entries(links)) {
+    const file = require('path').join(__dirname, name);
+    const doc = fs.readFileSync(file, 'utf8');
+    if (doc.split('</main>').length !== 2 || doc.includes('aria-label="Further reading"')) {
+      throw new Error('Unexpected article layout in ' + name);
+    }
+    const anchors = items.map(([url, label]) =>
+      '<a style="display:block;min-width:0;padding:.5rem 0;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:.22em;color:inherit;font-size:1rem" href="' + url + '">' + escapeText(label) + '</a>'
+    ).join('');
+    const nav = '<nav aria-label="Further reading" style="display:flex;flex-wrap:wrap;align-items:center;gap:.55rem 1rem;margin:2.25rem 0 1.25rem;padding:1rem;border:1px solid currentColor;border-radius:.45rem;text-align:left;line-height:1.45"><strong style="font-size:.9rem">Further reading</strong>' + anchors + '</nav>';
+    fs.writeFileSync(file, doc.replace('</main>', () => nav + '\n</main>'));
+  }
+}
+addFurtherReading();
