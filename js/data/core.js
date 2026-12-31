@@ -339,7 +339,7 @@
         "steel-production"
       ],
       "scope": "Vintage Story 1.22.7 Survival, unmodded. Plans assume one ingot per finished iron bloom and no smithing losses.",
-      "lastUpdated": "2026-12-17",
+      "lastUpdated": "2026-12-31",
       "references": [
         {
           "label": "Vintage Story Wiki · tin bronze proportions",

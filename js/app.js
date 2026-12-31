@@ -19,7 +19,7 @@
   const ageLabels = ['Stone', 'Copper', 'Bronze', 'Iron', 'Steel'];
 
   function adSlot(kind) {
-    if (D.infoPages[route().split('/')[1]] || C.winterPlanner) return '';
+    if (D.infoPages[route().split('/')[1]] || C.winterPlanner || route() === '/smithing') return '';
     const banner = kind === 'banner';
     return `<div class="ad-slot ad-${esc(kind)}" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;${banner ? 'width:100%;height:90px;' : ''}" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453" ${banner ? '' : 'data-ad-format="auto"'} data-full-width-responsive="true"></ins></div>`;
   }
@@ -178,7 +178,16 @@
       };
       cards.sort((a, b) => rank(a) - rank(b));
     }
-    const notes = [c.lead, c.tip].filter(Boolean).map(line => `<p>${esc(line)}</p>`).join('');
+    const ledger = id === 'smithing' ? `
+      <h2>What if you already have three iron ingots?</h2>
+      <p>Count finished iron before loading the bloomery. For an anvil you need ten ingots. Three in the chest leave seven to make. Here is a plan for 150 loose iron nuggets.</p>
+      <ol>
+        <li><strong>First firing</strong> · Load 120 nuggets and six charcoal. Refine the six blooms. With the original three ingots you now have nine, one short.</li>
+        <li><strong>Second firing</strong> · Take 20 of the 30 remaining nuggets and one charcoal. Refine the last bloom. Keep the other ten nuggets for another project.</li>
+        <li><strong>At the forge</strong> · Put five ingots aside for each half. Keep one powdered borax ready to weld them. The seven charcoal above cover only the bloomery.</li>
+      </ol>
+      <p>If you have four finished ingots instead of three, a single full firing gets you to ten. Check the chest before you spend bricks on a second furnace. These counts assume no metal lost while smithing.</p>` : '';
+    const notes = [c.lead, c.tip].filter(Boolean).map(line => `<p>${esc(line)}</p>`).join('') + ledger;
     main.innerHTML = `${adSlot('banner')}<section class="category-ledger"><span class="kicker">Field section</span><h1>${esc(c.heading || c.title)}</h1><p>${esc(c.intro || c.summary)}</p>${notes}</section><section class="manual-grid wide">${cards.map((p, i) => `<a class="manual-card" href="/${esc(p.category)}/${esc(p.id)}"><span class="stamp">${esc(c.title.slice(0, 3).toUpperCase())}-${String(i + 1).padStart(2, '0')}</span><h3>${esc(p.title)}</h3><p>${esc(p.summary)}</p><small>${esc(p.keyInfo.slice(0, 2).join(' / '))}</small></a>`).join('')}</section>${c.references?.length ? `<div class="category-ledger">${sourceNotes(c)}</div>` : ''}${adSlot('in-article')}`;
   }
   function renderDetail(cat, id) {
