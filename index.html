@@ -34,15 +34,15 @@
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%232b1d14'/%3E%3Cpath d='M50 13 76 30 68 72 50 88 32 72 24 30z' fill='%23d8c6a5'/%3E%3Cpath d='M33 39h34M38 52h24M42 65h16' stroke='%235a3b25' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E"
     />
-    <noscript><style>body.is-loading main, body.is-loading header.site, body.is-loading aside.left, body.is-loading aside.right, body.is-loading footer.site { opacity: 1; transform: none; } .loading-screen { display: none; }</style></noscript>
+    <noscript><style>#siteHeader .search, #siteHeader .menu-toggle { display: none; } body.is-loading main, body.is-loading header.site, body.is-loading aside.left, body.is-loading aside.right, body.is-loading footer.site { opacity: 1; transform: none; } .loading-screen { display: none; }</style></noscript>
     <script
       async
       src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1319817671788428"
       crossorigin="anonymous"
     ></script>
     <script defer src="/js/hub-news.js"></script>
-  </head>
-  <body class="is-loading">
+  <style id="home-width">body { min-width: 0; }</style></head>
+  <body class="chrome-ready app-ready">
     <div class="loading-screen" id="loadingScreen" role="status" aria-live="polite">
       <div class="loading-panel">
         <span class="loading-mark">VS</span>
@@ -52,7 +52,19 @@
         <div class="loading-meter" aria-hidden="true"><span></span></div>
       </div>
     </div>
-    <header class="site" id="siteHeader"></header>
+    <header class="site" id="siteHeader"><a class="logo" href="/">
+        <span class="logo-mark">VS</span>
+        <span class="logo-text">VINTAGE STORY<small>unofficial survival handbook</small></span>
+      </a>
+      <div class="search">
+        <input type="text" id="searchInput" placeholder="Search smithing, crops, ores, storms..." autocomplete="off" aria-label="Search the wiki" />
+        <div class="search-results" id="searchResults"></div>
+      </div>
+      <nav class="top" aria-label="Primary">
+        <a href="/getting-started/">Getting Started</a><a href="/survival/">Survival</a><a href="/crafting/">Crafting</a><a href="/farming/">Farming</a><a href="/smithing/">Smithing</a><a href="/exploration/">Exploration</a><a href="/mods/">Mods</a>
+        <a class="network-link" href="https://gamewikihub.com/">GameWikiHub</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">Menu</button></header>
 
     <div class="notice-bar" aria-hidden="true">
       <span
@@ -66,7 +78,7 @@
     </div>
 
     <div class="layout">
-      <aside class="left" id="leftNav"></aside>
+      <aside class="left" id="leftNav"><div class="journal-title">Field Journal</div><a class="journal-row" href="/getting-started/" data-r="/getting-started"><span>Stone</span><b>Getting Started</b></a><a class="journal-row" href="/survival/" data-r="/survival"><span>Copper</span><b>Survival</b></a><a class="journal-row" href="/crafting/" data-r="/crafting"><span>Bronze</span><b>Crafting</b></a><a class="journal-row" href="/farming/" data-r="/farming"><span>Iron</span><b>Farming</b></a><a class="journal-row" href="/smithing/" data-r="/smithing"><span>Steel</span><b>Smithing</b></a><a class="journal-row" href="/exploration/" data-r="/exploration"><span>Stone</span><b>Exploration</b></a><a class="journal-row" href="/creatures/" data-r="/creatures"><span>Copper</span><b>Creatures</b></a><a class="journal-row" href="/building/" data-r="/building"><span>Bronze</span><b>Building</b></a><a class="journal-row" href="/world-generation/" data-r="/world-generation"><span>Iron</span><b>World Generation</b></a><a class="journal-row" href="/guides/" data-r="/guides"><span>Steel</span><b>Guides</b></a><a class="journal-row" href="/updates/" data-r="/updates"><span>Stone</span><b>Updates</b></a><a class="journal-row" href="/mods/" data-r="/mods"><span>Copper</span><b>Mods</b></a><div class="journal-title small">Camp Records</div><a class="journal-row" href="/about/" data-r="/about"><b>About</b></a><a class="journal-row" href="/privacy-policy/" data-r="/privacy-policy"><b>Privacy Policy</b></a><a class="journal-row" href="/contact/" data-r="/contact"><b>Contact</b></a></aside>
       <main id="main"><section class="workbench-hero"><img src="/assets/images/hero/homepage-hero.svg" alt="Vintage Story voxel wilderness workbench scene" /><div class="hero-shade"><div class="climate-readout"><span>Field notes</span><span>First tools</span><span>Copper</span></div><div class="hero-copy"><span class="kicker">Survival handbook</span><h1>Vintage Story Wiki</h1><p>Choose your first copper tools, plan a winter pantry and find the next step in your workshop.</p><div class="hero-actions"><a href="/getting-started/first-day-guide/">First Day</a><a href="/crafting/knapping/">Knapping</a><a href="/farming/crop-farming/">Farming</a><a href="/smithing/steel-production/">Steel</a><a href="/survival/temporal-stability/">Temporal Stability</a></div></div></div></section><div class="age-strip"><div><span>Stone</span><b>flint</b></div><div><span>Copper</span><b>ore</b></div><div><span>Bronze</span><b>alloy</b></div><div><span>Iron</span><b>bloom</b></div><div><span>Steel</span><b>cementation</b></div></div><nav class="game-news" aria-label="Game updates"><strong>News</strong><a data-gwh-news="vintage-story" href="https://gamewikihub.com/news/#vintage-story">Vintage Story news on GameWikiHub</a><a href="https://gamewikihub.com/news/feed.xml" type="application/rss+xml">All games RSS</a><a href="/updates/patch-notes/">Patch guide</a></nav>
       <section class="ledger-page">
         <div class="ledger-section">
@@ -83,10 +95,23 @@
         </div>
       </section>
       <div class="ad-slot ad-banner" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;width:100%;height:90px;" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453"  data-full-width-responsive="true"></ins></div><section class="manual-layout"><div class="manual-grid"><a class="manual-card" href="/getting-started/"><span class="stamp">01</span><h3>Getting Started</h3><p>First-day priorities, beginner mistakes, early ages and survival order.</p><small>Browse guides</small></a><a class="manual-card" href="/survival/"><span class="stamp">02</span><h3>Survival</h3><p>Hunger, body temperature, weather, temporal stability and winter readiness.</p><small>Browse guides</small></a><a class="manual-card" href="/crafting/"><span class="stamp">03</span><h3>Crafting</h3><p>Knapping, clay forming, storage, recipes and mechanical power.</p><small>Browse guides</small></a><a class="manual-card" href="/farming/"><span class="stamp">04</span><h3>Farming</h3><p>Crops, animals, fruit trees, bees, cooking and preservation.</p><small>Browse guides</small></a><a class="manual-card" href="/smithing/"><span class="stamp">05</span><h3>Smithing</h3><p>Plan a bronze anvil, iron blooms, welded anvil halves, armor and a steel furnace load.</p><small>Browse guides</small></a><a class="manual-card" href="/exploration/"><span class="stamp">06</span><h3>Exploration</h3><p>Biomes, traders, ruins, caves, prospecting and temporal danger.</p><small>Browse guides</small></a><a class="manual-card" href="/creatures/"><span class="stamp">07</span><h3>Creatures</h3><p>Drifters, wildlife, weapons, armor, healing and combat habits.</p><small>Browse guides</small></a><a class="manual-card" href="/building/"><span class="stamp">08</span><h3>Building</h3><p>Shelter, insulation, lighting, storage, cellars and decorative blocks.</p><small>Browse guides</small></a><a class="manual-card" href="/world-generation/"><span class="stamp">09</span><h3>World Generation</h3><p>Climate, ore abundance, caves, temporal settings and custom seeds.</p><small>Browse guides</small></a><a class="manual-card" href="/guides/"><span class="stamp">10</span><h3>Guides</h3><p>High-value survival tutorials for winter, ores, windmills and progression.</p><small>Browse guides</small></a><a class="manual-card" href="/updates/"><span class="stamp">11</span><h3>Updates</h3><p>Patch notes, version changes, upcoming features and developer news.</p><small>Browse guides</small></a><a class="manual-card" href="/mods/"><span class="stamp">12</span><h3>Mods</h3><p>Best mods, QoL mods, graphics mods, hardcore mods and installation.</p><small>Browse guides</small></a></div><aside class="workbench-panel"><div class="journal-title">Pinned Field Notes</div><a class="field-link" href="/getting-started/first-day-guide/"><b>First Day Guide</b><span>What do you need before nightfall?</span></a><a class="field-link" href="/exploration/prospecting/"><b>Prospecting</b><span>Where should you take your next reading?</span></a><a class="field-link" href="/guides/survive-winter/"><b>First Winter Survival Guide and Food Planner</b><span>Which meal should you eat first? Check your stores against a late harvest.</span></a><a class="field-link" href="/building/cellars/"><b>Cellars</b><span>How can you test a storage room?</span></a><a class="field-link" href="/smithing/steel-production/"><b>Steel production in a cementation furnace</b><span>What goes inside the coffin and what fuels the fires?</span></a><a class="field-link" href="/farming/crop-farming/"><b>Crop Farming Guide</b><span>What should you plant next?</span></a><a class="field-link" href="/farming/animal-husbandry/"><b>Animal Husbandry</b><span>How much rye should you save for chickens and sheep?</span></a><a class="field-link" href="/guides/temporal-storms/"><b>Temporal Storm Survival Guide</b><span>Where will you wait out the storm?</span></a><a class="field-link" href="/mods/best-mods/"><b>Best Mods for Quests and Navigation</b><span>Would you prefer a quest list or help finding a waypoint?</span></a></aside></section><div class="ad-slot ad-in-article" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453" data-ad-format="auto" data-full-width-responsive="true"></ins></div></main>
-      <aside class="right" id="rightNav"></aside>
+      <aside class="right" id="rightNav"><div class="journal-title">Survival Almanac</div><a class="field-link" href="/getting-started/first-day-guide/"><b>First Day Guide</b></a><a class="field-link" href="/exploration/prospecting/"><b>Prospecting</b></a><a class="field-link" href="/smithing/steel-production/"><b>Steel Production</b></a><a class="field-link" href="/farming/food-preservation/"><b>Food Preservation</b></a><a class="field-link" href="/guides/survive-winter/"><b>Survive Winter</b></a><a class="field-link" href="/mods/best-mods/"><b>Best Mods</b></a><div class="season-card"><span>Season Note</span><p>Mark every prospecting result. Future you is less clever than present you thinks.</p></div></aside>
     </div>
 
-    <footer class="site" id="siteFooter"></footer><noscript><footer class="site"><nav class="footer-links" aria-label="Site information"><a href="/privacy-policy/">Privacy Policy</a></nav></footer></noscript>
+    <footer class="site" id="siteFooter"><p class="footer-tagline">A survival archive for patient players.</p>
+      <nav class="footer-links" aria-label="External resources">
+        <a href="https://www.vintagestory.at/" target="_blank" rel="noopener noreferrer">Official Site</a>
+        <a href="https://wiki.vintagestory.at/" target="_blank" rel="noopener noreferrer">Official Wiki</a>
+        <a href="https://mods.vintagestory.at/" target="_blank" rel="noopener noreferrer">Mod DB</a>
+        <a href="https://gamewikihub.com/">GameWikiHub</a>
+        <a href="/updates/">Updates</a>
+      </nav>
+      <nav class="footer-links" aria-label="Site information">
+        <a href="/about/">About</a>
+        <a href="/privacy-policy/">Privacy Policy</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+      <p>Unofficial fan wiki. Vintage Story is owned by Anego Studios. GameWikiHub &copy; 2026.</p></footer>
 
     <script src="/js/data.js"></script>
     <script src="/js/meta.js"></script>

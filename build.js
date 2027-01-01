@@ -123,16 +123,27 @@ function buildPage(template, route) {
   html = html.replace(/<!-- vsw:head -->[\s\S]*?<!-- \/vsw:head -->/, '<!-- vsw:head -->\n' + headBlock(route) + '\n    <!-- /vsw:head -->');
   html = html.replace(/<script type="application\/ld\+json" id="vsw-jsonld">[\s\S]*?<\/script>/, '<script type="application/ld+json" id="vsw-jsonld">' + JSON.stringify(M.jsonLdFor(route)) + '</script>');
   const mainHtml = renderMain(route);
-  if (route !== '/') {
-    // renderChrome reuses this header and attaches handlers to its existing controls.
-    const header = els.siteHeader.innerHTML;
-    const slot = '<header class="site" id="siteHeader"></header>';
-    if (!header.includes('href="/"') || !html.includes(slot)) {
-      throw new Error('Missing home link or header slot for ' + route);
+  // index.html is also the next build's input. Replace previously rendered slots
+  // instead of nesting navigation or copying the homepage state to other routes.
+  const home = route === '/';
+  const narrowScreen = '<style id="home-width">body { min-width: 0; }</style>';
+  html = html.replace(narrowScreen, '');
+  if (home) html = html.replace('</head>', narrowScreen + '</head>');
+  html = html.replace(/<body class="(?:is-loading|chrome-ready app-ready)">/,
+    home ? '<body class="chrome-ready app-ready">' : '<body class="is-loading">');
+  for (const [tag, id] of [['header','siteHeader'], ['aside','leftNav'], ['aside','rightNav'], ['footer','siteFooter']]) {
+    const slot = new RegExp('(<'+tag+' [^>]*id="'+id+'">)[\\s\\S]*?(</'+tag+'>)', 'g');
+    const contents = home || id === 'siteHeader' ? els[id].innerHTML : '';
+    if (html.match(slot)?.length !== 1 || ((home || id === 'siteHeader') && !contents.trim())) {
+      throw new Error('Missing navigation slot ' + id + ' for ' + route);
     }
-    html = html.replace(slot, () => `<header class="site" id="siteHeader">${header}</header>`);
-    html = html.replace('<noscript><style>', '<noscript><style>#siteHeader .search, #siteHeader .menu-toggle { display: none; } ');
+    html = html.replace(slot, (_, start, end) => start + contents + end);
   }
+  const fallback = '<noscript><footer class="site"><nav class="footer-links" aria-label="Site information"><a href="/privacy-policy/">Privacy Policy</a></nav></footer></noscript>';
+  html = html.replace(fallback, '');
+  if (!home) html = html.replace('<footer class="site" id="siteFooter"></footer>', slot => slot + fallback);
+  const hideControls = '#siteHeader .search, #siteHeader .menu-toggle { display: none; } ';
+  html = html.replace(hideControls, '').replace('<noscript><style>', '<noscript><style>' + hideControls);
   html = html.replace(/<main id="main">[\s\S]*?<\/main>/, '<main id="main">' + mainHtml + '</main>');
   return directPageLinks(html);
 }
