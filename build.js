@@ -123,6 +123,16 @@ function buildPage(template, route) {
   html = html.replace(/<!-- vsw:head -->[\s\S]*?<!-- \/vsw:head -->/, '<!-- vsw:head -->\n' + headBlock(route) + '\n    <!-- /vsw:head -->');
   html = html.replace(/<script type="application\/ld\+json" id="vsw-jsonld">[\s\S]*?<\/script>/, '<script type="application/ld+json" id="vsw-jsonld">' + JSON.stringify(M.jsonLdFor(route)) + '</script>');
   const mainHtml = renderMain(route);
+  if (route !== '/') {
+    // renderChrome reuses this header and attaches handlers to its existing controls.
+    const header = els.siteHeader.innerHTML;
+    const slot = '<header class="site" id="siteHeader"></header>';
+    if (!header.includes('href="/"') || !html.includes(slot)) {
+      throw new Error('Missing home link or header slot for ' + route);
+    }
+    html = html.replace(slot, () => `<header class="site" id="siteHeader">${header}</header>`);
+    html = html.replace('<noscript><style>', '<noscript><style>#siteHeader .search, #siteHeader .menu-toggle { display: none; } ');
+  }
   html = html.replace(/<main id="main">[\s\S]*?<\/main>/, '<main id="main">' + mainHtml + '</main>');
   return directPageLinks(html);
 }
