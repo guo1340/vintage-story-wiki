@@ -3271,11 +3271,16 @@
       "title": "Vintage Story Patch Notes for 1.22.7 and 1.23 Preview",
       "summary": "Check why auction search can vanish between visits to the same server, when to update your client and which combat changes belong to the preview.",
       "keyInfo": [
+        "1.23.0-rc.1 Nearby chat",
         "1.22.8 stable",
         "1.22.7 auction search",
         "1.23.0-pre.1 combat"
       ],
       "sections": [
+        {
+          "h": "December 30, 2026 · Why did chat go quiet on the way home?",
+          "body": "<p>In <strong>1.23.0-rc.1</strong>, the default chat tab is <strong>Nearby</strong>. It shows messages from players within 200 blocks by default. The range is configurable. If a friend stays at the mine while you walk 250 blocks away, their messages fall outside that default range.</p><p>Use <strong>Alt+1 through Alt+9</strong> to switch chat tabs. Before splitting up, agree on a tab you can both use at a distance. To check the range, walk back together and exchange a fresh message in Nearby.</p><p>RC1 is an unstable release candidate. Back up your 1.22 world before testing it, or wait for a stable 1.23 release if you want to keep playing on your main save.</p>"
+        },
         {
           "h": "Before joining a 1.22.7 server · December 21, 2026",
           "body": "<p>Tyron recommends updating clients on 1.22.7 or earlier to 1.22.8. The stable patch addresses a client vulnerability when connecting to a malicious server. A player on 1.22.8 can still join a 1.22.7 server. If you run a modded game, compare your mod files with the server’s requirements separately.</p>"
@@ -3307,8 +3312,12 @@
           "href": "https://gamewikihub.com/news/#vintage-story"
         }
       ],
-      "lastUpdated": "2026-12-30",
+      "lastUpdated": "2027-01-01",
       "references": [
+        {
+          "url": "https://www.vintagestory.at/blog.html/news/v1230-rc1-the-fighting-fauna-and-fancy-physics-facelift-r451/",
+          "label": "Tyron · 1.23.0-rc.1 proximity chat, keyboard shortcuts and world backups"
+        },
         {
           "url": "https://www.vintagestory.at/blog.html/news/v1228-vulnerability-patches-r452/",
           "label": "Tyron · 1.22.8 client update"
@@ -3322,7 +3331,7 @@
           "label": "Tyron · 1.23.0-pre.1 preview"
         }
       ],
-      "scope": "Developer sources for the stable client update, auction settings and experimental combat changes. The market counts are examples."
+      "scope": "These notes cover stable 1.22 patches, combat in 1.23.0-pre.1 and chat in 1.23.0-rc.1. The mine trip and market counts are examples."
     },
     {
       "category": "updates",

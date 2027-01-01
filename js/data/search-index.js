@@ -386,7 +386,7 @@
       "title": "Vintage Story Patch Notes for 1.22.7 and 1.23 Preview",
       "sub": "Updates",
       "href": "/updates/patch-notes",
-      "tags": "Check why auction search can vanish between visits to the same server, when to update your client and which combat changes belong to the preview. 1.22.8 stable 1.22.7 auction search 1.23.0-pre.1 combat"
+      "tags": "Check why auction search can vanish between visits to the same server, when to update your client and which combat changes belong to the preview. 1.23.0-rc.1 Nearby chat 1.22.8 stable 1.22.7 auction search 1.23.0-pre.1 combat"
     },
     {
       "title": "Upcoming Features in the 1.23 Mechanical Power Preview",
