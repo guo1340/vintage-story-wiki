@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-gwh-static>
   <head>
     <meta charset="UTF-8" />
     <base href="/" />
@@ -39,8 +39,19 @@
       src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1319817671788428"
       crossorigin="anonymous"
     ></script>
-  </head>
-  <body class="is-loading">
+  <style id="gwh-static">
+    html[data-gwh-static] .loading-screen { display: none !important; }
+    body.is-loading { overflow: auto; }
+    html[data-gwh-static] body { min-width: 0; }
+    html[data-gwh-static] #main { min-width: 0; visibility: visible; opacity: 1; pointer-events: auto; transform: none; }
+    html[data-gwh-static]:not(.gwh-bound) :is(header .search, #menuToggle) { display: none; }
+    #main .gwh-collection { display: block; margin: 2rem 0 1rem; padding: 1rem 1.15rem; border-inline-start: .22rem solid currentColor; background: color-mix(in srgb,currentColor 5%,transparent); font: inherit; line-height: 1.55; overflow-wrap: anywhere; }
+    #main .gwh-collection a { display: inline-block; padding: .25rem 0; font-weight: 700; text-decoration: underline; text-underline-offset: .18em; }
+    #main .gwh-collection a:focus-visible { outline: 2px solid currentColor; outline-offset: .2rem; }
+    #main .gwh-collection p { margin: .3rem 0 0; color: inherit; }
+  </style>
+</head>
+  <body class="chrome-ready app-ready">
     <div class="loading-screen" id="loadingScreen" role="status" aria-live="polite">
       <div class="loading-panel">
         <span class="loading-mark">VS</span>
@@ -88,6 +99,6 @@
     <script src="/js/components/header.js"></script>
     <script src="/js/components/sidebar.js"></script>
     <script src="/js/components/footer.js"></script>
-    <script src="/js/app.js"></script>
+    <script src="/js/app.js?v=static-20270102"></script>
   </body>
 </html>

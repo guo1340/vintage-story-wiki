@@ -322,4 +322,5 @@
     setTimeout(loadAds, 0);
   }
   revealPage();
+  if (document.documentElement?.hasAttribute?.('data-gwh-static')) document.documentElement.classList.add('gwh-bound');
 })();

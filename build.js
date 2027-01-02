@@ -170,7 +170,7 @@ function run() {
   allRoutes.forEach((route) => {
     const file = outPath(route);
     fs.mkdirSync(path.dirname(file), { recursive: true });
-    fs.writeFileSync(file, buildPage(template, route), 'utf8');
+    fs.writeFileSync(file, staticArticle(route, buildPage(template, route)), 'utf8');
   });
   writeSitemap(allRoutes);
   console.log('Static prerender complete: ' + allRoutes.length + ' HTML files generated.');
@@ -268,7 +268,36 @@ function addFurtherReading() {
       '<a style="display:block;min-width:0;padding:.5rem 0;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:.22em;color:inherit;font-size:1rem" href="' + url + '">' + escapeText(label) + '</a>'
     ).join('');
     const nav = '<nav aria-label="Further reading" style="display:flex;flex-wrap:wrap;align-items:center;gap:.55rem 1rem;margin:2.25rem 0 1.25rem;padding:1rem;border:1px solid currentColor;border-radius:.45rem;text-align:left;line-height:1.45"><strong style="font-size:.9rem">Further reading</strong>' + anchors + '</nav>';
-    fs.writeFileSync(file, doc.replace('</main>', () => nav + '\n</main>'));
+    const end = doc.includes('<nav class="gwh-collection"') ? '<nav class="gwh-collection"' : '</main>';
+    fs.writeFileSync(file, doc.replace(end, () => nav + '\n' + end));
   }
 }
 addFurtherReading();
+
+// Serve the article immediately. Only interactive navigation waits for app.js.
+function staticArticle(route, html) {
+  const key = route.replace(/\/+$/, '');
+  if (!key || key === '/404' || /<meta name="robots" content="noindex/i.test(html)) return html;
+  const collections = {
+    "/farming/crop-farming": "<nav class=\"gwh-collection\" aria-label=\"Related guide collection\"><a href=\"https://gamewikihub.com/guide-planner#read=vintage-story.farming.crop-farming,vintage-story.farming.food-preservation,vintage-story.guides.survive-winter\">Winter stores in Guide Planner <span aria-hidden=\"true\">→</span></a><p>Choose crops and storage, then check which food batches you can finish before they spoil.</p></nav>",
+    "/farming/food-preservation": "<nav class=\"gwh-collection\" aria-label=\"Related guide collection\"><a href=\"https://gamewikihub.com/guide-planner#read=vintage-story.farming.crop-farming,vintage-story.farming.food-preservation,vintage-story.guides.survive-winter\">Winter stores in Guide Planner <span aria-hidden=\"true\">→</span></a><p>Choose crops and storage, then check which food batches you can finish before they spoil.</p></nav>",
+    "/guides/survive-winter": "<nav class=\"gwh-collection\" aria-label=\"Related guide collection\"><a href=\"https://gamewikihub.com/guide-planner#read=vintage-story.farming.crop-farming,vintage-story.farming.food-preservation,vintage-story.guides.survive-winter\">Winter stores in Guide Planner <span aria-hidden=\"true\">→</span></a><p>Choose crops and storage, then check which food batches you can finish before they spoil.</p></nav>"
+  };
+  const pack = collections[key];
+  const styles = `<style id="gwh-static">
+    html[data-gwh-static] .loading-screen { display: none !important; }
+    body.is-loading { overflow: auto; }
+    html[data-gwh-static] body { min-width: 0; }
+    html[data-gwh-static] #main { min-width: 0; visibility: visible; opacity: 1; pointer-events: auto; transform: none; }
+    html[data-gwh-static]:not(.gwh-bound) :is(header .search, #menuToggle) { display: none; }
+    #main .gwh-collection { display: block; margin: 2rem 0 1rem; padding: 1rem 1.15rem; border-inline-start: .22rem solid currentColor; background: color-mix(in srgb,currentColor 5%,transparent); font: inherit; line-height: 1.55; overflow-wrap: anywhere; }
+    #main .gwh-collection a { display: inline-block; padding: .25rem 0; font-weight: 700; text-decoration: underline; text-underline-offset: .18em; }
+    #main .gwh-collection a:focus-visible { outline: 2px solid currentColor; outline-offset: .2rem; }
+    #main .gwh-collection p { margin: .3rem 0 0; color: inherit; }
+  </style>`;
+  return html.replace('<html lang="en">', '<html lang="en" data-gwh-static>')
+    .replace(/<body class="(?:is-loading|pzw-loading|site-loading)">/, '<body class="chrome-ready app-ready">')
+    .replace('</head>', () => styles + '\n</head>')
+    .replace('src="/js/app.js"', 'src="/js/app.js?v=static-20270102"')
+    .replace('</main>', () => (pack || '') + '</main>');
+}
